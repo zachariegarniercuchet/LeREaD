@@ -1,0 +1,794 @@
+{
+  "Supreme Court Civil Rules (British Columbia)": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6777765154838562,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6777765154838562,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6432660222053528,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6394560933113098,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Condominium Act (British Columbia)": {
+    "uri": "https://canlii.ca/t/jjd9",
+    "score": 0.8125158548355103,
+    "candidate_id": "l20041!20041-current-1",
+    "candidate_title": "Condominium Act",
+    "query_text": "legislation | Condominium Act | Condominium\n\nAct | legislation referred to above | R.S.B.C. 1996, c.64",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jjd9",
+        "score": 0.8125158548355103,
+        "candidate_title": "Condominium Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/81ww",
+        "score": 0.723993718624115,
+        "candidate_title": "Condominium Property Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56cd8",
+        "score": 0.6651409864425659,
+        "candidate_title": "Strata Property Act"
+      }
+    ]
+  },
+  "Strata Property Act (British Columbia)": {
+    "uri": "https://canlii.ca/t/56cd8",
+    "score": 0.8127084970474243,
+    "candidate_id": "l20103!20103-current-1",
+    "candidate_title": "Strata Property Act",
+    "query_text": "legislation | Strata\n\nProperty Act | S.B.C. 1998, c.43",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56cd8",
+        "score": 0.8127084970474243,
+        "candidate_title": "Strata Property Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/jjd9",
+        "score": 0.6781400442123413,
+        "candidate_title": "Condominium Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/81ww",
+        "score": 0.6231415271759033,
+        "candidate_title": "Condominium Property Act"
+      }
+    ]
+  },
+  "Rylands v. Fletcher": {
+    "uri": "https://synthetic.leread.ca/gold/G0437",
+    "score": 0.8227242827415466,
+    "candidate_id": "gold-G0437",
+    "candidate_title": "Rylands v. Fletcher",
+    "query_text": "decision | Rylands v. Fletcher | Rylands v.\n\nFletcher | Rylands\n\nv. Fletcher | Rylands v. Fletcher (1868) | (1866), L.R. 1 Ex.\n\n265 | L.R. 3 H.L.\n\n330 | aff'g (1866), L.R. 1 Ex 265",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0437",
+        "score": 0.8227242827415466,
+        "candidate_title": "Rylands v. Fletcher"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0436",
+        "score": 0.8140239119529724,
+        "candidate_title": "Rylands v. Fletcher"
+      },
+      {
+        "uri": "https://canlii.ca/t/1twsz",
+        "score": 0.47961992025375366,
+        "candidate_title": "Lambert v. Lastoplex Chemicals"
+      }
+    ]
+  },
+  "Wright v. Strata Plan No. 205": {
+    "uri": "https://canlii.ca/t/1f1w4",
+    "score": 0.8540672063827515,
+    "candidate_id": "1996bcsc10248",
+    "candidate_title": "Wright v. The Owners, Strata Plan #205",
+    "query_text": "decision | Wright\n\nv. Strata Plan No. 205 | (1996), 20 B.C.L.R. (3d) 343 | [1996] B.C.J. No.\n\n381, (B.C.S.C.) | (1998), 43 B.C.L.R. (3d) 1 (B.C.C.A.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1f1w4",
+        "score": 0.8540672063827515,
+        "candidate_title": "Wright v. The Owners, Strata Plan #205"
+      },
+      {
+        "uri": "https://canlii.ca/t/1dz60",
+        "score": 0.844485342502594,
+        "candidate_title": "Wright v. Strata Plan #205 (Owners)"
+      },
+      {
+        "uri": "https://canlii.ca/t/gm00b",
+        "score": 0.6641544103622437,
+        "candidate_title": "Hirji v. The Owners Strata Corporation Plan VR 44"
+      }
+    ]
+  },
+  "City of Port Alberni v. Moyer": {
+    "uri": "https://synthetic.leread.ca/gold/G0345",
+    "score": 0.8566762208938599,
+    "candidate_id": "gold-G0345",
+    "candidate_title": "City of Port Alberni v. Moyer, (1999)",
+    "query_text": "decision | City of Port Alberni v. Moyer | (1999), 65 B.C.L.R.\n\n(3d) 352 | [1999] B.C.J. No. 423",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0345",
+        "score": 0.8566762208938599,
+        "candidate_title": "City of Port Alberni v. Moyer, (1999)"
+      },
+      {
+        "uri": "https://canlii.ca/t/2d4tk",
+        "score": 0.5727823972702026,
+        "candidate_title": "Moyer v. Mortensen"
+      },
+      {
+        "uri": "https://canlii.ca/t/1p6r2",
+        "score": 0.552963376045227,
+        "candidate_title": "Chinook Aggregates Ltd. v. Abbotsford (District)"
+      }
+    ]
+  },
+  "Cambridge Water Co. Ltd. v. Eastern Counties Leather plc": {
+    "uri": "https://synthetic.leread.ca/gold/G0113",
+    "score": 0.8265131711959839,
+    "candidate_id": "gold-G0113",
+    "candidate_title": "Cambridge Water Co. Ltd. v. Eastern Counties Leather plc",
+    "query_text": "decision | Cambridge Water Co. Ltd. v.\n\nEastern Counties | Leather plc | [1994] 2 A.C. 264",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0113",
+        "score": 0.8265131711959839,
+        "candidate_title": "Cambridge Water Co. Ltd. v. Eastern Counties Leather plc"
+      },
+      {
+        "uri": "https://canlii.ca/t/1twsz",
+        "score": 0.47620129585266113,
+        "candidate_title": "Lambert v. Lastoplex Chemicals"
+      },
+      {
+        "uri": "https://canlii.ca/t/1g4s2",
+        "score": 0.4698769450187683,
+        "candidate_title": "Graham Ind.Svcs.Ltd. v. G.V.W.D. et al"
+      }
+    ]
+  },
+  "Burnie Port Authority v. General Jones Pty. Ltd.": {
+    "uri": "https://synthetic.leread.ca/gold/G0107",
+    "score": 0.8209924101829529,
+    "candidate_id": "gold-G0107",
+    "candidate_title": "Burnie Port Authority v. General Jones Pty. Ltd.",
+    "query_text": "decision | Burnie Port Authority v.\n\nGeneral Jones Pty. Ltd. | [1994] 120 A.L.R. 42",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0107",
+        "score": 0.8209924101829529,
+        "candidate_title": "Burnie Port Authority v. General Jones Pty. Ltd."
+      },
+      {
+        "uri": "https://canlii.ca/t/gll8p",
+        "score": 0.4456172585487366,
+        "candidate_title": "Parma General Contractors Inc. v Aloe et al."
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0264",
+        "score": 0.4309515655040741,
+        "candidate_title": "Jones v. Great Central Railway Co."
+      }
+    ]
+  },
+  "Rickards v. Lothian": {
+    "uri": "https://synthetic.leread.ca/gold/G0422",
+    "score": 0.8509113192558289,
+    "candidate_id": "gold-G0422",
+    "candidate_title": "Rickards v. Lothian",
+    "query_text": "decision | Rickards v. Lothian, [1913] A.C. 263 | Rickards v. Lothian | Rickards | [1913] A.C. 263 (C.A.)",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0422",
+        "score": 0.8509113192558289,
+        "candidate_title": "Rickards v. Lothian"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0421",
+        "score": 0.4848000109195709,
+        "candidate_title": "Richardson v. Silvester (1873)"
+      },
+      {
+        "uri": "https://canlii.ca/t/21v1x",
+        "score": 0.4803032875061035,
+        "candidate_title": "Cartwright & Crickmore Ltd. v. MacInnes"
+      }
+    ]
+  },
+  "Stachniak v. Thorhild": {
+    "uri": "https://canlii.ca/t/5qsn",
+    "score": 0.6605886816978455,
+    "candidate_id": "2001abpc65",
+    "candidate_title": "Stachniak v. Thorhild (County No. 7)",
+    "query_text": "decision | Stachniak v. Thorhild | [2001] A.J. No.423",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/5qsn",
+        "score": 0.6605886816978455,
+        "candidate_title": "Stachniak v. Thorhild (County No. 7)"
+      },
+      {
+        "uri": "https://canlii.ca/t/521j",
+        "score": 0.4893162250518799,
+        "candidate_title": "Therrien (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/g79mb",
+        "score": 0.4861343204975128,
+        "candidate_title": "Stadler v. Blyth"
+      }
+    ]
+  },
+  "Pride of Derby and Derbyshire Angling Association Ltd. v. British Celanese Ltd.": {
+    "uri": "https://synthetic.leread.ca/gold/G0390",
+    "score": 0.8898099064826965,
+    "candidate_id": "gold-G0390",
+    "candidate_title": "Pride of Derby and Derbyshire Angling Association Ltd. v. British Celanese Lat.",
+    "query_text": "decision | Pride\n\nof Derby and Derbyshire Angling Association Ltd. v. British Celanese Lat. | Pride of Derby and Derbyshire\n\nAngling Association Ld. v. British Celanese Ld. | [1953] Ch. 149 | [1953] Ch 149",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0390",
+        "score": 0.8898099064826965,
+        "candidate_title": "Pride of Derby and Derbyshire Angling Association Ltd. v. British Celanese Lat."
+      },
+      {
+        "uri": "https://canlii.ca/t/gwf25",
+        "score": 0.4845860004425049,
+        "candidate_title": "Sweezey v. Crystal Chemicals Ltd. and Clark"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0078",
+        "score": 0.47262993454933167,
+        "candidate_title": "Associated Provincial Picture Houses Ltd. v. Wednesbury Corp."
+      }
+    ]
+  },
+  "Tock": {
+    "uri": "https://canlii.ca/t/1ft1m",
+    "score": 0.8665639162063599,
+    "candidate_id": "1989csc-scc126",
+    "candidate_title": "Tock v. St. John's Metropolitan Area Board",
+    "query_text": "decision | Tock | Tock v.\n\nSt.John's Metro Area Bd | Tock v. St. John's Metropolitan Area Board, <auto_label id=\"168\" labelname=\"citation\" parent=\"title\" style=\"background-color: rgb(255, 87, 51); color: black;\" verified=\"false\">[1989] 2 S.C.R.\n\n1181</auto_label> | [1989] 2 S.C.R. 1181 | (1989),\n\n64 D.L.R. (4<sup>th</sup>) 620",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1ft1m",
+        "score": 0.8665639162063599,
+        "candidate_title": "Tock v. St. John's Metropolitan Area Board"
+      },
+      {
+        "uri": "https://canlii.ca/t/g8wpf",
+        "score": 0.6503901481628418,
+        "candidate_title": "St. John's Metropolotan Area Board v. Johnson"
+      },
+      {
+        "uri": "https://canlii.ca/t/1tx7m",
+        "score": 0.5651318430900574,
+        "candidate_title": "Mississauga (City) v. Peel (Municipality)"
+      }
+    ]
+  },
+  "Carstairs and Another v. Taylor": {
+    "uri": "https://synthetic.leread.ca/gold/G0130",
+    "score": 0.8217739462852478,
+    "candidate_id": "gold-G0130",
+    "candidate_title": "Carstairs and Another v. Taylor (1871)",
+    "query_text": "decision | Carstairs\n\nand Another v. Taylor | (1871), L.R. 6 Ex. 217",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0130",
+        "score": 0.8217739462852478,
+        "candidate_title": "Carstairs and Another v. Taylor (1871)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1trxk",
+        "score": 0.5508870482444763,
+        "candidate_title": "Taylor v. Wallbridge"
+      },
+      {
+        "uri": "https://canlii.ca/t/21v1x",
+        "score": 0.5275067687034607,
+        "candidate_title": "Cartwright & Crickmore Ltd. v. MacInnes"
+      }
+    ]
+  },
+  "Ross v. Fedden and Another": {
+    "uri": "https://synthetic.leread.ca/gold/G0427",
+    "score": 0.7882826924324036,
+    "candidate_id": "gold-G0427",
+    "candidate_title": "Ross v. Fedden and Another (1972)",
+    "query_text": "decision | Ross\n\nv. Fedden and Another | (1972), L.R. 7 Q.B. 661",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0427",
+        "score": 0.7882826924324036,
+        "candidate_title": "Ross v. Fedden and Another (1972)"
+      },
+      {
+        "uri": "https://canlii.ca/t/gj16c",
+        "score": 0.5590487122535706,
+        "candidate_title": "Ross v. Bacchus"
+      },
+      {
+        "uri": "https://canlii.ca/t/jqrkg",
+        "score": 0.5556787252426147,
+        "candidate_title": "Rossi v. The Queen"
+      }
+    ]
+  },
+  "Ballard v. Tomlinson": {
+    "uri": "https://synthetic.leread.ca/gold/G0086",
+    "score": 0.6405224800109863,
+    "candidate_id": "gold-G0086",
+    "candidate_title": "United States v. Ballard",
+    "query_text": "decision | Ballard\n\nv. Tomlinson | Ballard | (1885), 29 Ch.D. 115 (C.A.)",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0086",
+        "score": 0.6405224800109863,
+        "candidate_title": "United States v. Ballard"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0304",
+        "score": 0.516420841217041,
+        "candidate_title": "Learoyd v. Halifax Joint Stock Banking Co."
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0129",
+        "score": 0.4894956946372986,
+        "candidate_title": "Carlill v. Carbolic Smoke Ball Co."
+      }
+    ]
+  },
+  "Blake v. Woolf": {
+    "uri": "https://synthetic.leread.ca/gold/G0096",
+    "score": 0.8103148937225342,
+    "candidate_id": "gold-G0096",
+    "candidate_title": "Blake v. Woolf",
+    "query_text": "decision | Blake\n\nv. Woolf | [1898] 2 Q.B. 426",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0096",
+        "score": 0.8103148937225342,
+        "candidate_title": "Blake v. Woolf"
+      },
+      {
+        "uri": "https://canlii.ca/t/1g2sl",
+        "score": 0.5379252433776855,
+        "candidate_title": "Woolf v. Harrop"
+      },
+      {
+        "uri": "https://canlii.ca/t/ggxn6",
+        "score": 0.5233808755874634,
+        "candidate_title": "Wood v. LeBlanc"
+      }
+    ]
+  },
+  "Lyon v. Shelbourne": {
+    "uri": "https://canlii.ca/t/gcqsn",
+    "score": 0.7270637154579163,
+    "candidate_id": "1981onhcj1000274",
+    "candidate_title": "Lyon v. Shelburne (Village)",
+    "query_text": "decision | Lyon v. Shelbourne | (1981),\n\n130 D.L.R. (3d) 307 (Ont.Co.Ct.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gcqsn",
+        "score": 0.7270637154579163,
+        "candidate_title": "Lyon v. Shelburne (Village)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jcn01",
+        "score": 0.507620632648468,
+        "candidate_title": "Taylor v. Schultz"
+      },
+      {
+        "uri": "https://canlii.ca/t/jcnpp",
+        "score": 0.5064101219177246,
+        "candidate_title": "Daehn v. Lalonde"
+      }
+    ]
+  },
+  "Smeaton v. Ilford Corp": {
+    "uri": "https://synthetic.leread.ca/gold/G0446",
+    "score": 0.7716376781463623,
+    "candidate_id": "gold-G0446",
+    "candidate_title": "Smeaton v. Ilford Corp.",
+    "query_text": "decision | Smeaton v. Ilford Corp | [1954] 1 All E.R. 923",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0446",
+        "score": 0.7716376781463623,
+        "candidate_title": "Smeaton v. Ilford Corp."
+      },
+      {
+        "uri": "https://canlii.ca/t/fsn3f",
+        "score": 0.47608962655067444,
+        "candidate_title": "Smith v. Nevins"
+      },
+      {
+        "uri": "https://canlii.ca/t/gtgdf",
+        "score": 0.46546486020088196,
+        "candidate_title": "A.G. of Ontario et Winner"
+      }
+    ]
+  },
+  "McKellar v. Saint John (City)": {
+    "uri": "https://canlii.ca/t/2120f",
+    "score": 0.8162773251533508,
+    "candidate_id": "1997nbqb1000007",
+    "candidate_title": "McKellar v. Saint John (City)",
+    "query_text": "decision | McKellar\n\nv. Saint John (City) | (1997), 189 N.B.R. (2d) 49 | (1997), 27 M.V.R. (3d)\n\n191",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/2120f",
+        "score": 0.8162773251533508,
+        "candidate_title": "McKellar v. Saint John (City)"
+      },
+      {
+        "uri": "https://canlii.ca/t/fsxmt",
+        "score": 0.5855652093887329,
+        "candidate_title": "Newterm Ltd v St John's (City)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1ft1m",
+        "score": 0.5811737775802612,
+        "candidate_title": "Tock v. St. John's Metropolitan Area Board"
+      }
+    ]
+  },
+  "Toms v. Duma": {
+    "uri": "https://synthetic.leread.ca/gold/G0496",
+    "score": 0.8319717645645142,
+    "candidate_id": "gold-G0496",
+    "candidate_title": "Toms v. Duma",
+    "query_text": "decision | Toms\n\nv. Duma | [1970] O.J. No. 150 (Ont. S.C.)",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0496",
+        "score": 0.8319717645645142,
+        "candidate_title": "Toms v. Duma"
+      },
+      {
+        "uri": "https://canlii.ca/t/1z6dr",
+        "score": 0.5510684847831726,
+        "candidate_title": "Tomko v. Labour Relations Board (N.S.) et al."
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0493",
+        "score": 0.5056657195091248,
+        "candidate_title": "Thomas v. The Queen (1874)"
+      }
+    ]
+  },
+  "Wayen Diners Ltd. v. Hong Yick Tong Ltd": {
+    "uri": "https://canlii.ca/t/21255",
+    "score": 0.8572596311569214,
+    "candidate_id": "1987bcsc1000175",
+    "candidate_title": "Wayen Diners Ltd. v. Hong Yick Tong Ltd.",
+    "query_text": "decision | Wayen\n\nDiners Ltd. v. Hong Yick Tong Ltd | (1987), 35 D.L.R. (4th) 722 | [1987]\n\nB.C.J. No. 223",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/21255",
+        "score": 0.8572596311569214,
+        "candidate_title": "Wayen Diners Ltd. v. Hong Yick Tong Ltd."
+      },
+      {
+        "uri": "https://canlii.ca/t/gbtd5",
+        "score": 0.5504538416862488,
+        "candidate_title": "Yee v. Gim"
+      },
+      {
+        "uri": "https://canlii.ca/t/1dzlx",
+        "score": 0.5342649221420288,
+        "candidate_title": "Lin v. Tang"
+      }
+    ]
+  },
+  "Theberge v. Zittlau": {
+    "uri": "https://canlii.ca/t/5l7d",
+    "score": 0.8188442587852478,
+    "candidate_id": "2000bcpc225",
+    "candidate_title": "Theberge v. Zittlau",
+    "query_text": "decision | Theberge v. Zittlau | [2000] B.C.J. No. 2198",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/5l7d",
+        "score": 0.8188442587852478,
+        "candidate_title": "Theberge v. Zittlau"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0491",
+        "score": 0.6139447093009949,
+        "candidate_title": "Theberge v Laudry (1876)"
+      },
+      {
+        "uri": "https://canlii.ca/t/23nfn",
+        "score": 0.5667101144790649,
+        "candidate_title": "Bergwitz v. Fast"
+      }
+    ]
+  },
+  "Kinaschuk v. Day": {
+    "uri": "https://synthetic.leread.ca/gold/G0282",
+    "score": 0.8620589971542358,
+    "candidate_id": "gold-G0282",
+    "candidate_title": "Kinaschuk v. Day",
+    "query_text": "decision | Kinaschuk v. Day | Kinaschuk | [1986]\n\nB.C.J. No 959 (B.C.S.C.)",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0282",
+        "score": 0.8620589971542358,
+        "candidate_title": "Kinaschuk v. Day"
+      },
+      {
+        "uri": "https://canlii.ca/t/grns6",
+        "score": 0.5622032284736633,
+        "candidate_title": "Kyle Estate v. Kyle"
+      },
+      {
+        "uri": "https://canlii.ca/t/gv625",
+        "score": 0.5531616806983948,
+        "candidate_title": "K.B. v. J.B."
+      }
+    ]
+  },
+  "Bloom v. Creed": {
+    "uri": "https://canlii.ca/t/g19q7",
+    "score": 0.6743514537811279,
+    "candidate_id": "1937onca1000025",
+    "candidate_title": "Bloom v. Creed and the Consumer's Gas Co. of Toronto",
+    "query_text": "decision | Bloom\n\nv. Creed | Bloom | [1937] O.R. 626 (Ont.C.A.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g19q7",
+        "score": 0.6743514537811279,
+        "candidate_title": "Bloom v. Creed and the Consumer's Gas Co. of Toronto"
+      },
+      {
+        "uri": "https://canlii.ca/t/1cgl8",
+        "score": 0.505513608455658,
+        "candidate_title": "Bjornson v. Creighton"
+      },
+      {
+        "uri": "https://canlii.ca/t/gw7w0",
+        "score": 0.5050054788589478,
+        "candidate_title": "Crombie v. The King"
+      }
+    ]
+  },
+  "Black": {
+    "uri": "https://synthetic.leread.ca/gold/G0094",
+    "score": 0.5963516235351562,
+    "candidate_id": "gold-G0094",
+    "candidate_title": "Black's Law Dictionary",
+    "query_text": "secondary sources | Black's Law Dictionary",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0094",
+        "score": 0.5963516235351562,
+        "candidate_title": "Black's Law Dictionary"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0152",
+        "score": 0.4516385793685913,
+        "candidate_title": "Commentaries on the Laws of England"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0533",
+        "score": 0.4425620138645172,
+        "candidate_title": "Words and Phrases. Permanent Edition"
+      }
+    ]
+  },
+  "Canadian Tort Law (Linden)": {
+    "uri": "https://synthetic.leread.ca/gold/G0127",
+    "score": 0.712175726890564,
+    "candidate_id": "gold-G0127",
+    "candidate_title": "Canadian Tort Law",
+    "query_text": "secondary sources | Canadian Tort Law | Allen M.\n\nLinden",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0127",
+        "score": 0.712175726890564,
+        "candidate_title": "Canadian Tort Law"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0477",
+        "score": 0.5058566331863403,
+        "candidate_title": "The Law of Torts"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0194",
+        "score": 0.47997915744781494,
+        "candidate_title": "Torts"
+      }
+    ]
+  },
+  "Professor Fridman": {
+    "uri": "https://synthetic.leread.ca/gold/G0296",
+    "score": 0.5224440693855286,
+    "candidate_id": "gold-G0296",
+    "candidate_title": "The Law of Contract in Canada",
+    "query_text": "secondary sources | Professor Fridman",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0296",
+        "score": 0.5224440693855286,
+        "candidate_title": "The Law of Contract in Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/5257",
+        "score": 0.4575966000556946,
+        "candidate_title": "Friedmann Equity Developments Inc. v. Final Note Ltd."
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0526",
+        "score": 0.41798675060272217,
+        "candidate_title": "Wigmore on Evidence"
+      }
+    ]
+  },
+  "Harvey, CLE Seminar on Rylands v. Fletcher (2001)": {
+    "uri": "https://canlii.ca/t/g6xlp",
+    "score": 0.5409714579582214,
+    "candidate_id": "2014csc-scc39",
+    "candidate_title": "McCormick v. Fasken Martineau DuMoulin LLP",
+    "query_text": "secondary sources | Christopher Harvey, QC, of Fasken Martineau Dumoulin",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g6xlp",
+        "score": 0.5409714579582214,
+        "candidate_title": "McCormick v. Fasken Martineau DuMoulin LLP"
+      },
+      {
+        "uri": "https://canlii.ca/t/1glp0",
+        "score": 0.5099868178367615,
+        "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fr6z",
+        "score": 0.509321391582489,
+        "candidate_title": "Harvey v. New Brunswick (Attorney General)"
+      }
+    ]
+  },
+  "Remedies in Tort (Carswell, 1987)": {
+    "uri": "https://synthetic.leread.ca/gold/G0418",
+    "score": 0.6560778617858887,
+    "candidate_id": "gold-G0418",
+    "candidate_title": "Remedies in Tort",
+    "query_text": "secondary sources | Remedies\n\nin Tort",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0418",
+        "score": 0.6560778617858887,
+        "candidate_title": "Remedies in Tort"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0127",
+        "score": 0.5464082360267639,
+        "candidate_title": "Canadian Tort Law"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0477",
+        "score": 0.5346750020980835,
+        "candidate_title": "The Law of Torts"
+      }
+    ]
+  },
+  "Fleming on Torts": {
+    "uri": "https://synthetic.leread.ca/gold/G0477",
+    "score": 0.6569809317588806,
+    "candidate_id": "gold-G0477",
+    "candidate_title": "The Law of Torts",
+    "query_text": "secondary sources | John G. Fleming's interpretation of strict liability | The Law of Torts | Fleming",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0477",
+        "score": 0.6569809317588806,
+        "candidate_title": "The Law of Torts"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0127",
+        "score": 0.50376296043396,
+        "candidate_title": "Canadian Tort Law"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0486",
+        "score": 0.47013628482818604,
+        "candidate_title": "The Principle of Rylands v. Fletcher"
+      }
+    ]
+  },
+  "Williams, Non-natural Use of Land (1973)": {
+    "uri": "https://synthetic.leread.ca/gold/G0352",
+    "score": 0.7689229249954224,
+    "candidate_id": "gold-G0352",
+    "candidate_title": "Non-natural Use of Land",
+    "query_text": "secondary sources | Non-natural Use of Land | Williams",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0352",
+        "score": 0.7689229249954224,
+        "candidate_title": "Non-natural Use of Land"
+      },
+      {
+        "uri": "https://canlii.ca/t/fpjdf",
+        "score": 0.4667011797428131,
+        "candidate_title": "Warren Woods Land Corporation v. 1636891 Ontario Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/g74k0",
+        "score": 0.46117720007896423,
+        "candidate_title": "Williams v. Town of North Battleford"
+      }
+    ]
+  },
+  "Prosser, The Principle of Rylands v. Fletcher": {
+    "uri": "https://synthetic.leread.ca/gold/G0436",
+    "score": 0.6260654330253601,
+    "candidate_id": "gold-G0436",
+    "candidate_title": "Rylands v. Fletcher",
+    "query_text": "secondary sources | Rylands v. Fletcher | Prosser",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0436",
+        "score": 0.6260654330253601,
+        "candidate_title": "Rylands v. Fletcher"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0437",
+        "score": 0.6157726049423218,
+        "candidate_title": "Rylands v. Fletcher"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0486",
+        "score": 0.6048895120620728,
+        "candidate_title": "The Principle of Rylands v. Fletcher"
+      }
+    ]
+  },
+  "Blackburn & George on Torts": {
+    "uri": "https://synthetic.leread.ca/gold/G0194",
+    "score": 0.7245110869407654,
+    "candidate_id": "gold-G0194",
+    "candidate_title": "Torts",
+    "query_text": "secondary sources | Blackburn &amp; George on Torts | Torts | Blackburn &amp; George",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0194",
+        "score": 0.7245110869407654,
+        "candidate_title": "Torts"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0477",
+        "score": 0.5005970597267151,
+        "candidate_title": "The Law of Torts"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0127",
+        "score": 0.49670594930648804,
+        "candidate_title": "Canadian Tort Law"
+      }
+    ]
+  }
+}

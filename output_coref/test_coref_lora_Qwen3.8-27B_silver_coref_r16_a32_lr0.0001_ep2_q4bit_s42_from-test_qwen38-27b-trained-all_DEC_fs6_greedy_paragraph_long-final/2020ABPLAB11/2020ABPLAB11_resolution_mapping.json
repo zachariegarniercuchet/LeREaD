@@ -1,0 +1,290 @@
+{
+  "Public Lands Act": {
+    "uri": "https://canlii.ca/t/56fdf",
+    "score": 0.7954983711242676,
+    "candidate_id": "l17935!17935-current-1",
+    "candidate_title": "Public Lands Act",
+    "query_text": "legislation | Public Lands Act | Act | The Act | regulations | R.S.A. 2000,\n\nc. P-40 | R.S.A. 2000, c. P-40",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56fdf",
+        "score": 0.7954983711242676,
+        "candidate_title": "Public Lands Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56jpq",
+        "score": 0.6411527395248413,
+        "candidate_title": "Public Lands Administration Regulation"
+      },
+      {
+        "uri": "https://canlii.ca/t/whs",
+        "score": 0.5904474854469299,
+        "candidate_title": "Parks Act"
+      }
+    ]
+  },
+  "Public Lands Administration Regulation": {
+    "uri": "https://canlii.ca/t/56jpq",
+    "score": 0.7902137041091919,
+    "candidate_id": "l35592!35592-current-1",
+    "candidate_title": "Public Lands Administration Regulation",
+    "query_text": "legislation | Public Lands Administration\n\nRegulation | Public Lands Administration Regulation | PLAR | Alta. Reg. 187/2011 | Alta.Reg. 187/2011",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56jpq",
+        "score": 0.7902137041091919,
+        "candidate_title": "Public Lands Administration Regulation"
+      },
+      {
+        "uri": "https://canlii.ca/t/56fdf",
+        "score": 0.6581871509552002,
+        "candidate_title": "Public Lands Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/whs",
+        "score": 0.5616109371185303,
+        "candidate_title": "Parks Act"
+      }
+    ]
+  },
+  "Freedom of Information and Protection of Privacy Act": {
+    "uri": "https://canlii.ca/t/56flk",
+    "score": 0.7968164682388306,
+    "candidate_id": "l17855!17855-current-1",
+    "candidate_title": "Freedom of Information and Protection of Privacy Act",
+    "query_text": "legislation | Freedom of Information and Protection of Privacy\n\nAct | Freedom of Information and Protection of\n\nPrivacy Act | FOIP | Freedom of Information and Protection of Privacy Act | R.S.A. 2000, c. F-25",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56flk",
+        "score": 0.7968164682388306,
+        "candidate_title": "Freedom of Information and Protection of Privacy Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56pvb",
+        "score": 0.7421194314956665,
+        "candidate_title": "Freedom of Information and Protection of Privacy Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56w78",
+        "score": 0.7208800315856934,
+        "candidate_title": "Freedom of Information and Protection of Privacy Act"
+      }
+    ]
+  },
+  "Administrative Law in Canada": {
+    "uri": "https://synthetic.leread.ca/gold/G0051",
+    "score": 0.7335435748100281,
+    "candidate_id": "gold-G0051",
+    "candidate_title": "Administrative Law in Canada",
+    "query_text": "secondary sources | Administrative Law in Canada | Sara Blake | Sara, Blake | Sara\n\nBlake",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0051",
+        "score": 0.7335435748100281,
+        "candidate_title": "Administrative Law in Canada"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0117",
+        "score": 0.5212785005569458,
+        "candidate_title": "Canadian Administrative Law"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0275",
+        "score": 0.5193709135055542,
+        "candidate_title": "Judicial Review of Administrative Action"
+      }
+    ]
+  },
+  "Principles of Administrative Law": {
+    "uri": "https://synthetic.leread.ca/gold/G0391",
+    "score": 0.7991563081741333,
+    "candidate_id": "gold-G0391",
+    "candidate_title": "Principles of Administrative Law",
+    "query_text": "secondary sources | Principles of Administrative Law | Principles of\n\nAdministrative Law | Phillip Jones, Q.C., and Anne S. de Villars, Q.C. | David\n\nPhillip Jones, Q.C., and Anne S. de Villars, Q.C.",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0391",
+        "score": 0.7991563081741333,
+        "candidate_title": "Principles of Administrative Law"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0275",
+        "score": 0.5686216354370117,
+        "candidate_title": "Judicial Review of Administrative Action"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0052",
+        "score": 0.5620599985122681,
+        "candidate_title": "Administrative Law: Cases, Text, and Materials"
+      }
+    ]
+  },
+  "Litchfield v. College of Physicians & Surgeons (Alberta)": {
+    "uri": "https://canlii.ca/t/1m7r2",
+    "score": 0.8394180536270142,
+    "candidate_id": "2005abqb962",
+    "candidate_title": "Litchfield v. College of Physicians and Surgeons of Alberta",
+    "query_text": "decision | Litchfield | Litchfield\n\nv. College of Physicians &amp; Surgeons (Alberta) | 2005 ABQB 962",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1m7r2",
+        "score": 0.8394180536270142,
+        "candidate_title": "Litchfield v. College of Physicians and Surgeons of Alberta"
+      },
+      {
+        "uri": "https://canlii.ca/t/ht02l",
+        "score": 0.7132114768028259,
+        "candidate_title": "Alfahem v College of Physicians & Surgeons of Alberta"
+      },
+      {
+        "uri": "https://canlii.ca/t/27rlz",
+        "score": 0.6925464868545532,
+        "candidate_title": "Reich v. Alberta College of Physicians and Surgeons"
+      }
+    ]
+  },
+  "Board Letter December 17, 2019": {
+    "uri": "https://canlii.ca/t/1gdqn",
+    "score": 0.5580884218215942,
+    "candidate_id": "1999bcipc10038",
+    "candidate_title": "Workers' Compensation Board, Re",
+    "query_text": "decision | Board’s Letter,\n\nDecember 17, 2019",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1gdqn",
+        "score": 0.5580884218215942,
+        "candidate_title": "Workers' Compensation Board, Re"
+      },
+      {
+        "uri": "https://canlii.ca/t/j0flg",
+        "score": 0.5525480508804321,
+        "candidate_title": "A.L.W. v T.B."
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0126",
+        "score": 0.5431078672409058,
+        "candidate_title": "decision"
+      }
+    ]
+  },
+  "Colette Benson and CRC Open Camp and Catering Ltd. v. Director, Regional Compliance, Lower Athabasca Region, Alberta Environment and Parks": {
+    "uri": "https://canlii.ca/t/j8x7w",
+    "score": 0.8427083492279053,
+    "candidate_id": "2019abplab25",
+    "candidate_title": "Colette Benson and CRC Open Camp and Catering Ltd. v. Director, Regional Compliance, Lower Athabasca Region, Alberta Environment and Parks",
+    "query_text": "decision | Reconsideration Decision: <i>Colette Benson\n\nand CRC Open Camp and Catering Ltd.</i> v. <i>Director, Regional Compliance,\n\nLower Athabasca Region, Alberta Environment and Parks</i> (20 December 2019) | Reconsideration Decision: <i>Colette Benson and CRC Open Camp and\n\nCatering Ltd.</i> v. <i>Director, Regional Compliance, Lower Athabasca Region,\n\nAlberta Environment and Parks</i> (20 December 2019) | Reconsideration\n\nDecision: <i>Colette Benson and CRC Open Camp and Catering Ltd. </i>v<i>.\n\nDirector, Regional Compliance, Lower Athabasca Region, Alberta Environment and\n\nParks </i> | Appeal No. 18-0015-RD (A.P.L.A.B.), 2019 ABPLAB 25 | Appeal No. 18-0015-RD\n\n(A.P.L.A.B.), 2019 ABPLAB 25 | (20 December 2019), Appeal No. 18-0015-RD (A.P.L.A.B.), 2019 ABPLAB\n\n25",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j8x7w",
+        "score": 0.8427083492279053,
+        "candidate_title": "Colette Benson and CRC Open Camp and Catering Ltd. v. Director, Regional Compliance, Lower Athabasca Region, Alberta Environment and Parks"
+      },
+      {
+        "uri": "https://canlii.ca/t/j2cfc",
+        "score": 0.6552476286888123,
+        "candidate_title": "Gionet et al. v. Director, Lower Athabasca Region, Alberta Environment and Parks"
+      },
+      {
+        "uri": "https://canlii.ca/t/jrch0",
+        "score": 0.6327569484710693,
+        "candidate_title": "Cherokee Canada Inc. et al. v. Director, Regional Compliance, Red Deer-North Saskatchewan Region, Alberta Environment and Parks, 16-055-056, 17-073-084, and 18-005-010-R"
+      }
+    ]
+  },
+  "Re 0896022 B.C. Ltd.": {
+    "uri": "https://canlii.ca/t/gxp28",
+    "score": 0.6283631324768066,
+    "candidate_id": "2017bcsc303",
+    "candidate_title": "8640025 Canada Inc. (Re)",
+    "query_text": "decision | 0896022\n\nB.C. Ltd., Re | 2016 CarswellBC 2711",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gxp28",
+        "score": 0.6283631324768066,
+        "candidate_title": "8640025 Canada Inc. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/hq2r0",
+        "score": 0.625212550163269,
+        "candidate_title": "667895 B.C. Ltd. v. Delta (Corporation)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j5jkc",
+        "score": 0.614635705947876,
+        "candidate_title": "Forjay Management Ltd. v. 625536 B.C. Ltd."
+      }
+    ]
+  },
+  "Baker v. Canada (Minister of Citizenship and Immigration)": {
+    "uri": "https://canlii.ca/t/1fqlk",
+    "score": 0.8374245166778564,
+    "candidate_id": "1999csc-scc41",
+    "candidate_title": "Baker v. Canada (Minister of Citizenship and Immigration)",
+    "query_text": "decision | Baker | Canada (Minister of Citizenship and\n\nImmigration) | Baker\n\nv. Canada (Minister of Citizenship and Immigration) | [1999] 2 S.C.R. 817",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1fqlk",
+        "score": 0.8374245166778564,
+        "candidate_title": "Baker v. Canada (Minister of Citizenship and Immigration)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqlj",
+        "score": 0.812602698802948,
+        "candidate_title": "Baker c. Canada (Ministre de la Citoyenneté et de l'Immigration)"
+      },
+      {
+        "uri": "https://canlii.ca/t/51wf",
+        "score": 0.659677267074585,
+        "candidate_title": "Suresh v. Canada (Minister of Citizenship and Immigration)"
+      }
+    ]
+  },
+  "Re London (City) and CUPE, Local 101 (Idzkowski)": {
+    "uri": "https://synthetic.leread.ca/gold/G0314",
+    "score": 0.8781763315200806,
+    "candidate_id": "gold-G0314",
+    "candidate_title": "London (City) and CUPE, Local 101 (Idzkowski), Re",
+    "query_text": "decision | London\n\n(City) and CUPE, Local 101 (Idzkowski), Re | [2017] O.L.A.A. No. 150",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0314",
+        "score": 0.8781763315200806,
+        "candidate_title": "London (City) and CUPE, Local 101 (Idzkowski), Re"
+      },
+      {
+        "uri": "https://canlii.ca/t/jmx6v",
+        "score": 0.5878593921661377,
+        "candidate_title": "Toronto (City) and C.U.P.E., Loc. 79 (Wilson) (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/dlx",
+        "score": 0.5783223509788513,
+        "candidate_title": "Toronto (City) v. C.U.P.E., Local 79"
+      }
+    ]
+  },
+  "Knight v. Indian Head School Division, No. 19": {
+    "uri": "https://canlii.ca/t/1fszg",
+    "score": 0.8470468521118164,
+    "candidate_id": "1990csc-scc27",
+    "candidate_title": "Knight v. Indian Head School Division No. 19",
+    "query_text": "decision | Knight | Indian Head School Division, No. 19 | [1990] 1 S.C.R. 653",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1fszg",
+        "score": 0.8470468521118164,
+        "candidate_title": "Knight v. Indian Head School Division No. 19"
+      },
+      {
+        "uri": "https://canlii.ca/t/1ftzq",
+        "score": 0.561474084854126,
+        "candidate_title": "Winnipeg School Division No. 1 v. Craton"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fsz4",
+        "score": 0.5614205598831177,
+        "candidate_title": "Mahe v. Alberta"
+      }
+    ]
+  }
+}

@@ -1,0 +1,283 @@
+
+======================================================================
+BATCH RESOLUTION EVALUATION (uri)
+======================================================================
+Batch folder: output_coref/test_coref_lora_Qwen3.8-27B_train+silver_coref_r16_a32_lr0.0001_ep2_q4bit_s42_from-test_qwen38-27b-trained-all_DEC_fs6_greedy_paragraph_long-final
+Split: test
+File suffix: _resolution.html
+======================================================================
+Found 26 evaluation pair(s)
+
+
+Level-3 (uri) batch evaluation — 26 file pair(s)
+======================================================================
+
+[1/26] 1983CanLII2967L.html
+  tp:   39  |  P: 79.6%  R: 76.5%  F1: 78.0%
+
+[2/26] 1993CanLII3004FCA.html
+  tp:  243  |  P: 57.2%  R: 44.3%  F1: 49.9%
+
+[3/26] 1993NSSC71.html
+  tp:   34  |  P: 58.6%  R: 47.9%  F1: 52.7%
+
+[4/26] 1997CanLII11497.html
+  tp:    4  |  P: 4.2%  R: 4.0%  F1: 4.1%
+
+[5/26] 1999CanLII7320(ONCA).html
+  tp:   99  |  P: 58.2%  R: 36.5%  F1: 44.9%
+
+[6/26] 2001BCSC1342.html
+  tp:   54  |  P: 60.0%  R: 57.4%  F1: 58.7%
+
+[7/26] 2001CanLII21117.html
+  tp:  182  |  P: 60.1%  R: 56.5%  F1: 58.2%
+
+[8/26] 2002SCC33.html
+  tp:  254  |  P: 84.7%  R: 77.4%  F1: 80.9%
+
+[9/26] 2003MBCA71.html
+  tp:   36  |  P: 65.5%  R: 75.0%  F1: 69.9%
+
+[10/26] 2005NLTD57.html
+  tp:   35  |  P: 64.8%  R: 43.8%  F1: 52.2%
+
+[11/26] 2005QCCA437.html
+  tp:   69  |  P: 67.6%  R: 60.0%  F1: 63.6%
+
+[12/26] 2009BCHRT256.html
+  tp:   54  |  P: 32.9%  R: 34.4%  F1: 33.6%
+
+[13/26] 2009NUCA3.html
+  tp:   34  |  P: 68.0%  R: 65.4%  F1: 66.7%
+
+[14/26] 2009PECA12.html
+  tp:   65  |  P: 71.4%  R: 74.7%  F1: 73.0%
+
+[15/26] 2010SKQB255.html
+  tp:   68  |  P: 81.9%  R: 66.7%  F1: 73.5%
+
+[16/26] 2012SKCA24.html
+  tp:   39  |  P: 92.9%  R: 88.6%  F1: 90.7%
+
+[17/26] 2013ONAFRAAT18.html
+  tp:   22  |  P: 66.7%  R: 55.0%  F1: 60.3%
+
+[18/26] 2014CanLII36807PELRB.html
+  tp:   67  |  P: 31.3%  R: 27.6%  F1: 29.3%
+
+[19/26] 2015NSSC25.html
+  tp:  139  |  P: 64.4%  R: 47.0%  F1: 54.3%
+
+[20/26] 2016QCCS1184.html
+  tp:   34  |  P: 41.5%  R: 39.1%  F1: 40.2%
+
+[21/26] 2017ABCA157.html
+  tp:  127  |  P: 37.8%  R: 42.1%  F1: 39.8%
+
+[22/26] 2018NSOIPC2.html
+  tp:  189  |  P: 73.3%  R: 69.7%  F1: 71.5%
+
+[23/26] 2019QCCA1492.html
+  tp:  962  |  P: 68.7%  R: 67.8%  F1: 68.3%
+
+[24/26] 2020ABPLAB11.html
+  tp:   42  |  P: 61.8%  R: 65.6%  F1: 63.6%
+
+[25/26] 2020BCHPRB101.html
+  tp:   97  |  P: 85.1%  R: 65.1%  F1: 73.8%
+
+[26/26] 2020FCA63.html
+  tp:  118  |  P: 71.1%  R: 72.8%  F1: 72.0%
+
+======================================================================
+
+╔════════════════════════════════════════════════════════════════════╗
+║         LEVEL 3 – URI RESOLUTION (PRECISION / RECALL / F1)         ║
+╚════════════════════════════════════════════════════════════════════╝
+
+  Evaluated attribute : uri
+  Agreement criterion : exact match (case-insensitive, stripped)
+  Counted instances   : gold spans with a REAL uri value only
+                        (uri="none" and absent uri are always excluded)
+
+──────────────────────────────────────────────────────────────────────────────
+  OVERALL
+──────────────────────────────────────────────────────────────────────────────
+
+  TP                          :   3106
+  FN - wrong uri (matched)    :    844
+  FN - no uri produced        :    155
+  FN - mention never extracted:   1399
+  FP - spurious span w/ uri   :   1068
+  Skipped (gold uri=none)     :   7945
+
+  PRECISION                   :     61.90%
+  RECALL                      :     56.43%
+  F1                          :     59.04%
+
+  (diagnostic) resolver-only accuracy, i.e. Level-1-matched spans only
+  ACCURACY | extraction OK    :     75.66%  (4105 instances)
+
+──────────────────────────────────────────────────────────────────────────────
+  PER-LABEL BREAKDOWN
+──────────────────────────────────────────────────────────────────────────────
+
+  Key                                 TP    FN    FP    Prec     Rec      F1
+  ──────────────────────────────────────────────────────────────────────────
+  decision                          1575  1079   769   67.2%   59.3%   63.0%
+  legislation                       1342  1138  1015   56.9%   54.1%   55.5%
+  secondary sources                  189   181   128   59.6%   51.1%   55.0%
+
+──────────────────────────────────────────────────────────────────────────────
+  PER-CATEGORY BREAKDOWN
+──────────────────────────────────────────────────────────────────────────────
+
+  Key                                 TP    FN    FP    Prec     Rec      F1
+  ──────────────────────────────────────────────────────────────────────────
+  decision                          1575  1079   769   67.2%   59.3%   63.0%
+  legislation                       1342  1138  1015   56.9%   54.1%   55.5%
+  secondary sources                  189   181   128   59.6%   51.1%   55.0%
+
+══════════════════════════════════════════════════════════════════════════════
+
+  Macro F1 (mean per-document F1): 58.61%
+  Documents evaluated: 26/26
+
+
+Level-3 (uri) batch evaluation [OVERLAP — comparison] — 26 file pair(s)
+======================================================================
+
+[1/26] 1983CanLII2967L.html
+  tp:   40  |  P: 81.6%  R: 78.4%  F1: 80.0%
+
+[2/26] 1993CanLII3004FCA.html
+  tp:  271  |  P: 63.8%  R: 49.4%  F1: 55.6%
+
+[3/26] 1993NSSC71.html
+  tp:   37  |  P: 63.8%  R: 52.1%  F1: 57.4%
+
+[4/26] 1997CanLII11497.html
+  tp:    4  |  P: 4.2%  R: 4.0%  F1: 4.1%
+
+[5/26] 1999CanLII7320(ONCA).html
+  tp:  140  |  P: 82.4%  R: 51.7%  F1: 63.5%
+
+[6/26] 2001BCSC1342.html
+  tp:   63  |  P: 70.0%  R: 67.0%  F1: 68.5%
+
+[7/26] 2001CanLII21117.html
+  tp:  190  |  P: 62.7%  R: 59.0%  F1: 60.8%
+
+[8/26] 2002SCC33.html
+  tp:  261  |  P: 87.0%  R: 79.6%  F1: 83.1%
+
+[9/26] 2003MBCA71.html
+  tp:   40  |  P: 72.7%  R: 83.3%  F1: 77.7%
+
+[10/26] 2005NLTD57.html
+  tp:   47  |  P: 87.0%  R: 58.8%  F1: 70.1%
+
+[11/26] 2005QCCA437.html
+  tp:   76  |  P: 74.5%  R: 66.1%  F1: 70.0%
+
+[12/26] 2009BCHRT256.html
+  tp:   54  |  P: 32.9%  R: 34.4%  F1: 33.6%
+
+[13/26] 2009NUCA3.html
+  tp:   36  |  P: 72.0%  R: 69.2%  F1: 70.6%
+
+[14/26] 2009PECA12.html
+  tp:   74  |  P: 81.3%  R: 85.1%  F1: 83.1%
+
+[15/26] 2010SKQB255.html
+  tp:   70  |  P: 84.3%  R: 68.6%  F1: 75.7%
+
+[16/26] 2012SKCA24.html
+  tp:   37  |  P: 88.1%  R: 84.1%  F1: 86.0%
+
+[17/26] 2013ONAFRAAT18.html
+  tp:   24  |  P: 72.7%  R: 60.0%  F1: 65.8%
+
+[18/26] 2014CanLII36807PELRB.html
+  tp:   74  |  P: 34.6%  R: 30.5%  F1: 32.4%
+
+[19/26] 2015NSSC25.html
+  tp:  163  |  P: 75.5%  R: 55.1%  F1: 63.7%
+
+[20/26] 2016QCCS1184.html
+  tp:   34  |  P: 41.5%  R: 39.1%  F1: 40.2%
+
+[21/26] 2017ABCA157.html
+  tp:  162  |  P: 48.2%  R: 53.6%  F1: 50.8%
+
+[22/26] 2018NSOIPC2.html
+  tp:  194  |  P: 75.2%  R: 71.6%  F1: 73.3%
+
+[23/26] 2019QCCA1492.html
+  tp:  998  |  P: 71.3%  R: 70.3%  F1: 70.8%
+
+[24/26] 2020ABPLAB11.html
+  tp:   53  |  P: 77.9%  R: 82.8%  F1: 80.3%
+
+[25/26] 2020BCHPRB101.html
+  tp:  102  |  P: 89.5%  R: 68.5%  F1: 77.6%
+
+[26/26] 2020FCA63.html
+  tp:  130  |  P: 78.3%  R: 80.2%  F1: 79.3%
+
+======================================================================
+
+╔════════════════════════════════════════════════════════════════════╗
+║         LEVEL 3 – URI RESOLUTION (PRECISION / RECALL / F1)         ║
+╚════════════════════════════════════════════════════════════════════╝
+
+  Evaluated attribute : uri
+  Agreement criterion : exact match (case-insensitive, stripped)
+  Mention matching    : OVERLAP (same label + intersecting offsets, comparison)
+  Counted instances   : gold spans with a REAL uri value only
+                        (uri="none" and absent uri are always excluded)
+
+──────────────────────────────────────────────────────────────────────────────
+  OVERALL
+──────────────────────────────────────────────────────────────────────────────
+
+  TP                          :   3374
+  FN - wrong uri (matched)    :    955
+  FN - no uri produced        :    192
+  FN - mention never extracted:    983
+  FP - spurious span w/ uri   :    688
+  Skipped (gold uri=none)     :   8451
+
+  PRECISION                   :     67.25%
+  RECALL                      :     61.30%
+  F1                          :     64.14%
+
+  (diagnostic) resolver-only accuracy, i.e. Level-1-matched spans only
+  ACCURACY | extraction OK    :     74.63%  (4521 instances)
+
+──────────────────────────────────────────────────────────────────────────────
+  PER-LABEL BREAKDOWN
+──────────────────────────────────────────────────────────────────────────────
+
+  Key                                 TP    FN    FP    Prec     Rec      F1
+  ──────────────────────────────────────────────────────────────────────────
+  decision                          1748   906   596   74.6%   65.9%   69.9%
+  legislation                       1394  1086   962   59.2%   56.2%   57.7%
+  secondary sources                  232   138    85   73.2%   62.7%   67.5%
+
+──────────────────────────────────────────────────────────────────────────────
+  PER-CATEGORY BREAKDOWN
+──────────────────────────────────────────────────────────────────────────────
+
+  Key                                 TP    FN    FP    Prec     Rec      F1
+  ──────────────────────────────────────────────────────────────────────────
+  decision                          1748   906   596   74.6%   65.9%   69.9%
+  legislation                       1394  1086   962   59.2%   56.2%   57.7%
+  secondary sources                  232   138    85   73.2%   62.7%   67.5%
+
+══════════════════════════════════════════════════════════════════════════════
+
+  Macro F1 (mean per-document F1): 64.39%
+  Documents evaluated: 26/26
+
