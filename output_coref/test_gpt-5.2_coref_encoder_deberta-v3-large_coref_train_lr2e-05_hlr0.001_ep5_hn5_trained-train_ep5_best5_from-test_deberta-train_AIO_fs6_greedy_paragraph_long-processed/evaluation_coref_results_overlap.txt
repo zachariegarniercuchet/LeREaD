@@ -1,0 +1,39 @@
+
+======================================================================
+BATCH COREF EVALUATION
+======================================================================
+Batch folder: output_coref/test_gpt-5.2_coref_encoder_deberta-v3-large_coref_train_lr2e-05_hlr0.001_ep5_hn5_trained-train_ep5_best5_from-test_deberta-train_AIO_fs6_greedy_paragraph_long-processed
+Split: test
+Match mode: id
+======================================================================
+Found 37 evaluation pair(s)
+
+
+=== Aggregate over 37 document(s) ===
+┌──────────┬────────────┬────────────┬────────────┐
+│ Metric   │ Precision  │ Recall     │ F1         │
+├──────────┼────────────┼────────────┼────────────┤
+│ MUC      │ 0.1282     │ 0.1341     │ 0.1311     │
+│ B3       │ 0.0920     │ 0.0953     │ 0.0936     │
+│ CEAF_e   │ 0.1185     │ 0.1471     │ 0.1313     │
+│ LEA      │ 0.0291     │ 0.0285     │ 0.0288     │
+└──────────┴────────────┴────────────┴────────────┘
+CoNLL average F1 (MUC/B3/CEAF_e): 0.1187
+
+
+======================================================================
+OVERLAP ALIGNMENT (comparison — main metric remains EXACT above)
+Mentions align on same label + overlapping character offsets.
+======================================================================
+
+=== Aggregate over 37 document(s) [OVERLAP] ===
+┌──────────┬────────────┬────────────┬────────────┐
+│ Metric   │ Precision  │ Recall     │ F1         │
+├──────────┼────────────┼────────────┼────────────┤
+│ MUC      │ 0.1282     │ 0.1341     │ 0.1311     │
+│ B3       │ 0.0920     │ 0.0953     │ 0.0936     │
+│ CEAF_e   │ 0.1185     │ 0.1471     │ 0.1313     │
+│ LEA      │ 0.0291     │ 0.0285     │ 0.0288     │
+└──────────┴────────────┴────────────┴────────────┘
+CoNLL average F1 (MUC/B3/CEAF_e): 0.1187
+

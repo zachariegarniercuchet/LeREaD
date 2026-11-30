@@ -1,0 +1,482 @@
+{
+  "Rule\n\n20A": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.5378966331481934,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation | 20A",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.5378966331481934,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vzg",
+        "score": 0.5326808094978333,
+        "candidate_title": "Public Safety Act, 2002"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.530032753944397,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "King’s Bench Rule": {
+    "uri": "https://canlii.ca/t/56wgf",
+    "score": 0.7502121329307556,
+    "candidate_id": "l28366!28366-current-1",
+    "candidate_title": "Court of King's Bench Rules",
+    "query_text": "legislation | King’s Bench Rule | s\n\nBench Rules | Queen | s\n\nBench Rule | ’s Bench Rules | 19",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56wgf",
+        "score": 0.7502121329307556,
+        "candidate_title": "Court of King's Bench Rules"
+      },
+      {
+        "uri": "https://canlii.ca/t/5666v",
+        "score": 0.7498728632926941,
+        "candidate_title": "Court of King's Bench Rules"
+      },
+      {
+        "uri": "https://canlii.ca/t/56w0m",
+        "score": 0.6590046286582947,
+        "candidate_title": "The Court of King's Bench Act"
+      }
+    ]
+  },
+  "The Court of King’s Act": {
+    "uri": "https://canlii.ca/t/56w0m",
+    "score": 0.7823268175125122,
+    "candidate_id": "l29375!29375-current-1",
+    "candidate_title": "The Court of King's Bench Act",
+    "query_text": "legislation | The Court of King’s Act | The Court of King's Bench Act | C.C.S.M. c. C280",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56w0m",
+        "score": 0.7823268175125122,
+        "candidate_title": "The Court of King's Bench Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56wgf",
+        "score": 0.6306408643722534,
+        "candidate_title": "Court of King's Bench Rules"
+      },
+      {
+        "uri": "https://canlii.ca/t/5666v",
+        "score": 0.6305002570152283,
+        "candidate_title": "Court of King's Bench Rules"
+      }
+    ]
+  },
+  "Thermo Applicators\n\nInc. v. CIR Mechanical Installations Ltd. et al": {
+    "uri": "https://canlii.ca/t/gv0c5",
+    "score": 0.8250876665115356,
+    "candidate_id": "2016mbca94",
+    "candidate_title": "Thermo Applicators Inc v CIR Mechanical Installations Ltd et al",
+    "query_text": "decision | Thermo Applicators\n\nInc. v. CIR Mechanical Installations Ltd. et al | Thermo Applicators\n\nInc. | 2016 MBCA 94",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gv0c5",
+        "score": 0.8250876665115356,
+        "candidate_title": "Thermo Applicators Inc v CIR Mechanical Installations Ltd et al"
+      },
+      {
+        "uri": "https://canlii.ca/t/g6n0m",
+        "score": 0.5430667400360107,
+        "candidate_title": "Sunnyday Heating and Air Conditioning Ltd. v. 6125328 Manitoba Ltd. et al"
+      },
+      {
+        "uri": "https://canlii.ca/t/2f0vz",
+        "score": 0.5170425176620483,
+        "candidate_title": "Northwestern Mechanical Installations Ltd. v. Yukon Construction Co. Ltd."
+      }
+    ]
+  },
+  "GFK Capital Base Corp. v. Fernando": {
+    "uri": "https://canlii.ca/t/gbg0x",
+    "score": 0.7653368711471558,
+    "candidate_id": "1993mbca1000035",
+    "candidate_title": "GFK Capital Base Corp. v. Fernando",
+    "query_text": "decision | GFK Capital Base Corp. v. Fernando | GFK | 1993 CarswellMan 150 (MBCA) (WL)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gbg0x",
+        "score": 0.7653368711471558,
+        "candidate_title": "GFK Capital Base Corp. v. Fernando"
+      },
+      {
+        "uri": "https://canlii.ca/t/hpljj",
+        "score": 0.522179126739502,
+        "candidate_title": "Wolfe et al v Taylor et al"
+      },
+      {
+        "uri": "https://canlii.ca/t/j21j7",
+        "score": 0.5164977312088013,
+        "candidate_title": "Input Capital Corp. v Gustafson"
+      }
+    ]
+  },
+  ")": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5738510489463806,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5738510489463806,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5722968578338623,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5619005560874939,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "De Rzonca v.\n\nKummerfield(1956)": {
+    "uri": "https://canlii.ca/t/gdbtn",
+    "score": 0.7912960052490234,
+    "candidate_id": "1956mbca1000010",
+    "candidate_title": "De Rzonca v. Kummerfield",
+    "query_text": "decision | <span style=\"font-size:\n\n11.0pt\"><i><span style=\"border:none windowtext 1.0pt;padding:0in\">De Rzonca v.\n\nKummerfield</span></i></span><a href=\"https://nextcanada.westlaw.com/Link/Document/FullText?findType=Y&amp;pubNum=6407&amp;serNum=1956051163&amp;originationContext=document&amp;transitionType=DocumentItem&amp;ppcid=fc9e0966f500456294ea6416ce0e0af3&amp;contextData=(sc.Default)\"><span style=\"font-size:11.0pt;color:windowtext;border:none windowtext 1.0pt;\n\npadding:0in;text-decoration:none\"> (1956)</span></a> | <span style='font-size:11.0pt;font-family:\"Tahoma\",sans-serif'>De Rzonca v.\n\nKummerfield et ux. </span><a href=\"https://advance.lexis.com/search/?pdmfid=1505209&amp;crid=e1dcb269-6be0-44bd-adfe-46c57ed5c297&amp;pdsearchterms=beardy+v.+sass%2C+%5B1997%5D+m.j.+no.+332&amp;pdicsfeatureid=1517129&amp;pdstartin=hlct%3A1%3A11&amp;pdcaseshlctselectedbyuser=false&amp;pdtypeofsearch=searchboxclick&amp;pdsearchtype=SearchBox&amp;pdqttype=or&amp;pdpsf=%3A%3A1&amp;pdquerytemplateid=&amp;ecomp=wzxt9kk&amp;earg=pdpsf&amp;prid=4dde3fdc-683e-495b-811e-b9f458025269\" title=\"Manitoba Reports\"><span style='font-size:11.0pt;font-family:\"Tahoma\",sans-serif;\n\ncolor:windowtext;border:none windowtext 1.0pt;padding:0in;text-decoration:none'>(</span></a> | <span style=\"font-size:11.0pt;color:windowtext;border:none windowtext 1.0pt;\n\npadding:0in;text-decoration:none\">19 W.W.R. 577</span><span style=\"font-size:11.0pt\"> (Man. C.A.)</span> | 1956) | <span style='font-size:11.0pt;font-family:\"Tahoma\",sans-serif;\n\ncolor:windowtext;border:none windowtext 1.0pt;padding:0in;text-decoration:none'>64 Man.R. 215</span><span style='font-size:11.0pt;\n\nfont-family:\"Tahoma\",sans-serif'> (C.A.)</span>",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gdbtn",
+        "score": 0.7912960052490234,
+        "candidate_title": "De Rzonca v. Kummerfield"
+      },
+      {
+        "uri": "https://canlii.ca/t/fslgv",
+        "score": 0.5373135805130005,
+        "candidate_title": "Kuchma v. Rural Municipality of Tache"
+      },
+      {
+        "uri": "https://canlii.ca/t/gbt7m",
+        "score": 0.5260637998580933,
+        "candidate_title": "Polson v. Thomson"
+      }
+    ]
+  },
+  "Sunnyday Heating and\n\nAirconditioning Ltd. v. 6125328 Manitoba Ltd. et al": {
+    "uri": "https://canlii.ca/t/g6n0m",
+    "score": 0.8723503947257996,
+    "candidate_id": "2014mbqb80",
+    "candidate_title": "Sunnyday Heating and Air Conditioning Ltd. v. 6125328 Manitoba Ltd. et al",
+    "query_text": "decision | Sunnyday Heating and\n\nAirconditioning Ltd. v. 6125328 Manitoba Ltd. et al | 2014 MBQB 80",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g6n0m",
+        "score": 0.8723503947257996,
+        "candidate_title": "Sunnyday Heating and Air Conditioning Ltd. v. 6125328 Manitoba Ltd. et al"
+      },
+      {
+        "uri": "https://canlii.ca/t/gv0c5",
+        "score": 0.6524539589881897,
+        "candidate_title": "Thermo Applicators Inc v CIR Mechanical Installations Ltd et al"
+      },
+      {
+        "uri": "https://canlii.ca/t/27rnn",
+        "score": 0.5870375037193298,
+        "candidate_title": "Esquire Heating & Air Conditioning Ltd. v. Hoffman"
+      }
+    ]
+  },
+  "Beardy v.\n\nSass": {
+    "uri": "https://canlii.ca/t/gc97g",
+    "score": 0.7433213591575623,
+    "candidate_id": "1997mbca1000070",
+    "candidate_title": "Beardy v. Sass et al.",
+    "query_text": "decision | Beardy v.\n\nSass | Beardy | [1997] M.J. No. 332 (CA) (QL)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gc97g",
+        "score": 0.7433213591575623,
+        "candidate_title": "Beardy v. Sass et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/gwvgp",
+        "score": 0.5084691047668457,
+        "candidate_title": "Assembly of Manitoba Chiefs v Canada (Attorney General) et al"
+      },
+      {
+        "uri": "https://canlii.ca/t/fwfft",
+        "score": 0.5031665563583374,
+        "candidate_title": "Manitoba Metis Federation Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "Metropolitan\n\nToronto Condominium Coloration No. 706 v. Bardmore Developments Ltd.": {
+    "uri": "https://canlii.ca/t/g1gs6",
+    "score": 0.8152315616607666,
+    "candidate_id": "1991onca1000023",
+    "candidate_title": "Metropolitan Toronto Condominium Corporation No. 706 v. Bardmore Developments Ltd. (C.A.)",
+    "query_text": "decision | Metropolitan\n\nToronto Condominium Coloration No. 706 v. Bardmore Developments Ltd. | (1991), | 3 O.R. (3d) 278",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g1gs6",
+        "score": 0.8152315616607666,
+        "candidate_title": "Metropolitan Toronto Condominium Corporation No. 706 v. Bardmore Developments Ltd. (C.A.)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1l84s",
+        "score": 0.5500173568725586,
+        "candidate_title": "Peel Condominium Corporation No. 33 v. Johnson"
+      },
+      {
+        "uri": "https://canlii.ca/t/jhb2z",
+        "score": 0.5476047992706299,
+        "candidate_title": "Mawji v. York Condominium Corporation No. 415"
+      }
+    ]
+  },
+  "Schaworski v. Unrau": {
+    "uri": "https://canlii.ca/t/k7b5d",
+    "score": 0.7075259685516357,
+    "candidate_id": "2024mbkb150",
+    "candidate_title": "Schaworski v. Unrau",
+    "query_text": "decision | Schaworski v. Unrau | Schaworski",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/k7b5d",
+        "score": 0.7075259685516357,
+        "candidate_title": "Schaworski v. Unrau"
+      },
+      {
+        "uri": "https://canlii.ca/t/gnd6x",
+        "score": 0.5411010980606079,
+        "candidate_title": "Shaw v. Arndt"
+      },
+      {
+        "uri": "https://canlii.ca/t/gmnw3",
+        "score": 0.5311082601547241,
+        "candidate_title": "Shahrawan v First Canada ULC"
+      }
+    ]
+  },
+  "MPIC v. Landry": {
+    "uri": "https://canlii.ca/t/1l6zx",
+    "score": 0.7678611278533936,
+    "candidate_id": "2005mbqb141",
+    "candidate_title": "MPIC v. Landry",
+    "query_text": "decision | MPIC v. Landry | Landry | 2005 MBQB 141",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1l6zx",
+        "score": 0.7678611278533936,
+        "candidate_title": "MPIC v. Landry"
+      },
+      {
+        "uri": "https://canlii.ca/t/2bw6q",
+        "score": 0.556851327419281,
+        "candidate_title": "Landry v. McCormick Estate"
+      },
+      {
+        "uri": "https://canlii.ca/t/jpbqq",
+        "score": 0.5071216821670532,
+        "candidate_title": "Ostrowski v. Dubois"
+      }
+    ]
+  },
+  "Ross Southward\n\nTire v. Pyrotech Products": {
+    "uri": "https://canlii.ca/t/1tx0w",
+    "score": 0.8031110763549805,
+    "candidate_id": "1975csc-scc10025",
+    "candidate_title": "Ross Southward Tire v. Pyrotech Products",
+    "query_text": "decision | Ross Southward\n\nTire v. Pyrotech Products | [1976] 2 SCR 35",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1tx0w",
+        "score": 0.8031110763549805,
+        "candidate_title": "Ross Southward Tire v. Pyrotech Products"
+      },
+      {
+        "uri": "https://canlii.ca/t/22wpd",
+        "score": 0.5150275826454163,
+        "candidate_title": "Cotter v. General Petroleums Ltd."
+      },
+      {
+        "uri": "https://canlii.ca/t/gwr9d",
+        "score": 0.5100339651107788,
+        "candidate_title": "Regional Tire Distributors (Saskatchewan) Inc. v Quality Tire Service Ltd."
+      }
+    ]
+  },
+  "Mystar Holdings Ltd. v. 247037 Alberta Ltd.": {
+    "uri": "https://canlii.ca/t/255ld",
+    "score": 0.8387817144393921,
+    "candidate_id": "2009abqb480",
+    "candidate_title": "Mystar Holdings Ltd. v. 247037 Alberta Ltd",
+    "query_text": "decision | Mystar Holdings Ltd. v. 247037 Alberta Ltd. | 2009 ABQB 480",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/255ld",
+        "score": 0.8387817144393921,
+        "candidate_title": "Mystar Holdings Ltd. v. 247037 Alberta Ltd"
+      },
+      {
+        "uri": "https://canlii.ca/t/hx004",
+        "score": 0.6478871703147888,
+        "candidate_title": "Stikeman Elliott LLP v 2083878 Alberta Ltd"
+      },
+      {
+        "uri": "https://canlii.ca/t/j9jdb",
+        "score": 0.6183334589004517,
+        "candidate_title": "1242311 Alberta Ltd v Tricon Developments Inc"
+      }
+    ]
+  },
+  "Ultracuts v. Magicuts": {
+    "uri": "https://canlii.ca/t/k4sqf",
+    "score": 0.7871144413948059,
+    "candidate_id": "2024mbca45",
+    "candidate_title": "Ultracuts v Magicuts",
+    "query_text": "decision | Ultracuts v. Magicuts | 2024 MBCA 45",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/k4sqf",
+        "score": 0.7871144413948059,
+        "candidate_title": "Ultracuts v Magicuts"
+      },
+      {
+        "uri": "https://canlii.ca/t/k0487",
+        "score": 0.7299789786338806,
+        "candidate_title": "Ultracuts v Magicuts"
+      },
+      {
+        "uri": "https://canlii.ca/t/hpljj",
+        "score": 0.45881062746047974,
+        "candidate_title": "Wolfe et al v Taylor et al"
+      }
+    ]
+  },
+  "Limneos v. Knispel": {
+    "uri": "https://canlii.ca/t/1h2zx",
+    "score": 0.8089531660079956,
+    "candidate_id": "2004mbqb118",
+    "candidate_title": "Limneos v. Knispel et al",
+    "query_text": "decision | Limneos v. Knispel | 2004 MBQB 118",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1h2zx",
+        "score": 0.8089531660079956,
+        "candidate_title": "Limneos v. Knispel et al"
+      },
+      {
+        "uri": "https://canlii.ca/t/jpbqq",
+        "score": 0.4854685366153717,
+        "candidate_title": "Ostrowski v. Dubois"
+      },
+      {
+        "uri": "https://canlii.ca/t/1gv1c",
+        "score": 0.4780391454696655,
+        "candidate_title": "Saulnier v. Leblanc"
+      }
+    ]
+  },
+  "Peltier v.\n\nCampanella": {
+    "uri": "https://canlii.ca/t/jz28f",
+    "score": 0.8045196533203125,
+    "candidate_id": "2023mbkb106",
+    "candidate_title": "Peltier v. Campanella",
+    "query_text": "decision | Peltier v.\n\nCampanella | Peltier | 2023 MBKB 106",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jz28f",
+        "score": 0.8045196533203125,
+        "candidate_title": "Peltier v. Campanella"
+      },
+      {
+        "uri": "https://canlii.ca/t/gd2k3",
+        "score": 0.5378882884979248,
+        "candidate_title": "R. v. Pelletier"
+      },
+      {
+        "uri": "https://canlii.ca/t/k1kzl",
+        "score": 0.53500896692276,
+        "candidate_title": "Culligan v. Norman et al."
+      }
+    ]
+  },
+  "Bullen and Leake": {
+    "uri": "https://synthetic.leread.ca/gold/G0388",
+    "score": 0.5186108350753784,
+    "candidate_id": "gold-G0388",
+    "candidate_title": "Precedents of Pleadings",
+    "query_text": "secondary sources | Bullen and Leake",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0388",
+        "score": 0.5186108350753784,
+        "candidate_title": "Precedents of Pleadings"
+      },
+      {
+        "uri": "https://canlii.ca/t/1ftm9",
+        "score": 0.45532315969467163,
+        "candidate_title": "R. v. Bulmer"
+      },
+      {
+        "uri": "https://canlii.ca/t/k2fmh",
+        "score": 0.43115442991256714,
+        "candidate_title": "R. v. Brunelle"
+      }
+    ]
+  },
+  "Court": {
+    "uri": "https://canlii.ca/t/g2s18",
+    "score": 0.5402321815490723,
+    "candidate_id": "2014csc-scc7",
+    "candidate_title": "Hryniak v. Mauldin",
+    "query_text": "secondary sources | Court",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g2s18",
+        "score": 0.5402321815490723,
+        "candidate_title": "Hryniak v. Mauldin"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqp9",
+        "score": 0.5392675995826721,
+        "candidate_title": "Smith v. Jones"
+      },
+      {
+        "uri": "https://canlii.ca/t/1glp0",
+        "score": 0.5356409549713135,
+        "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada"
+      }
+    ]
+  },
+  "June21,2024Practice Direction of the Court of King’s Bench": {
+    "uri": "https://synthetic.leread.ca/gold/G0387",
+    "score": 0.505145788192749,
+    "candidate_id": "gold-G0387",
+    "candidate_title": "Practice Direction 56",
+    "query_text": "secondary sources | 2024 | Practice Direction of the Court of King’s Bench | June",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0387",
+        "score": 0.505145788192749,
+        "candidate_title": "Practice Direction 56"
+      },
+      {
+        "uri": "https://canlii.ca/t/56w0m",
+        "score": 0.4678613245487213,
+        "candidate_title": "The Court of King's Bench Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56jg3",
+        "score": 0.4643619656562805,
+        "candidate_title": "The Court of King's Bench Small Claims Practices Act"
+      }
+    ]
+  }
+}

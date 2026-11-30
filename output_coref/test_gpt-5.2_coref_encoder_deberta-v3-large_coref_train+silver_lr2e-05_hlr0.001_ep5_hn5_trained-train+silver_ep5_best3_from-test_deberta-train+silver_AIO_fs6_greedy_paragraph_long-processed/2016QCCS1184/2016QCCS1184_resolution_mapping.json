@@ -1,0 +1,1130 @@
+{
+  "State Immunity Act": {
+    "uri": "https://canlii.ca/t/lgjj",
+    "score": 0.7926012873649597,
+    "candidate_id": "l12950!12950-current-1",
+    "candidate_title": "State Immunity Act",
+    "query_text": "legislation | State Immunity Act",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/lgjj",
+        "score": 0.7926012873649597,
+        "candidate_title": "State Immunity Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53406",
+        "score": 0.545519232749939,
+        "candidate_title": "Foreign Missions and International Organizations Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0254",
+        "score": 0.5449643135070801,
+        "candidate_title": "Immigration Act"
+      }
+    ]
+  },
+  "Code": {
+    "uri": "https://canlii.ca/t/56v2k",
+    "score": 0.6634304523468018,
+    "candidate_id": "l12792!12792-current-1",
+    "candidate_title": "Criminal Code",
+    "query_text": "legislation | Code",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56v2k",
+        "score": 0.6634304523468018,
+        "candidate_title": "Criminal Code"
+      },
+      {
+        "uri": "https://canlii.ca/t/56lsh",
+        "score": 0.6634304523468018,
+        "candidate_title": "Criminal Code"
+      },
+      {
+        "uri": "https://canlii.ca/t/56jrm",
+        "score": 0.6282976865768433,
+        "candidate_title": "Human Rights Code"
+      }
+    ]
+  },
+  "C": {
+    "uri": "https://canlii.ca/t/56lxl",
+    "score": 0.7161473631858826,
+    "candidate_id": "l38186!38186-current-1",
+    "candidate_title": "Code of Civil Procedure",
+    "query_text": "legislation | C | .P | P | Code of Civil Procedure | .C.P. | .C | C.C.P. | C.C. | . | C.C.P | .C. | .C.P",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56lxl",
+        "score": 0.7161473631858826,
+        "candidate_title": "Code of Civil Procedure"
+      },
+      {
+        "uri": "https://canlii.ca/t/56pg2",
+        "score": 0.7155838012695312,
+        "candidate_title": "Code of Civil Procedure"
+      },
+      {
+        "uri": "https://canlii.ca/t/69m2c",
+        "score": 0.6995507478713989,
+        "candidate_title": "Code de procédure civile"
+      }
+    ]
+  },
+  "Civil\n\nCode of Québec": {
+    "uri": "https://canlii.ca/t/56v3w",
+    "score": 0.775387704372406,
+    "candidate_id": "l6195!6195-current-1",
+    "candidate_title": "Civil Code of Québec",
+    "query_text": "legislation | Civil\n\nCode of Québec | C.C.Q. | . | C.C.Q | C",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56v3w",
+        "score": 0.775387704372406,
+        "candidate_title": "Civil Code of Québec"
+      },
+      {
+        "uri": "https://canlii.ca/t/56lxj",
+        "score": 0.775387704372406,
+        "candidate_title": "Civil Code of Québec"
+      },
+      {
+        "uri": "https://canlii.ca/t/6fw77",
+        "score": 0.7404434680938721,
+        "candidate_title": "Code civil du Québec"
+      }
+    ]
+  },
+  "C.C.,art. 1713": {
+    "uri": "https://canlii.ca/t/56v3w",
+    "score": 0.6240541934967041,
+    "candidate_id": "l6195!6195-current-1",
+    "candidate_title": "Civil Code of Québec",
+    "query_text": "legislation | <i>C.C., </i>art",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56v3w",
+        "score": 0.6240541934967041,
+        "candidate_title": "Civil Code of Québec"
+      },
+      {
+        "uri": "https://canlii.ca/t/56lxj",
+        "score": 0.6240541934967041,
+        "candidate_title": "Civil Code of Québec"
+      },
+      {
+        "uri": "https://canlii.ca/t/6fw77",
+        "score": 0.600569486618042,
+        "candidate_title": "Code civil du Québec"
+      }
+    ]
+  },
+  "RSC 1985, c. S-18": {
+    "uri": "https://canlii.ca/t/7vc6",
+    "score": 0.6056424379348755,
+    "candidate_id": "l12736!12736-current-1",
+    "candidate_title": "Revised Statutes of Canada, 1985 Act",
+    "query_text": "legislation | RSC 1985, c. S-18",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6056424379348755,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.5980819463729858,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/bj0t",
+        "score": 0.5841547250747681,
+        "candidate_title": "Attorney General Statutes Amendment Act, 2018"
+      }
+    ]
+  },
+  "Id.": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778273582458496,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778273582458496,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6432757377624512,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6393356919288635,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "of": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778273582458496,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778273582458496,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6432756781578064,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6393356323242188,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Id.,Art. 1": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778139472007751,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778139472007751,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439382433891296,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395516395568848,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Id.,Annex 1": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778138875961304,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778138875961304,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439381837844849,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395517587661743,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Chevron Corp.v.Yaiguaje": {
+    "uri": "https://canlii.ca/t/gkzns",
+    "score": 0.8139690160751343,
+    "candidate_id": "2015csc-scc42",
+    "candidate_title": "Chevron Corp. v. Yaiguaje",
+    "query_text": "decision | <i>Chevron Corp.</i> v. <i>Yaiguaje</i>",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gkzns",
+        "score": 0.8139690160751343,
+        "candidate_title": "Chevron Corp. v. Yaiguaje"
+      },
+      {
+        "uri": "https://canlii.ca/t/hmskd",
+        "score": 0.7880136370658875,
+        "candidate_title": "Yaiguaje v. Chevron Corporation"
+      },
+      {
+        "uri": "https://canlii.ca/t/j5k5j",
+        "score": 0.5287196636199951,
+        "candidate_title": "Nevsun Resources Ltd. v. Araya"
+      }
+    ]
+  },
+  "Pro Swing": {
+    "uri": "https://canlii.ca/t/1q0dw",
+    "score": 0.6524072885513306,
+    "candidate_id": "2006csc-scc52",
+    "candidate_title": "Pro Swing Inc. v. Elta Golf Inc.",
+    "query_text": "decision | Pro Swing",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1q0dw",
+        "score": 0.6524072885513306,
+        "candidate_title": "Pro Swing Inc. v. Elta Golf Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/1frv7",
+        "score": 0.46306994557380676,
+        "candidate_title": "Swinamer v. Nova Scotia (Attorney General)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1q61t",
+        "score": 0.4572015702724457,
+        "candidate_title": "Club Pro Adult Entertainment Inc. v. Ontario (Attorney General)"
+      }
+    ]
+  },
+  "Cinar": {
+    "uri": "https://canlii.ca/t/1lc3w",
+    "score": 0.8540087938308716,
+    "candidate_id": "2005qccs59537",
+    "candidate_title": "Cinar Corp. c. Weinberg",
+    "query_text": "decision | Cinar | <i>Cinar</i> saga | <i>Cinar Corporation</i> c. <i>Weinberg</i> | 2005 CanLII 27867\n\n(QC CS)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1lc3w",
+        "score": 0.8540087938308716,
+        "candidate_title": "Cinar Corp. c. Weinberg"
+      },
+      {
+        "uri": "https://canlii.ca/t/1l3wm",
+        "score": 0.7377198338508606,
+        "candidate_title": "Cinar Corporation c. Xanthoudakis"
+      },
+      {
+        "uri": "https://canlii.ca/t/gxp28",
+        "score": 0.539863646030426,
+        "candidate_title": "8640025 Canada Inc. (Re)"
+      }
+    ]
+  },
+  "Van Den Brink": {
+    "uri": "https://synthetic.leread.ca/gold/G0511",
+    "score": 0.8723217844963074,
+    "candidate_id": "gold-G0511",
+    "candidate_title": "G. Van Den Brink B.V. c. Heringer",
+    "query_text": "decision | Van Den Brink | <i>G. Van Den Brink B.V.</i> c. <i>Heringer</i> | .E. 94-413\n\n(C.S.)",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0511",
+        "score": 0.8723217844963074,
+        "candidate_title": "G. Van Den Brink B.V. c. Heringer"
+      },
+      {
+        "uri": "https://canlii.ca/t/k3cgk",
+        "score": 0.5470873117446899,
+        "candidate_title": "Brink v. Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dr9k",
+        "score": 0.5163528323173523,
+        "candidate_title": "Ben Vanden Brink Professional Corporation v. Anderson"
+      }
+    ]
+  },
+  "Judgment": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5741609334945679,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5741609334945679,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5711559653282166,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5622638463973999,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "2015 QCCS 5857": {
+    "uri": "https://canlii.ca/t/1vcs5",
+    "score": 0.5752967596054077,
+    "candidate_id": "2007qccs6226",
+    "candidate_title": "Laporte c. Lauzon",
+    "query_text": "decision | 2015 QCCS 5857",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1vcs5",
+        "score": 0.5752967596054077,
+        "candidate_title": "Laporte c. Lauzon"
+      },
+      {
+        "uri": "https://canlii.ca/t/gjh0l",
+        "score": 0.568811297416687,
+        "candidate_title": "86296 Canada Ltd. c. Shoppers Realty Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/29h9c",
+        "score": 0.5103709697723389,
+        "candidate_title": "Gignac c. Marcotte"
+      }
+    ]
+  },
+  "Deloitte & Touche Inc.c.Banque\n\nLaurentienne du Canada": {
+    "uri": "https://canlii.ca/t/1nmmj",
+    "score": 0.8566739559173584,
+    "candidate_id": "1995qcca10924",
+    "candidate_title": "Deloitte & Touche inc. c. Banque laurentienne du Canada",
+    "query_text": "decision | <i>Deloitte &amp; Touche Inc.</i> c. <i>Banque\n\nLaurentienne du Canada</i> | Deloitte &amp; Touche | 1995 CanLII 5463 (QC CA)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1nmmj",
+        "score": 0.8566739559173584,
+        "candidate_title": "Deloitte & Touche inc. c. Banque laurentienne du Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/g13g1",
+        "score": 0.6591752171516418,
+        "candidate_title": "Toronto-Dominion Bank v. Deloitte Haskins & Sells (Gen. Div.)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqr5",
+        "score": 0.5632071495056152,
+        "candidate_title": "Continental Bank Leasing Corp. v. Canada"
+      }
+    ]
+  },
+  "Martinc.Espinhal": {
+    "uri": "https://canlii.ca/t/1ff19",
+    "score": 0.7684085965156555,
+    "candidate_id": "2001qccq371",
+    "candidate_title": "Martin c. Espinhal",
+    "query_text": "decision | <i>Martin</i> c. <i>Espinhal</i> | J.E. | 2001-1193 (C.Q.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1ff19",
+        "score": 0.7684085965156555,
+        "candidate_title": "Martin c. Espinhal"
+      },
+      {
+        "uri": "https://canlii.ca/t/50dn",
+        "score": 0.4942582845687866,
+        "candidate_title": "Nova Scotia (Workers' Compensation Board) v. Martin; Nova Scotia (Workers' Compensation Board) v. Laseur"
+      },
+      {
+        "uri": "https://canlii.ca/t/gvjsp",
+        "score": 0.47194287180900574,
+        "candidate_title": "R. v. Martin"
+      }
+    ]
+  },
+  "Supranote 2,par. 25": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5739340782165527,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5739340782165527,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5713425874710083,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5620054006576538,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "Ste-Angèle de Monnoir (Corp. De)c.Bérubé": {
+    "uri": "https://canlii.ca/t/gpl3j",
+    "score": 0.8376603126525879,
+    "candidate_id": "1986qcca1000300",
+    "candidate_title": "Corporation de Ste-Angèle de Monnoir c Bérubé",
+    "query_text": "decision | <i>Ste-Angèle de Monnoir (Corp. De)</i>\n\nc. <i>Bérubé</i> | [1986] R.D.J. 590 (C.A.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gpl3j",
+        "score": 0.8376603126525879,
+        "candidate_title": "Corporation de Ste-Angèle de Monnoir c Bérubé"
+      },
+      {
+        "uri": "https://canlii.ca/t/5221",
+        "score": 0.5206618309020996,
+        "candidate_title": "Moreau-Bérubé v. New Brunswick (Judicial Council)"
+      },
+      {
+        "uri": "https://canlii.ca/t/601r",
+        "score": 0.5100241899490356,
+        "candidate_title": "Hamel c. Sainte-Anne-de-Beaupré (Ville de)"
+      }
+    ]
+  },
+  "Mayvillec.Union\n\ncanadienne des travailleurs en communication (unité 4)": {
+    "uri": "https://canlii.ca/t/1fc4n",
+    "score": 0.8294342756271362,
+    "candidate_id": "2001qcca64",
+    "candidate_title": "Union canadienne des travailleurs en communication c. Mayville",
+    "query_text": "decision | <i>Mayville</i> c. <i>Union\n\ncanadienne des travailleurs en communication (unité 4)</i> | 2001 CanLII 13212\n\n(QC CA)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1fc4n",
+        "score": 0.8294342756271362,
+        "candidate_title": "Union canadienne des travailleurs en communication c. Mayville"
+      },
+      {
+        "uri": "https://canlii.ca/t/1l7rj",
+        "score": 0.5911332368850708,
+        "candidate_title": "Telus Communications Inc. v. Telecommunications Workers Union"
+      },
+      {
+        "uri": "https://canlii.ca/t/gcf3j",
+        "score": 0.5788787603378296,
+        "candidate_title": "Canadian Telecommunications Union v. Canadian Brotherhood of Transport & General Workers"
+      }
+    ]
+  },
+  ".": {
+    "uri": "https://canlii.ca/t/1chp8",
+    "score": 0.6586860418319702,
+    "candidate_id": "2002qcca10491",
+    "candidate_title": "L.(V.) c. S.(B.)",
+    "query_text": "decision | . | V | <i>L.</i> c. <i>B.S.</i> | REJB 2002-35448 (C.A.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1chp8",
+        "score": 0.6586860418319702,
+        "candidate_title": "L.(V.) c. S.(B.)"
+      },
+      {
+        "uri": "https://canlii.ca/t/ftcqs",
+        "score": 0.5307465195655823,
+        "candidate_title": "E.B. v. Basi"
+      },
+      {
+        "uri": "https://canlii.ca/t/26mxq",
+        "score": 0.5191610455513,
+        "candidate_title": "R. v. Basi"
+      }
+    ]
+  },
+  "2015 SCC 42,par. 43-48": {
+    "uri": "https://canlii.ca/t/gg40r",
+    "score": 0.624543309211731,
+    "candidate_id": "2015csc-scc4",
+    "candidate_title": "Saskatchewan Federation of Labour v. Saskatchewan",
+    "query_text": "decision | 2015 SCC 42",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gg40r",
+        "score": 0.624543309211731,
+        "candidate_title": "Saskatchewan Federation of Labour v. Saskatchewan"
+      },
+      {
+        "uri": "https://canlii.ca/t/gjcjj",
+        "score": 0.6222027540206909,
+        "candidate_title": "R. v. Tatton"
+      },
+      {
+        "uri": "https://canlii.ca/t/g836k",
+        "score": 0.615254282951355,
+        "candidate_title": "R. v. Taylor"
+      }
+    ]
+  },
+  "Exhibit": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5739340782165527,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5739340782165527,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5713425874710083,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5620054006576538,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "new_cluster": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5739340782165527,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5739340782165527,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5713425874710083,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5620054006576538,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  ",": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5739340782165527,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5739340782165527,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5713425874710083,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5620054006576538,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "preamble": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5739340782165527,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5739340782165527,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5713425874710083,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5620054006576538,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "Victuniv.Minister of Revenue (Québec)": {
+    "uri": "https://canlii.ca/t/1z46c",
+    "score": 0.8296516537666321,
+    "candidate_id": "1980csc-scc10133",
+    "candidate_title": "Victuni v. Minister of Revenue of Quebec",
+    "query_text": "decision | <i>Victuni</i> v. <i>Minister of Revenue (Québec)</i> | [1980] 1\n\nS.C.R. 580",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1z46c",
+        "score": 0.8296516537666321,
+        "candidate_title": "Victuni v. Minister of Revenue of Quebec"
+      },
+      {
+        "uri": "https://canlii.ca/t/1mx4m",
+        "score": 0.5956002473831177,
+        "candidate_title": "Gustavson Drilling (1964) Ltd. v. Minister of National Revenue"
+      },
+      {
+        "uri": "https://canlii.ca/t/1ftpf",
+        "score": 0.5877419710159302,
+        "candidate_title": "Finlay v. Canada (Minister of Finance)"
+      }
+    ]
+  },
+  "Centre de\n\ntraitement d’information de crédit (CTIC) inc. (Syndic de)": {
+    "uri": "https://canlii.ca/t/29bw8",
+    "score": 0.8796299695968628,
+    "candidate_id": "2010qccs1514",
+    "candidate_title": "Centre de traitement d'information de crédit (CTIC) inc. (Syndic de)",
+    "query_text": "decision | Centre de\n\ntraitement d’information de crédit (CTIC) inc. (Syndic de) | 2010 QCCS 1514",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/29bw8",
+        "score": 0.8796299695968628,
+        "candidate_title": "Centre de traitement d'information de crédit (CTIC) inc. (Syndic de)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j54ch",
+        "score": 0.5417704582214355,
+        "candidate_title": "CTI Capital valeurs mobilières inc. c. Nassif"
+      },
+      {
+        "uri": "https://canlii.ca/t/1p0ml",
+        "score": 0.5250115394592285,
+        "candidate_title": "GMAC Commercial Credit Corporation - Canada v. T.C.T. Logistics Inc."
+      }
+    ]
+  },
+  "Harp Investments Inc. (Syndic de)": {
+    "uri": "https://synthetic.leread.ca/gold/G0239",
+    "score": 0.8557626008987427,
+    "candidate_id": "gold-G0239",
+    "candidate_title": "Harp Investments Inc. (Syndic de)",
+    "query_text": "decision | Harp Investments Inc. (Syndic de) | [1992] R.J.Q. 1581\n\n(C.S.)",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0239",
+        "score": 0.8557626008987427,
+        "candidate_title": "Harp Investments Inc. (Syndic de)"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0238",
+        "score": 0.6972166895866394,
+        "candidate_title": "Harp Investments QCCA 1992"
+      },
+      {
+        "uri": "https://canlii.ca/t/524l",
+        "score": 0.5134502649307251,
+        "candidate_title": "Harper v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "Yachting\n\n& sports Pigeon inc.(Syndic de)": {
+    "uri": "https://synthetic.leread.ca/gold/G0536",
+    "score": 0.8674396872520447,
+    "candidate_id": "gold-G0536",
+    "candidate_title": "Yachting & sports Pigeon inc. (Syndic de)",
+    "query_text": "decision | <span lang=\"EN-CA\">Yachting\n\n&amp; sports Pigeon inc. </span><span lang=\"FR-CA\">(Syndic de)</span> | J.E. 95-832 (C.S.)",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0536",
+        "score": 0.8674396872520447,
+        "candidate_title": "Yachting & sports Pigeon inc. (Syndic de)"
+      },
+      {
+        "uri": "https://canlii.ca/t/5wdr",
+        "score": 0.58952796459198,
+        "candidate_title": "Pigeon c. Proprio Direct Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/7cxr",
+        "score": 0.5807037949562073,
+        "candidate_title": "Pigeon c. Daigneault"
+      }
+    ]
+  },
+  "Swap-T inc.(Syndic de)": {
+    "uri": "https://canlii.ca/t/1j5mv",
+    "score": 0.7478135228157043,
+    "candidate_id": "2004qccs16098",
+    "candidate_title": "Swap-T Inc. (Faillite), Re",
+    "query_text": "decision | <span lang=\"FR-CA\">Swap-T inc. </span><span lang=\"EN-CA\">(Syndic de)</span> | J.E. 2004-2117 (C.S.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1j5mv",
+        "score": 0.7478135228157043,
+        "candidate_title": "Swap-T Inc. (Faillite), Re"
+      },
+      {
+        "uri": "https://canlii.ca/t/1hddh",
+        "score": 0.5686836242675781,
+        "candidate_title": "Syndicat Northcrest v. Amselem"
+      },
+      {
+        "uri": "https://canlii.ca/t/1frv7",
+        "score": 0.5239648818969727,
+        "candidate_title": "Swinamer v. Nova Scotia (Attorney General)"
+      }
+    ]
+  },
+  "Laportec.Lauzon": {
+    "uri": "https://canlii.ca/t/1vcs5",
+    "score": 0.8394973278045654,
+    "candidate_id": "2007qccs6226",
+    "candidate_title": "Laporte c. Lauzon",
+    "query_text": "decision | <i>Laporte</i> c. <i>Lauzon</i> | 2007 QCCS 6226",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1vcs5",
+        "score": 0.8394973278045654,
+        "candidate_title": "Laporte c. Lauzon"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0294",
+        "score": 0.5409519076347351,
+        "candidate_title": "Laporte QCCA 2008"
+      },
+      {
+        "uri": "https://canlii.ca/t/jk2x5",
+        "score": 0.5282275080680847,
+        "candidate_title": "R. v. Lapointe"
+      }
+    ]
+  },
+  "Lussier Centre du Camion ltéec.GDM Transport inc.": {
+    "uri": "https://canlii.ca/t/1fkzj",
+    "score": 0.8672850131988525,
+    "candidate_id": "2002qccq10275",
+    "candidate_title": "Lussier Centre du camion Ltée c. GDM Transport Inc.",
+    "query_text": "decision | <i>Lussier Centre du Camion ltée</i> c. <i>GDM Transport inc.</i> | (2002), AZ-50110541 (C.Q.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1fkzj",
+        "score": 0.8672850131988525,
+        "candidate_title": "Lussier Centre du camion Ltée c. GDM Transport Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/1chp8",
+        "score": 0.5534166097640991,
+        "candidate_title": "L.(V.) c. S.(B.)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j3n27",
+        "score": 0.5218483209609985,
+        "candidate_title": "Desgagnés Transport Inc. v. Wärtsilä Canada Inc."
+      }
+    ]
+  },
+  "ICI Chèquec.Travel Currency Inc.": {
+    "uri": "https://canlii.ca/t/1jzqz",
+    "score": 0.8697794675827026,
+    "candidate_id": "2005qccs18481",
+    "candidate_title": "I.C.I. Chèque c. Travel Currency Inc.",
+    "query_text": "decision | <i>ICI Chèque</i> c. <i>Travel Currency Inc.</i> | 2005 CanLII 7020 (QC CS)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1jzqz",
+        "score": 0.8697794675827026,
+        "candidate_title": "I.C.I. Chèque c. Travel Currency Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/1wh8q",
+        "score": 0.5194576382637024,
+        "candidate_title": "Carter v. Travelex Canada Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/j8g0d",
+        "score": 0.49557894468307495,
+        "candidate_title": "9255-2504 Québec Inc. v. Canada"
+      }
+    ]
+  },
+  "Italsav, s.r.l.c.Dynafund Ltd.": {
+    "uri": "https://canlii.ca/t/fmdfk",
+    "score": 0.862302303314209,
+    "candidate_id": "2011qccs3643",
+    "candidate_title": "Italsav, s.r.l. c. Dynafund Ltd.",
+    "query_text": "decision | <i>Italsav, s.r.l.</i> c. <i>Dynafund Ltd.</i> | 2011\n\nQCCS 3643",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fmdfk",
+        "score": 0.862302303314209,
+        "candidate_title": "Italsav, s.r.l. c. Dynafund Ltd."
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqdm",
+        "score": 0.458122581243515,
+        "candidate_title": "États-Unis d'Amérique c. Dynar"
+      },
+      {
+        "uri": "https://canlii.ca/t/fpc06",
+        "score": 0.43918055295944214,
+        "candidate_title": "Copthorne Holdings Ltd. v. Canada"
+      }
+    ]
+  },
+  "Impulsora Turistica de Occidente, S.A.\n\nde C.V.v.Transat Tours Canada Inc.": {
+    "uri": "https://canlii.ca/t/1rkd9",
+    "score": 0.8238953351974487,
+    "candidate_id": "2007csc-scc20",
+    "candidate_title": "Impulsora Turistica de Occidente, S.A. de C.V. v. Transat Tours Canada Inc.",
+    "query_text": "decision | <i>Impulsora Turistica de Occidente, S.A.\n\nde C.V.</i> v. <i>Transat Tours Canada Inc.</i> | ICI Chèque | 2007 SCC 20",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1rkd9",
+        "score": 0.8238953351974487,
+        "candidate_title": "Impulsora Turistica de Occidente, S.A. de C.V. v. Transat Tours Canada Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/1jzqz",
+        "score": 0.6207672357559204,
+        "candidate_title": "I.C.I. Chèque c. Travel Currency Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/1rmr1",
+        "score": 0.5130115151405334,
+        "candidate_title": "Canadian Western Bank v. Alberta"
+      }
+    ]
+  },
+  "Cinar Corporationc.Xanthoudakis": {
+    "uri": "https://canlii.ca/t/1l3wm",
+    "score": 0.8384737968444824,
+    "candidate_id": "2005qccs58869",
+    "candidate_title": "Cinar Corporation c. Xanthoudakis",
+    "query_text": "decision | <i>Cinar Corporation</i> c. <i>Xanthoudakis</i> | 2005 CanLII\n\n23655 (C.S.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1l3wm",
+        "score": 0.8384737968444824,
+        "candidate_title": "Cinar Corporation c. Xanthoudakis"
+      },
+      {
+        "uri": "https://canlii.ca/t/1lc3w",
+        "score": 0.7089979648590088,
+        "candidate_title": "Cinar Corp. c. Weinberg"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0535",
+        "score": 0.5579716563224792,
+        "candidate_title": "Xanthoudakis QCCA 2005"
+      }
+    ]
+  },
+  "par. 10-11": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5739340782165527,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5739340782165527,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5713425874710083,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5620054006576538,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "Kuwait Airways Corporationc.Iraqi Airways Company": {
+    "uri": "https://canlii.ca/t/27g99",
+    "score": 0.88631272315979,
+    "candidate_id": "2010qccs53",
+    "candidate_title": "Kuwait Airways Corporation c. Iraqi Airways Company",
+    "query_text": "decision | <i>Kuwait Airways Corporation</i> c. <i>Iraqi Airways Company</i> | 2010 QCCS 53",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/27g99",
+        "score": 0.88631272315979,
+        "candidate_title": "Kuwait Airways Corporation c. Iraqi Airways Company"
+      },
+      {
+        "uri": "https://canlii.ca/t/g1xv6",
+        "score": 0.5436046123504639,
+        "candidate_title": "Instrubel, n.v. c. Iraq (Ministry of Industry of the Republic of)"
+      },
+      {
+        "uri": "https://canlii.ca/t/hx53j",
+        "score": 0.5411005020141602,
+        "candidate_title": "Instrubel c. Republic of Iraq"
+      }
+    ]
+  },
+  "J. Walker,Castel & Walker:Canadian Conflict of Laws(6th ed. (loose-leaf)), atp. 11-52": {
+    "uri": "https://synthetic.leread.ca/gold/G0120",
+    "score": 0.7208296060562134,
+    "candidate_id": "gold-G0120",
+    "candidate_title": "Castel & Walker: Canadian Conflict of Laws",
+    "query_text": "secondary sources | Canadian Conflict of Laws | J. Walker, <i>Castel &amp; Walker</i>",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0120",
+        "score": 0.7208296060562134,
+        "candidate_title": "Castel & Walker: Canadian Conflict of Laws"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0190",
+        "score": 0.5094877481460571,
+        "candidate_title": "Droit international privé québecois"
+      },
+      {
+        "uri": "https://canlii.ca/t/gwfxp",
+        "score": 0.4982604682445526,
+        "candidate_title": "Re Walker et al. and Attorney-General for Ontario"
+      }
+    ]
+  },
+  "Walker": {
+    "uri": "https://canlii.ca/t/gwfxp",
+    "score": 0.5766744017601013,
+    "candidate_id": "1970onhcj1000223",
+    "candidate_title": "Re Walker et al. and Attorney-General for Ontario",
+    "query_text": "secondary sources | Walker",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/gwfxp",
+        "score": 0.5766744017601013,
+        "candidate_title": "Re Walker et al. and Attorney-General for Ontario"
+      },
+      {
+        "uri": "https://canlii.ca/t/2cznm",
+        "score": 0.5211973786354065,
+        "candidate_title": "Walker (Re)"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0120",
+        "score": 0.4792506694793701,
+        "candidate_title": "Castel & Walker: Canadian Conflict of Laws"
+      }
+    ]
+  },
+  "p. 14-11": {
+    "uri": "https://canlii.ca/t/1glp0",
+    "score": 0.4635792374610901,
+    "candidate_id": "2004csc-scc13",
+    "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada",
+    "query_text": "secondary sources",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1glp0",
+        "score": 0.4635792374610901,
+        "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqp9",
+        "score": 0.44126054644584656,
+        "candidate_title": "Smith v. Jones"
+      },
+      {
+        "uri": "https://canlii.ca/t/g2s18",
+        "score": 0.43437933921813965,
+        "candidate_title": "Hryniak v. Mauldin"
+      }
+    ]
+  },
+  "Professor Castel": {
+    "uri": "https://synthetic.leread.ca/gold/G0120",
+    "score": 0.4780699610710144,
+    "candidate_id": "gold-G0120",
+    "candidate_title": "Castel & Walker: Canadian Conflict of Laws",
+    "query_text": "secondary sources | Professor Castel",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0120",
+        "score": 0.4780699610710144,
+        "candidate_title": "Castel & Walker: Canadian Conflict of Laws"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0190",
+        "score": 0.4455775022506714,
+        "candidate_title": "Droit international privé québecois"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0159",
+        "score": 0.42484182119369507,
+        "candidate_title": "Constitutional Law of Canada"
+      }
+    ]
+  },
+  "Walter S. JOHNSON,Conflict of Laws, 2nd Ed.,\n\nMontreal, Wilson et Lafleur, 1962,p. 753-754": {
+    "uri": "https://synthetic.leread.ca/gold/G0120",
+    "score": 0.6388883590698242,
+    "candidate_id": "gold-G0120",
+    "candidate_title": "Castel & Walker: Canadian Conflict of Laws",
+    "query_text": "secondary sources | Conflict of Laws | Walter S. JOHNSON",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0120",
+        "score": 0.6388883590698242,
+        "candidate_title": "Castel & Walker: Canadian Conflict of Laws"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0191",
+        "score": 0.4963964819908142,
+        "candidate_title": "Droit international privé, Tome II – Règles spécifiques"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0155",
+        "score": 0.4778554439544678,
+        "candidate_title": "Convention on Certain Questions relating to the Conflict of Nationality Laws"
+      }
+    ]
+  },
+  "J.-G. CASTEL,Droit international privé québecois,Toronto, Butterworths, 1980,p. 829": {
+    "uri": "https://synthetic.leread.ca/gold/G0190",
+    "score": 0.7580721974372864,
+    "candidate_id": "gold-G0190",
+    "candidate_title": "Droit international privé québecois",
+    "query_text": "secondary sources | Droit international privé québecois | J.-G. CASTEL",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0190",
+        "score": 0.7580721974372864,
+        "candidate_title": "Droit international privé québecois"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0191",
+        "score": 0.6028258204460144,
+        "candidate_title": "Droit international privé, Tome II – Règles spécifiques"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0120",
+        "score": 0.5511539578437805,
+        "candidate_title": "Castel & Walker: Canadian Conflict of Laws"
+      }
+    ]
+  },
+  "Gérald GOLDSTEIN and Ethel GROFFIER,Droit international\n\nprivé,Tome II – Règles spécifiques,Éditions Yvon Blais, Cowansville,\n\n2003,p. 299-300": {
+    "uri": "https://synthetic.leread.ca/gold/G0191",
+    "score": 0.6518645286560059,
+    "candidate_id": "gold-G0191",
+    "candidate_title": "Droit international privé, Tome II – Règles spécifiques",
+    "query_text": "secondary sources | Droit international\n\nprivé | Gérald GOLDSTEIN and Ethel GROFFIER",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0191",
+        "score": 0.6518645286560059,
+        "candidate_title": "Droit international privé, Tome II – Règles spécifiques"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0190",
+        "score": 0.5213900804519653,
+        "candidate_title": "Droit international privé québecois"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fsjz",
+        "score": 0.478493332862854,
+        "candidate_title": "Geffen v. Goodman Estate"
+      }
+    ]
+  }
+}

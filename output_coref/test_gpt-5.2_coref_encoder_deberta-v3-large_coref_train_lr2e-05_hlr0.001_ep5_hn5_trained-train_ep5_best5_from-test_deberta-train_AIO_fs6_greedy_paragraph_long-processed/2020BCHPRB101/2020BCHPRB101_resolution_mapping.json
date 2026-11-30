@@ -1,0 +1,578 @@
+{
+  "900, 747Fort Street, Victoria, BC": {
+    "uri": "https://canlii.ca/t/1glp0",
+    "score": 0.4659455120563507,
+    "candidate_id": "2004csc-scc13",
+    "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada",
+    "query_text": "secondary sources",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1glp0",
+        "score": 0.4659455120563507,
+        "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqp9",
+        "score": 0.44336050748825073,
+        "candidate_title": "Smith v. Jones"
+      },
+      {
+        "uri": "https://canlii.ca/t/g2s18",
+        "score": 0.4361734986305237,
+        "candidate_title": "Hryniak v. Mauldin"
+      }
+    ]
+  },
+  "new_cluster": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6780533790588379,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6780533790588379,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6433408260345459,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.639501690864563,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Health Professions Act": {
+    "uri": "https://synthetic.leread.ca/gold/G0429",
+    "score": 0.8057213425636292,
+    "candidate_id": "gold-G0429",
+    "candidate_title": "Rules of Practice and Procedure for Reviews under the Health Professions Act",
+    "query_text": "legislation | Health Professions Act | Act | Rules of Practice and Procedure for Reviews under | Health\n\nProfessions Review Board <i>Rules of Practice and Procedure</i> | HPA | R.S.B.C.\n\n1996, c. 183 | R.S.B.C. 1996, c. 183",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0429",
+        "score": 0.8057213425636292,
+        "candidate_title": "Rules of Practice and Procedure for Reviews under the Health Professions Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/534hx",
+        "score": 0.6890283823013306,
+        "candidate_title": "Health Professions Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/81ls",
+        "score": 0.6278543472290039,
+        "candidate_title": "Health Professions Act"
+      }
+    ]
+  },
+  "Act": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.629936695098877,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation | Act",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.629936695098877,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0118",
+        "score": 0.6122515201568604,
+        "candidate_title": "Canadian Citizenship Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6118742227554321,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      }
+    ]
+  },
+  "Rule 44of": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6780533790588379,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6780533790588379,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6433408260345459,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.639501690864563,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Bylaws": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6780533790588379,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6780533790588379,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6433408260345459,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.639501690864563,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "CCBC Bylaws": {
+    "uri": "https://synthetic.leread.ca/gold/G0132",
+    "score": 0.6731919050216675,
+    "candidate_id": "gold-G0132",
+    "candidate_title": "CCBC Bylaws",
+    "query_text": "legislation | CCBC Bylaws",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0132",
+        "score": 0.6731919050216675,
+        "candidate_title": "CCBC Bylaws"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0146",
+        "score": 0.6448763012886047,
+        "candidate_title": "CMTBC bylaws"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0424",
+        "score": 0.5445080399513245,
+        "candidate_title": "Registered Massage Therapists’ Association of British Columbia (“RMTBC”) Bylaws"
+      }
+    ]
+  },
+  "Part\n\n7.73 – 1(b)and(d)": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778138875961304,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778138875961304,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439381837844849,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395517587661743,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Registered": {
+    "uri": "https://canlii.ca/t/t17",
+    "score": 0.6260359287261963,
+    "candidate_id": "l2537!2537-current-1",
+    "candidate_title": "Registration",
+    "query_text": "legislation | Registered",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/t17",
+        "score": 0.6260359287261963,
+        "candidate_title": "Registration"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6076948642730713,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.5998316407203674,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      }
+    ]
+  },
+  "Association": {
+    "uri": "https://canlii.ca/t/84cw",
+    "score": 0.6990267634391785,
+    "candidate_id": "l19957!19957-current-1",
+    "candidate_title": "Society Act",
+    "query_text": "legislation | Association | British Columbia",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/84cw",
+        "score": 0.6990267634391785,
+        "candidate_title": "Society Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0424",
+        "score": 0.5952837467193604,
+        "candidate_title": "Registered Massage Therapists’ Association of British Columbia (“RMTBC”) Bylaws"
+      },
+      {
+        "uri": "https://canlii.ca/t/84ld",
+        "score": 0.5849685072898865,
+        "candidate_title": "Business Corporations Act"
+      }
+    ]
+  },
+  "RMTBC": {
+    "uri": "https://synthetic.leread.ca/gold/G0424",
+    "score": 0.6135920286178589,
+    "candidate_id": "gold-G0424",
+    "candidate_title": "Registered Massage Therapists’ Association of British Columbia (“RMTBC”) Bylaws",
+    "query_text": "legislation | RMTBC",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0424",
+        "score": 0.6135920286178589,
+        "candidate_title": "Registered Massage Therapists’ Association of British Columbia (“RMTBC”) Bylaws"
+      },
+      {
+        "uri": "https://canlii.ca/t/56hrq",
+        "score": 0.5661869049072266,
+        "candidate_title": "Railway Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0146",
+        "score": 0.5510439872741699,
+        "candidate_title": "CMTBC bylaws"
+      }
+    ]
+  },
+  "Personal Information Protection Act": {
+    "uri": "https://canlii.ca/t/566gk",
+    "score": 0.8017867803573608,
+    "candidate_id": "l20184!20184-current-1",
+    "candidate_title": "Personal Information Protection Act",
+    "query_text": "legislation | Personal Information Protection Act | PIPA | SBC 2003, c63",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/566gk",
+        "score": 0.8017867803573608,
+        "candidate_title": "Personal Information Protection Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/81qp",
+        "score": 0.7671976089477539,
+        "candidate_title": "Personal Information Protection Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56cq3",
+        "score": 0.5847510099411011,
+        "candidate_title": "Act respecting the protection of personal information in the private sector"
+      }
+    ]
+  },
+  "Professional Conduct Handbook": {
+    "uri": "https://synthetic.leread.ca/gold/G0394",
+    "score": 0.7417758703231812,
+    "candidate_id": "gold-G0394",
+    "candidate_title": "Professional Conduct Handbook",
+    "query_text": "legislation | Professional Conduct Handbook | Handbook",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0394",
+        "score": 0.7417758703231812,
+        "candidate_title": "Professional Conduct Handbook"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0148",
+        "score": 0.6073951721191406,
+        "candidate_title": "Code of Professional Conduct"
+      },
+      {
+        "uri": "https://canlii.ca/t/56lxm",
+        "score": 0.5878856182098389,
+        "candidate_title": "Professional Code"
+      }
+    ]
+  },
+  "College": {
+    "uri": "https://canlii.ca/t/2w8",
+    "score": 0.5873754024505615,
+    "candidate_id": "l618!618-current-1",
+    "candidate_title": "Ontario College of Teachers Act, 1996",
+    "query_text": "legislation | College",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/2w8",
+        "score": 0.5873754024505615,
+        "candidate_title": "Ontario College of Teachers Act, 1996"
+      },
+      {
+        "uri": "https://canlii.ca/t/329",
+        "score": 0.5857371091842651,
+        "candidate_title": "Ontario College of Art & Design University Act, 2002"
+      },
+      {
+        "uri": "https://canlii.ca/t/84l1",
+        "score": 0.5691455602645874,
+        "candidate_title": "Degree Authorization Act"
+      }
+    ]
+  },
+  "Complainantv. College of Chiropractors\n\nof British Columbia (No. 1)": {
+    "uri": "https://canlii.ca/t/jc7pl",
+    "score": 0.8236522674560547,
+    "candidate_id": "2020bchprb101",
+    "candidate_title": "Complainant v. College of Chiropractors of British Columbia (No. 1)",
+    "query_text": "decision | <span style='font-family:\"Arial\",sans-serif;color:black'>Complainant</span><span style='font-family:\"Arial\",sans-serif'> v. College of Chiropractors\n\nof British Columbia (No. 1)</span> | Complainant v. College of Chiropractors of British Columbia | 2020 BCHPRB 101 | 2014 BCHPRB\n\n25",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jc7pl",
+        "score": 0.8236522674560547,
+        "candidate_title": "Complainant v. College of Chiropractors of British Columbia (No. 1)"
+      },
+      {
+        "uri": "https://canlii.ca/t/hvshw",
+        "score": 0.8173242807388306,
+        "candidate_title": "Complainant v. College of Chiropractors of British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/jb4rz",
+        "score": 0.7421231269836426,
+        "candidate_title": "Complainant v. College of Physicians and Surgeons of British Columbia (No. 1)"
+      }
+    ]
+  },
+  "HPA-175": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5745532512664795,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5745532512664795,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5712748765945435,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5627514719963074,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "Moore v. College of Physicians and Surgeons\n\nof British Columbia": {
+    "uri": "https://canlii.ca/t/g1wl9",
+    "score": 0.8577733635902405,
+    "candidate_id": "2013bcsc2081",
+    "candidate_title": "Moore v. College of Physicians and Surgeons of British Columbia",
+    "query_text": "decision | Moore v. College of Physicians and Surgeons\n\nof British Columbia | 2013 BCSC 2081",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g1wl9",
+        "score": 0.8577733635902405,
+        "candidate_title": "Moore v. College of Physicians and Surgeons of British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/gfk07",
+        "score": 0.7818624973297119,
+        "candidate_title": "Moore v. College of Physicians and Surgeons of  British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/hw4sk",
+        "score": 0.7055232524871826,
+        "candidate_title": "The College of Physicians and Surgeons of British Columbia v The Health Professions Review Board"
+      }
+    ]
+  },
+  "2014 BCCA 466": {
+    "uri": "https://canlii.ca/t/g6kg6",
+    "score": 0.618476390838623,
+    "candidate_id": "2014bcca152",
+    "candidate_title": "Brown v. Brown",
+    "query_text": "decision | 2014 BCCA 466",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g6kg6",
+        "score": 0.618476390838623,
+        "candidate_title": "Brown v. Brown"
+      },
+      {
+        "uri": "https://canlii.ca/t/g7qs6",
+        "score": 0.5899439454078674,
+        "candidate_title": "Sereda v. Ni"
+      },
+      {
+        "uri": "https://canlii.ca/t/gnn1d",
+        "score": 0.5824152827262878,
+        "candidate_title": "Berthin v. Berthin"
+      }
+    ]
+  },
+  "2015SCC 36272": {
+    "uri": "https://canlii.ca/t/h32b7",
+    "score": 0.5552737712860107,
+    "candidate_id": "2017csc-scc22",
+    "candidate_title": "Ostiguy v. Allie",
+    "query_text": "decision | SCC 36272",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h32b7",
+        "score": 0.5552737712860107,
+        "candidate_title": "Ostiguy v. Allie"
+      },
+      {
+        "uri": "https://canlii.ca/t/g2dt5",
+        "score": 0.5485894680023193,
+        "candidate_title": "Wood v. Schaeffer"
+      },
+      {
+        "uri": "https://canlii.ca/t/fpvd1",
+        "score": 0.5417680740356445,
+        "candidate_title": "Merck Frosst Canada Ltd. v. Canada (Health)"
+      }
+    ]
+  },
+  "The College of Physicians and Surgeons of British Columbia v The\n\nHealth Professions Review Board": {
+    "uri": "https://canlii.ca/t/hw4sk",
+    "score": 0.7993432283401489,
+    "candidate_id": "2018bcsc2021",
+    "candidate_title": "The College of Physicians and Surgeons of British Columbia v The Health Professions Review Board",
+    "query_text": "decision | The College of Physicians and Surgeons of British Columbia v The\n\nHealth Professions Review Board | Complainant v.\n\nCollege of Physicians and Surgeons of British Columbia | Complainant\n\nv. College of Physicians and Surgeons of British Columbia | Complainant v. College of Physicians and Surgeons of British Columbia | 2018 BCSC 2021 | 2012 BCHPRB 2 | 2012 | 2010 BCHPRB 10 | 2011 BCHPRB 65 | 2013 BCHPRB 106",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/hw4sk",
+        "score": 0.7993432283401489,
+        "candidate_title": "The College of Physicians and Surgeons of British Columbia v The Health Professions Review Board"
+      },
+      {
+        "uri": "https://canlii.ca/t/hvsrx",
+        "score": 0.7988489270210266,
+        "candidate_title": "Complainant v. College of Physicians and Surgeons of British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/jrdzb",
+        "score": 0.7964357137680054,
+        "candidate_title": "Complainant v. College of Physicians and Surgeons of British Columbia (No. 1)"
+      }
+    ]
+  },
+  "Canada (Minister of Citizenship\n\nand Immigration) v. Vavilov": {
+    "uri": "https://canlii.ca/t/j46kb",
+    "score": 0.8981873393058777,
+    "candidate_id": "2019csc-scc65",
+    "candidate_title": "Canada (Minister of Citizenship and Immigration) v. Vavilov",
+    "query_text": "decision | Canada (Minister of Citizenship\n\nand Immigration) v. Vavilov | Vavilov | 2019 SCC 65",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j46kb",
+        "score": 0.8981873393058777,
+        "candidate_title": "Canada (Minister of Citizenship and Immigration) v. Vavilov"
+      },
+      {
+        "uri": "https://canlii.ca/t/h4j13",
+        "score": 0.7972558736801147,
+        "candidate_title": "Vavilov v. Canada (Citizenship and Immigration)"
+      },
+      {
+        "uri": "https://canlii.ca/t/gkr9s",
+        "score": 0.7878757119178772,
+        "candidate_title": "Vavilov v. Canada (Citizenship and Immigration)"
+      }
+    ]
+  },
+  "-": {
+    "uri": "https://canlii.ca/t/hvsz6",
+    "score": 0.6168122291564941,
+    "candidate_id": "2010bchprb1",
+    "candidate_title": "Applicant v. College of Psychologists of British Columbia",
+    "query_text": "decision | - | ) | 2009 | HPA-0045 | 2011 BCHPRB 31 | 2009-HPA-0057 | 2010 BCHPRB 10 | 2010-HPA-0073 | 2010 BCHPRB\n\n25",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/hvsz6",
+        "score": 0.6168122291564941,
+        "candidate_title": "Applicant v. College of Psychologists of British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/hvswn",
+        "score": 0.614188015460968,
+        "candidate_title": "Complainant v. College of Physicians and Surgeons of British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/hvsz7",
+        "score": 0.6070374250411987,
+        "candidate_title": "Complainant v. College of Physicians and Surgeons of British Columbia"
+      }
+    ]
+  },
+  "Complainant v.\n\nCollege of Dental Surgeons of British Columbia": {
+    "uri": "https://canlii.ca/t/hvsw5",
+    "score": 0.8185074329376221,
+    "candidate_id": "2011bchprb18",
+    "candidate_title": "Complainant v. College of Dental Surgeons of British Columbia",
+    "query_text": "decision | Complainant v.\n\nCollege of Dental Surgeons of British Columbia | Complainant v. College of Dental Surgeons of British Columbia | 2011 BCHPRB 18 | 2011\n\nBCHPRB 8",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/hvsw5",
+        "score": 0.8185074329376221,
+        "candidate_title": "Complainant v. College of Dental Surgeons of British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/hvsz4",
+        "score": 0.8144828081130981,
+        "candidate_title": "Complainant v. College of Dental Surgeons of British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/hvsxw",
+        "score": 0.7425106763839722,
+        "candidate_title": "Complainant v. College of Physicians and Surgeons of British Columbia"
+      }
+    ]
+  },
+  "Salway v. Association of Professional Engineers\n\nand Geoscientists of British Columbia": {
+    "uri": "https://canlii.ca/t/2876m",
+    "score": 0.8916753530502319,
+    "candidate_id": "2010bcca94",
+    "candidate_title": "Salway v. Association of Professional Engineers and Geoscientists of British Columbia",
+    "query_text": "decision | Salway v. Association of Professional Engineers\n\nand Geoscientists of British Columbia | 2010 BCCA 94",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/2876m",
+        "score": 0.8916753530502319,
+        "candidate_title": "Salway v. Association of Professional Engineers and Geoscientists of British Columbia"
+      },
+      {
+        "uri": "https://canlii.ca/t/jdz5k",
+        "score": 0.605234682559967,
+        "candidate_title": "Essa v APEGA"
+      },
+      {
+        "uri": "https://canlii.ca/t/1ft8q",
+        "score": 0.5546129941940308,
+        "candidate_title": "Andrews v. Law Society of British Columbia"
+      }
+    ]
+  }
+}

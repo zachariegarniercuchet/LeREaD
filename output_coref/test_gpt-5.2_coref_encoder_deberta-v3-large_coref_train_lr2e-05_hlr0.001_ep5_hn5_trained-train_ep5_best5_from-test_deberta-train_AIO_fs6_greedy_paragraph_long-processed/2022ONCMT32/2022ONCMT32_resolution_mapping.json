@@ -1,0 +1,1130 @@
+{
+  "West": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778139472007751,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778139472007751,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439382433891296,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395516395568848,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "M5H": {
+    "uri": "https://canlii.ca/t/wbd",
+    "score": 0.5426988005638123,
+    "candidate_id": "l4612!4612-current-1",
+    "candidate_title": "The Marriage Act, 1995",
+    "query_text": "legislation | M5H",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/wbd",
+        "score": 0.5426988005638123,
+        "candidate_title": "The Marriage Act, 1995"
+      },
+      {
+        "uri": "https://canlii.ca/t/56mt0",
+        "score": 0.5404511094093323,
+        "candidate_title": "Municipal Act, 2001"
+      },
+      {
+        "uri": "https://canlii.ca/t/96kv",
+        "score": 0.5254284143447876,
+        "candidate_title": "Modernized Municipal Government Act"
+      }
+    ]
+  },
+  "22e": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778138875961304,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778138875961304,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439381837844849,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395517587661743,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Subsection 127(1)and": {
+    "uri": "https://canlii.ca/t/56l4v",
+    "score": 0.7478933334350586,
+    "candidate_id": "l484!484-current-1",
+    "candidate_title": "Securities Act",
+    "query_text": "legislation | Securities Act | Act | RSO | RSO 1990, c S.5 | 1990, c S.5 | 1990, c S.22",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56l4v",
+        "score": 0.7478933334350586,
+        "candidate_title": "Securities Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/8b2b",
+        "score": 0.736027717590332,
+        "candidate_title": "Securities Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/566gg",
+        "score": 0.6505926847457886,
+        "candidate_title": "Securities Act"
+      }
+    ]
+  },
+  "Securities Act": {
+    "uri": "https://canlii.ca/t/8b2b",
+    "score": 0.7331366539001465,
+    "candidate_id": "l25070!25070-current-1",
+    "candidate_title": "Securities Act",
+    "query_text": "legislation | Securities Act | Act",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/8b2b",
+        "score": 0.7331366539001465,
+        "candidate_title": "Securities Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56l4v",
+        "score": 0.7208962440490723,
+        "candidate_title": "Securities Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/566gg",
+        "score": 0.6936604976654053,
+        "candidate_title": "Securities Act"
+      }
+    ]
+  },
+  "Act": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6306170225143433,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation | Act",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6306170225143433,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.612461507320404,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0118",
+        "score": 0.6121799945831299,
+        "candidate_title": "Canadian Citizenship Act"
+      }
+    ]
+  },
+  "Statutory Powers Procedure Act": {
+    "uri": "https://canlii.ca/t/56jsg",
+    "score": 0.792198657989502,
+    "candidate_id": "l474!474-current-1",
+    "candidate_title": "Statutory Powers Procedure Act",
+    "query_text": "legislation | Statutory Powers Procedure Act",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56jsg",
+        "score": 0.792198657989502,
+        "candidate_title": "Statutory Powers Procedure Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56vg3",
+        "score": 0.5531936883926392,
+        "candidate_title": "Judicial Review Procedure Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0033",
+        "score": 0.49899032711982727,
+        "candidate_title": "An Act to amend the Code of Civil Procedure"
+      }
+    ]
+  },
+  "Rule 21(3)of the": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778139472007751,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778139472007751,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439382433891296,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395516395568848,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Capital Markets TribunalRules of Procedures and Forms": {
+    "uri": "https://synthetic.leread.ca/gold/G0432",
+    "score": 0.5593218803405762,
+    "candidate_id": "gold-G0432",
+    "candidate_title": "Rules of Procedures and Forms",
+    "query_text": "legislation | Capital Markets Tribunal <i>Rules of Procedures and Forms</i>",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0432",
+        "score": 0.5593218803405762,
+        "candidate_title": "Rules of Procedures and Forms"
+      },
+      {
+        "uri": "https://canlii.ca/t/8035",
+        "score": 0.5583158731460571,
+        "candidate_title": "Canadian International Trade Tribunal Rules"
+      },
+      {
+        "uri": "https://canlii.ca/t/55j57",
+        "score": 0.5078480243682861,
+        "candidate_title": "Tribunal Small Claims Regulation"
+      }
+    ]
+  },
+  "Companion": {
+    "uri": "https://canlii.ca/t/81pj",
+    "score": 0.5088303685188293,
+    "candidate_id": "l17546!17546-current-1",
+    "candidate_title": "Animal Health Act",
+    "query_text": "legislation | Companion",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/81pj",
+        "score": 0.5088303685188293,
+        "candidate_title": "Animal Health Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.4976252317428589,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.4885433614253998,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      }
+    ]
+  },
+  "103CP": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778139472007751,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778139472007751,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439382433891296,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395516395568848,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Registration Requirements, Exemptions and Ongoing Registrant Obligations": {
+    "uri": "https://canlii.ca/t/8mgp",
+    "score": 0.6011680364608765,
+    "candidate_id": "l33541!33541-current-1",
+    "candidate_title": "Regulation 45-106 respecting prospectus and registration exemptions",
+    "query_text": "legislation | Registration Requirements, Exemptions and Ongoing Registrant Obligations",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/8mgp",
+        "score": 0.6011680364608765,
+        "candidate_title": "Regulation 45-106 respecting prospectus and registration exemptions"
+      },
+      {
+        "uri": "https://canlii.ca/t/t17",
+        "score": 0.5191253423690796,
+        "candidate_title": "Registration"
+      },
+      {
+        "uri": "https://canlii.ca/t/85t9",
+        "score": 0.5014603137969971,
+        "candidate_title": "Mineral Tenure Act Regulation"
+      }
+    ]
+  },
+  "new_cluster": {
+    "uri": "https://canlii.ca/t/1glp0",
+    "score": 0.4659455418586731,
+    "candidate_id": "2004csc-scc13",
+    "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada",
+    "query_text": "secondary sources",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1glp0",
+        "score": 0.4659455418586731,
+        "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqp9",
+        "score": 0.44336050748825073,
+        "candidate_title": "Smith v. Jones"
+      },
+      {
+        "uri": "https://canlii.ca/t/g2s18",
+        "score": 0.4361734390258789,
+        "candidate_title": "Hryniak v. Mauldin"
+      }
+    ]
+  },
+  "Policy31-": {
+    "uri": "https://canlii.ca/t/1glp0",
+    "score": 0.4659455418586731,
+    "candidate_id": "2004csc-scc13",
+    "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada",
+    "query_text": "secondary sources",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1glp0",
+        "score": 0.4659455418586731,
+        "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqp9",
+        "score": 0.44336050748825073,
+        "candidate_title": "Smith v. Jones"
+      },
+      {
+        "uri": "https://canlii.ca/t/g2s18",
+        "score": 0.4361734390258789,
+        "candidate_title": "Hryniak v. Mauldin"
+      }
+    ]
+  },
+  "Polo Digital Assets, Ltd (Re)": {
+    "uri": "https://canlii.ca/t/jsqbx",
+    "score": 0.835002064704895,
+    "candidate_id": "2022oncmt32",
+    "candidate_title": "Polo Digital Assets, Ltd (Re)",
+    "query_text": "decision | Polo Digital Assets, Ltd (Re) | 2022 | 2022 ONCMT 32 | ( | ) | 45 OSCB 4683 | May 3 | (2022) 45 OSCB 4492",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jsqbx",
+        "score": 0.835002064704895,
+        "candidate_title": "Polo Digital Assets, Ltd (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j905w",
+        "score": 0.6138235926628113,
+        "candidate_title": "Coinsquare Ltd. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jscbv",
+        "score": 0.594646155834198,
+        "candidate_title": "Aux Cayes Fintech Co. Ltd. (Re)"
+      }
+    ]
+  },
+  "VRK Forex & Investments Inc (Re)": {
+    "uri": "https://canlii.ca/t/jm03t",
+    "score": 0.8076417446136475,
+    "candidate_id": "2022oncmt1",
+    "candidate_title": "VRK Forex & Investments Inc (Re)",
+    "query_text": "decision | VRK Forex &amp; Investments Inc (Re) | VRK | 2022 | ONSEC | (<b><i>VRK</i></b>) | 1",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jm03t",
+        "score": 0.8076417446136475,
+        "candidate_title": "VRK Forex & Investments Inc (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jh1bn",
+        "score": 0.5759791135787964,
+        "candidate_title": "Vantage Global Prime Pty Ltd (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/gtz27",
+        "score": 0.5582883954048157,
+        "candidate_title": "Pariak-Lukic v Investment Industry Regulatory Organization of Canada"
+      }
+    ]
+  },
+  "Pacific Coast Coin": {
+    "uri": "https://canlii.ca/t/1tx4j",
+    "score": 0.856592059135437,
+    "candidate_id": "1977csc-scc10029",
+    "candidate_title": "Pacific Coast Coin Exchange v. Ontario Securities Commission",
+    "query_text": "decision | Pacific Coast Coin | Pacific Coast Coin Exchange v Ontario Securities Commission | (<b><i>Pacific Coast Coin</i></b>) | [1978] 2 SCR 112",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1tx4j",
+        "score": 0.856592059135437,
+        "candidate_title": "Pacific Coast Coin Exchange v. Ontario Securities Commission"
+      },
+      {
+        "uri": "https://canlii.ca/t/hq2wh",
+        "score": 0.553561806678772,
+        "candidate_title": "Finkelstein v. Ontario Securities Commission"
+      },
+      {
+        "uri": "https://canlii.ca/t/jg8m9",
+        "score": 0.5471091866493225,
+        "candidate_title": "Poonian v. British Columbia (Securities Commission)"
+      }
+    ]
+  },
+  "Limelight Sanctions": {
+    "uri": "https://canlii.ca/t/h4t51",
+    "score": 0.7368549108505249,
+    "candidate_id": "2008oncmt4",
+    "candidate_title": "Limelight Entertainment Inc. et al.",
+    "query_text": "decision | Limelight Sanctions | Limelight Entertainment Inc (Re) | (<b><i>Limelight Merits</i></b>) | Limelight Merits | 2008 ONSEC 28 (<b><i>Limelight Sanctions</i></b> | 2008 ONSEC 4",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4t51",
+        "score": 0.7368549108505249,
+        "candidate_title": "Limelight Entertainment Inc. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/h4t52",
+        "score": 0.7346630692481995,
+        "candidate_title": "Limelight Entertainment Inc. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/hzxfk",
+        "score": 0.5111069679260254,
+        "candidate_title": "18-004786 v Unifund Claims Inc."
+      }
+    ]
+  },
+  "Mek Global": {
+    "uri": "https://canlii.ca/t/jq01z",
+    "score": 0.7643123865127563,
+    "candidate_id": "2022oncmt15",
+    "candidate_title": "Mek Global Limited (Re)",
+    "query_text": "decision | Mek Global | Mek Global Limited (Re) | (<b><i>Mek Global</i></b>) | MP Global Financial Ltd (Re) | <i>(<b>MP Global</b></i>) | MP Global | 2022 ONCMT 15 | 2011 ONSEC 22",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jq01z",
+        "score": 0.7643123865127563,
+        "candidate_title": "Mek Global Limited (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/h4spx",
+        "score": 0.6768240928649902,
+        "candidate_title": "M P Global Financial Ltd. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/jh1bn",
+        "score": 0.5933070182800293,
+        "candidate_title": "Vantage Global Prime Pty Ltd (Re)"
+      }
+    ]
+  },
+  "Vantage": {
+    "uri": "https://canlii.ca/t/jh1bn",
+    "score": 0.7940729856491089,
+    "candidate_id": "2021oncmt18",
+    "candidate_title": "Vantage Global Prime Pty Ltd (Re)",
+    "query_text": "decision | Vantage | Vantage Global Prime Pty Ltd (Re) | (<b><i>Vantage</i></b>) | 2021 ONSEC 18",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jh1bn",
+        "score": 0.7940729856491089,
+        "candidate_title": "Vantage Global Prime Pty Ltd (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jq01z",
+        "score": 0.5670959949493408,
+        "candidate_title": "Mek Global Limited (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jg1rh",
+        "score": 0.5524217486381531,
+        "candidate_title": "The Bank of Nova Scotia v. Jarada"
+      }
+    ]
+  },
+  "IC Markets": {
+    "uri": "https://canlii.ca/t/j1pkn",
+    "score": 0.7529215812683105,
+    "candidate_id": "2019oncmt28",
+    "candidate_title": "International Capital Markets Pty. Ltd. (Re)",
+    "query_text": "decision | IC Markets | International Capital Markets Pty Ltd (Re) | (<b><i>IC Markets</i></b>) | 2019 ONSEC 28",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j1pkn",
+        "score": 0.7529215812683105,
+        "candidate_title": "International Capital Markets Pty. Ltd. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j1pkm",
+        "score": 0.6343432068824768,
+        "candidate_title": "Ava Trade Ltd. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jh1bn",
+        "score": 0.6108188033103943,
+        "candidate_title": "Vantage Global Prime Pty Ltd (Re)"
+      }
+    ]
+  },
+  "Money Gate Mortgage investment Corporation (Re)": {
+    "uri": "https://canlii.ca/t/j480t",
+    "score": 0.7899143695831299,
+    "candidate_id": "2019oncmt40",
+    "candidate_title": "Money Gate Mortgage Investment Corporation (Re)",
+    "query_text": "decision | Money Gate Mortgage investment Corporation (Re) | (<b><i>Money Gate</i></b>) | Money Gate | Money Gate Mortgage Investment Corporation (Re) | (<b><i>Money Gate Sanctions</i></b> | Money Gate Sanctions | 2019 ONSEC 40 | 2021 ONSEC 10",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j480t",
+        "score": 0.7899143695831299,
+        "candidate_title": "Money Gate Mortgage Investment Corporation (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jf45q",
+        "score": 0.7780718803405762,
+        "candidate_title": "Money Gate Mortgage Investment Corporation (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/h4spx",
+        "score": 0.5607197880744934,
+        "candidate_title": "M P Global Financial Ltd. et al."
+      }
+    ]
+  },
+  "Hutchinson (Re)": {
+    "uri": "https://canlii.ca/t/j5wqf",
+    "score": 0.7549157738685608,
+    "candidate_id": "2020onca217",
+    "candidate_title": "Ontario Securities Commission v. Tiffin",
+    "query_text": "decision | Hutchinson (Re) | (<b><i>Hutchinson</i></b>) | Hutchinson | Ontario Securities Commission v Tiffin | <b><i>Tiffin</i></b>) | Tiffin | 2019 ONSEC 36 | 2020 ONCA 217 ( | 2020 ONSEC 1",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j5wqf",
+        "score": 0.7549157738685608,
+        "candidate_title": "Ontario Securities Commission v. Tiffin"
+      },
+      {
+        "uri": "https://canlii.ca/t/j315k",
+        "score": 0.706769585609436,
+        "candidate_title": "Hutchinson (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j4dfd",
+        "score": 0.6966297030448914,
+        "candidate_title": "Hutchinson (Re)"
+      }
+    ]
+  },
+  "Sextant Capital Management Inc (Re)": {
+    "uri": "https://canlii.ca/t/h4ssx",
+    "score": 0.7688189148902893,
+    "candidate_id": "2011oncmt15",
+    "candidate_title": "Sextant Capital Management Inc. et al.",
+    "query_text": "decision | Sextant Capital Management Inc (Re) | 2011 ONSEC 15",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4ssx",
+        "score": 0.7688189148902893,
+        "candidate_title": "Sextant Capital Management Inc. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/28x2m",
+        "score": 0.7526063323020935,
+        "candidate_title": "Ontario Securities Commission v. Sextant Capital Management Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/h4sqb",
+        "score": 0.5894055366516113,
+        "candidate_title": "Norshield Asset Management (Canada) Ltd. et al."
+      }
+    ]
+  },
+  "Mega-C Power Corporation (Re)": {
+    "uri": "https://canlii.ca/t/h4t5w",
+    "score": 0.7657352685928345,
+    "candidate_id": "2010oncmt19",
+    "candidate_title": "Mega–C Power Corporation et al.",
+    "query_text": "decision | Mega-C Power Corporation (Re) | 2010 ONSEC 19",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4t5w",
+        "score": 0.7657352685928345,
+        "candidate_title": "Mega–C Power Corporation et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/gpkj0",
+        "score": 0.5771098732948303,
+        "candidate_title": "Iroquois Falls Power Corporation v. Ontario Electricity Financial Corporation"
+      },
+      {
+        "uri": "https://canlii.ca/t/k9zcz",
+        "score": 0.5417596697807312,
+        "candidate_title": "MegumaGold Corp. (Re)"
+      }
+    ]
+  },
+  "Furtak (Re)": {
+    "uri": "https://canlii.ca/t/h4sxv",
+    "score": 0.660836398601532,
+    "candidate_id": "2016oncmt35",
+    "candidate_title": "Edward Furtak et al.",
+    "query_text": "decision | Furtak (Re) | <b><i>Furtak</i></b>) | Furtak | 2016 ONSEC 35 (",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4sxv",
+        "score": 0.660836398601532,
+        "candidate_title": "Edward Furtak et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5675047636032104,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/h59c8",
+        "score": 0.5307002067565918,
+        "candidate_title": "Furr v. Duhamel"
+      }
+    ]
+  },
+  "Rezwealth Financial Services Inc (Re)": {
+    "uri": "https://canlii.ca/t/h4ss0",
+    "score": 0.7499377727508545,
+    "candidate_id": "2013oncmt28",
+    "candidate_title": "Rezwealth Financial Services Inc. et al.",
+    "query_text": "decision | Rezwealth Financial Services Inc (Re) | 2013 ONSEC 28",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4ss0",
+        "score": 0.7499377727508545,
+        "candidate_title": "Rezwealth Financial Services Inc. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/hrqjr",
+        "score": 0.5341743230819702,
+        "candidate_title": "Pro-Financial Asset Management (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/g19dx",
+        "score": 0.5224139094352722,
+        "candidate_title": "Re Weil"
+      }
+    ]
+  },
+  "Bluestream Capital Corporation (Re)": {
+    "uri": "https://canlii.ca/t/h4svf",
+    "score": 0.7378113269805908,
+    "candidate_id": "2015oncmt6",
+    "candidate_title": "Bluestream Capital Corporation et al.",
+    "query_text": "decision | Bluestream Capital Corporation (Re) | Blue Gold Holdings (Re) | 2015 ONSEC 6 | 2016 ONSEC 37",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4svf",
+        "score": 0.7378113269805908,
+        "candidate_title": "Bluestream Capital Corporation et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/h4svg",
+        "score": 0.6876161098480225,
+        "candidate_title": "Blue Gold Holdings Ltd."
+      },
+      {
+        "uri": "https://canlii.ca/t/ggh6z",
+        "score": 0.6041623950004578,
+        "candidate_title": "Streamline Properties Inc (Re)"
+      }
+    ]
+  },
+  "Winick (Re)": {
+    "uri": "https://canlii.ca/t/h4t04",
+    "score": 0.6513701677322388,
+    "candidate_id": "2013oncmt31",
+    "candidate_title": "Sandy Winick et al.",
+    "query_text": "decision | Winick (Re) | (<b><i>Winick</i></b>) | Winick | 2013 ONSEC 31",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4t04",
+        "score": 0.6513701677322388,
+        "candidate_title": "Sandy Winick et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/g19dx",
+        "score": 0.528300404548645,
+        "candidate_title": "Re Weil"
+      },
+      {
+        "uri": "https://canlii.ca/t/fvf7n",
+        "score": 0.5212621092796326,
+        "candidate_title": "Weig v. Weig"
+      }
+    ]
+  },
+  "Meharchand (Re)": {
+    "uri": "https://canlii.ca/t/hvnrh",
+    "score": 0.7110556364059448,
+    "candidate_id": "2018oncmt51",
+    "candidate_title": "Meharchand (Re)",
+    "query_text": "decision | Meharchand (Re) | 2018 ONSEC 51",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/hvnrh",
+        "score": 0.7110556364059448,
+        "candidate_title": "Meharchand (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j8f5l",
+        "score": 0.5222146511077881,
+        "candidate_title": "Magee (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j2t2p",
+        "score": 0.5194191336631775,
+        "candidate_title": "M.E. et al. v. Ontario"
+      }
+    ]
+  },
+  "Paramount Equity Financial Corporation (Re)": {
+    "uri": "https://canlii.ca/t/jnwfz",
+    "score": 0.8068773150444031,
+    "candidate_id": "2022oncmt7",
+    "candidate_title": "Paramount Equity Financial Corporation (Re)",
+    "query_text": "decision | Paramount Equity Financial Corporation (Re) | 2022 ONSEC 7",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jnwfz",
+        "score": 0.8068773150444031,
+        "candidate_title": "Paramount Equity Financial Corporation (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jr8x7",
+        "score": 0.5991382598876953,
+        "candidate_title": "Paramount Franchise Group et al. v. Mian et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/hrqjr",
+        "score": 0.5783497095108032,
+        "candidate_title": "Pro-Financial Asset Management (Re)"
+      }
+    ]
+  },
+  "Future Solar Developments Inc (Re)": {
+    "uri": "https://canlii.ca/t/h4swf",
+    "score": 0.7729165554046631,
+    "candidate_id": "2016oncmt17",
+    "candidate_title": "Future Solar Developments Inc. et al.",
+    "query_text": "decision | Future Solar Developments Inc (Re) | 2016 ONSEC 17",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4swf",
+        "score": 0.7729165554046631,
+        "candidate_title": "Future Solar Developments Inc. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.6074742674827576,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/gvxbp",
+        "score": 0.5535494685173035,
+        "candidate_title": "Jade-Kennedy Development Corporation (Re)"
+      }
+    ]
+  },
+  "Bradon Technologies Ltd (Re)": {
+    "uri": "https://canlii.ca/t/h4svj",
+    "score": 0.7331379652023315,
+    "candidate_id": "2016oncmt19",
+    "candidate_title": "Bradon Technologies Ltd. et al.",
+    "query_text": "decision | Bradon Technologies Ltd (Re) | Bradon | Coinsquare | 2016 ONSEC 19",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4svj",
+        "score": 0.7331379652023315,
+        "candidate_title": "Bradon Technologies Ltd. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/j905w",
+        "score": 0.6877607107162476,
+        "candidate_title": "Coinsquare Ltd. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jsqbx",
+        "score": 0.553860604763031,
+        "candidate_title": "Polo Digital Assets, Ltd (Re)"
+      }
+    ]
+  },
+  "Mithras Management Ltd (Re)(1990)": {
+    "uri": "https://synthetic.leread.ca/gold/G0343",
+    "score": 0.827959418296814,
+    "candidate_id": "gold-G0343",
+    "candidate_title": "Mithras Management Ltd (Re) (1990)",
+    "query_text": "decision | <i>Mithras Management Ltd (Re)</i> (1990) | 13 OSCB 1600",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0343",
+        "score": 0.827959418296814,
+        "candidate_title": "Mithras Management Ltd (Re) (1990)"
+      },
+      {
+        "uri": "https://canlii.ca/t/hqqqk",
+        "score": 0.4993717074394226,
+        "candidate_title": "Meridian Credit Union Limited v. Bishara"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fsv3",
+        "score": 0.4948611855506897,
+        "candidate_title": "National Trust Co. v. Mead"
+      }
+    ]
+  },
+  "Committee for the Equal Treatment of Asbestos Minority Shareholders v Ontario (Securities Commission)": {
+    "uri": "https://canlii.ca/t/521n",
+    "score": 0.8550912737846375,
+    "candidate_id": "2001csc-scc37",
+    "candidate_title": "Committee for the Equal Treatment of Asbestos Minority Shareholders v. Ontario (Securities Commission)",
+    "query_text": "decision | Committee for the Equal Treatment of Asbestos Minority Shareholders v Ontario (Securities Commission) | 2001 SCC 37",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/521n",
+        "score": 0.8550912737846375,
+        "candidate_title": "Committee for the Equal Treatment of Asbestos Minority Shareholders v. Ontario (Securities Commission)"
+      },
+      {
+        "uri": "https://canlii.ca/t/g25sg",
+        "score": 0.5687475800514221,
+        "candidate_title": "McLean v. British Columbia (Securities Commission)"
+      },
+      {
+        "uri": "https://canlii.ca/t/fpdwb",
+        "score": 0.5569725036621094,
+        "candidate_title": "Reference re Securities Act"
+      }
+    ]
+  },
+  "York Rio Resources Inc (Re)": {
+    "uri": "https://canlii.ca/t/h4spt",
+    "score": 0.7736461758613586,
+    "candidate_id": "2014oncmt9",
+    "candidate_title": "York Rio Resources Inc. et al.",
+    "query_text": "decision | York Rio Resources Inc (Re) | 2014 ONSEC 9",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4spt",
+        "score": 0.7736461758613586,
+        "candidate_title": "York Rio Resources Inc. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/fr5h8",
+        "score": 0.5590523481369019,
+        "candidate_title": "Redfern Resources Ltd. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jc6xj",
+        "score": 0.5505233407020569,
+        "candidate_title": "MOAG Copper Gold Resources Inc (Re)"
+      }
+    ]
+  },
+  "MCJC Holdings Inc (Re)(2002)": {
+    "uri": "https://synthetic.leread.ca/gold/G0332",
+    "score": 0.829728901386261,
+    "candidate_id": "gold-G0332",
+    "candidate_title": "MCJC Holdings Inc (Re) (2002)",
+    "query_text": "decision | <i>MCJC Holdings Inc (Re)</i> (2002) | 25 OSCB 1133",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0332",
+        "score": 0.829728901386261,
+        "candidate_title": "MCJC Holdings Inc (Re) (2002)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jjz42",
+        "score": 0.5807157158851624,
+        "candidate_title": "McFlow Capital Corp. v. James"
+      },
+      {
+        "uri": "https://canlii.ca/t/jbh32",
+        "score": 0.5620762705802917,
+        "candidate_title": "McAnuff (Re)"
+      }
+    ]
+  },
+  "Norshield Asset Management (Canada) Ltd (Re)": {
+    "uri": "https://canlii.ca/t/h4sqb",
+    "score": 0.7765624523162842,
+    "candidate_id": "2010oncmt16",
+    "candidate_title": "Norshield Asset Management (Canada) Ltd. et al.",
+    "query_text": "decision | Norshield Asset Management (Canada) Ltd (Re) | 2010 ONSEC 16",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4sqb",
+        "score": 0.7765624523162842,
+        "candidate_title": "Norshield Asset Management (Canada) Ltd. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/hrqjr",
+        "score": 0.5977462530136108,
+        "candidate_title": "Pro-Financial Asset Management (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/28x2m",
+        "score": 0.5970494151115417,
+        "candidate_title": "Ontario Securities Commission v. Sextant Capital Management Inc."
+      }
+    ]
+  },
+  "Pro-Financial Asset Management (Re)": {
+    "uri": "https://canlii.ca/t/hrqjr",
+    "score": 0.7779898643493652,
+    "candidate_id": "2018oncmt18",
+    "candidate_title": "Pro-Financial Asset Management (Re)",
+    "query_text": "decision | Pro-Financial Asset Management (Re) | (<b><i>PFAM</i></b> | PFAM | 2018 ONSEC 18",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/hrqjr",
+        "score": 0.7779898643493652,
+        "candidate_title": "Pro-Financial Asset Management (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jnwfz",
+        "score": 0.5558427572250366,
+        "candidate_title": "Paramount Equity Financial Corporation (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/h4ss0",
+        "score": 0.5414546728134155,
+        "candidate_title": "Rezwealth Financial Services Inc. et al."
+      }
+    ]
+  },
+  "Miner Edge Inc (Re)": {
+    "uri": "https://canlii.ca/t/jljqn",
+    "score": 0.7825734615325928,
+    "candidate_id": "2021oncmt31",
+    "candidate_title": "Miner Edge Inc (Re)",
+    "query_text": "decision | Miner Edge Inc (Re) | (<b><i>Miner Edge</i></b> | Miner Edge | 2021 ONSEC 31",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jljqn",
+        "score": 0.7825734615325928,
+        "candidate_title": "Miner Edge Inc (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jc6xj",
+        "score": 0.5540904998779297,
+        "candidate_title": "MOAG Copper Gold Resources Inc (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jh1bn",
+        "score": 0.551706850528717,
+        "candidate_title": "Vantage Global Prime Pty Ltd (Re)"
+      }
+    ]
+  },
+  "Ava Trade Ltd (Re)": {
+    "uri": "https://canlii.ca/t/j1pkm",
+    "score": 0.8103673458099365,
+    "candidate_id": "2019oncmt27",
+    "candidate_title": "Ava Trade Ltd. (Re)",
+    "query_text": "decision | Ava Trade Ltd (Re) | 2019 ONSEC 27",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j1pkm",
+        "score": 0.8103673458099365,
+        "candidate_title": "Ava Trade Ltd. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jh1bn",
+        "score": 0.5914496183395386,
+        "candidate_title": "Vantage Global Prime Pty Ltd (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j1pkn",
+        "score": 0.5806986689567566,
+        "candidate_title": "International Capital Markets Pty. Ltd. (Re)"
+      }
+    ]
+  },
+  "eToro (Europe) Limited (Re)": {
+    "uri": "https://canlii.ca/t/hvjq3",
+    "score": 0.812038779258728,
+    "candidate_id": "2018oncmt49",
+    "candidate_title": "eToro (Europe) Limited",
+    "query_text": "decision | eToro (Europe) Limited (Re) | 2018 ONSEC 49",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/hvjq3",
+        "score": 0.812038779258728,
+        "candidate_title": "eToro (Europe) Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/j1pkm",
+        "score": 0.6065380573272705,
+        "candidate_title": "Ava Trade Ltd. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/hrqjr",
+        "score": 0.5929015874862671,
+        "candidate_title": "Pro-Financial Asset Management (Re)"
+      }
+    ]
+  },
+  "Coinsquare": {
+    "uri": "https://canlii.ca/t/j905w",
+    "score": 0.7440415620803833,
+    "candidate_id": "2020oncmt19",
+    "candidate_title": "Coinsquare Ltd. (Re)",
+    "query_text": "decision | Coinsquare",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j905w",
+        "score": 0.7440415620803833,
+        "candidate_title": "Coinsquare Ltd. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1tx4j",
+        "score": 0.5791865587234497,
+        "candidate_title": "Pacific Coast Coin Exchange v. Ontario Securities Commission"
+      },
+      {
+        "uri": "https://canlii.ca/t/jsqbx",
+        "score": 0.5547106266021729,
+        "candidate_title": "Polo Digital Assets, Ltd (Re)"
+      }
+    ]
+  },
+  "Rowan (Re)": {
+    "uri": "https://canlii.ca/t/h4srx",
+    "score": 0.6121847629547119,
+    "candidate_id": "2009oncmt46",
+    "candidate_title": "Roger D. Rowan et al.",
+    "query_text": "decision | Rowan (Re) | 2009 ONSEC 46",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4srx",
+        "score": 0.6121847629547119,
+        "candidate_title": "Roger D. Rowan et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/j27p0",
+        "score": 0.5043277144432068,
+        "candidate_title": "Hearn v. McLeod Estate"
+      },
+      {
+        "uri": "https://canlii.ca/t/1npn6",
+        "score": 0.5036439895629883,
+        "candidate_title": "R. v. Rowbotham"
+      }
+    ]
+  },
+  "Borealis International Inc (Re)": {
+    "uri": "https://canlii.ca/t/h4t10",
+    "score": 0.7555099725723267,
+    "candidate_id": "2011oncmt11",
+    "candidate_title": "Borealis International Inc. et al.",
+    "query_text": "decision | Borealis International Inc (Re) | 2011 ONSEC 11",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/h4t10",
+        "score": 0.7555099725723267,
+        "candidate_title": "Borealis International Inc. et al."
+      },
+      {
+        "uri": "https://canlii.ca/t/gxp28",
+        "score": 0.5423775911331177,
+        "candidate_title": "8640025 Canada Inc. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/228b3",
+        "score": 0.5208356380462646,
+        "candidate_title": "Bank of Nova Scotia v. Huronia Precision Plastics Inc."
+      }
+    ]
+  },
+  "Erikson v Ontario (Securities Commission)(2003)": {
+    "uri": "https://synthetic.leread.ca/gold/G0199",
+    "score": 0.8411409258842468,
+    "candidate_id": "gold-G0199",
+    "candidate_title": "Erikson v Ontario (Securities Commission) (2003)",
+    "query_text": "decision | <i>Erikson v Ontario (Securities Commission)</i> (2003) | 26 OSCB 1622",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0199",
+        "score": 0.8411409258842468,
+        "candidate_title": "Erikson v Ontario (Securities Commission) (2003)"
+      },
+      {
+        "uri": "https://canlii.ca/t/hq2wh",
+        "score": 0.5972674489021301,
+        "candidate_title": "Finkelstein v. Ontario Securities Commission"
+      },
+      {
+        "uri": "https://canlii.ca/t/j5wqf",
+        "score": 0.5782924294471741,
+        "candidate_title": "Ontario Securities Commission v. Tiffin"
+      }
+    ]
+  },
+  "MOAG Copper Gold Resources Inc (Re)": {
+    "uri": "https://canlii.ca/t/jc6xj",
+    "score": 0.7972790598869324,
+    "candidate_id": "2020oncmt29",
+    "candidate_title": "MOAG Copper Gold Resources Inc (Re)",
+    "query_text": "decision | MOAG Copper Gold Resources Inc (Re) | 2020 ONSEC 29",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/jc6xj",
+        "score": 0.7972790598869324,
+        "candidate_title": "MOAG Copper Gold Resources Inc (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/jmdl6",
+        "score": 0.5828201770782471,
+        "candidate_title": "Harte Gold Corp. (Re)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1f9fd",
+        "score": 0.570820689201355,
+        "candidate_title": "Glimmer Resources Inc. v. Exall Resources Limited"
+      }
+    ]
+  }
+}

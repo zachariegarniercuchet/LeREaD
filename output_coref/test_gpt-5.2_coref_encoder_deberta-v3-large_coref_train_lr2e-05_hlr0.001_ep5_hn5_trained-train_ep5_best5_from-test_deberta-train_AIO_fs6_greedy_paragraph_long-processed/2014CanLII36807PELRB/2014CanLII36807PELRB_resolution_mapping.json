@@ -1,0 +1,1106 @@
+{
+  "-": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6774296760559082,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6774296760559082,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6435469388961792,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.638472318649292,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Labour Act": {
+    "uri": "https://canlii.ca/t/56vvz",
+    "score": 0.8155703544616699,
+    "candidate_id": "l27079!27079-current-1",
+    "candidate_title": "Labour Act",
+    "query_text": "legislation | Labour Act | Act | Labour\n\nAct | Part | R.S.P.E.I. 1988, Cap.\n\nL-1 | R.S.P.E.I. 1988, Cap. L-1",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56vvz",
+        "score": 0.8155703544616699,
+        "candidate_title": "Labour Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56tln",
+        "score": 0.7694868445396423,
+        "candidate_title": "Labour Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/54vv7",
+        "score": 0.7087070941925049,
+        "candidate_title": "Labour Act Regulations"
+      }
+    ]
+  },
+  "Act": {
+    "uri": "https://canlii.ca/t/56k1n",
+    "score": 0.6461836695671082,
+    "candidate_id": "l24965!24965-current-1",
+    "candidate_title": "Labour Relations Act",
+    "query_text": "legislation | Act | Labour Relations Act | Ontario Labour Relations Act | 2000, c. 38",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56k1n",
+        "score": 0.6461836695671082,
+        "candidate_title": "Labour Relations Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/55zl8",
+        "score": 0.6448724269866943,
+        "candidate_title": "Labour Relations Amendment Act, 2000"
+      },
+      {
+        "uri": "https://canlii.ca/t/2gr",
+        "score": 0.6400546431541443,
+        "candidate_title": "Labour Relations Act"
+      }
+    ]
+  },
+  "Labour\n\nAct Regulations": {
+    "uri": "https://canlii.ca/t/54vv7",
+    "score": 0.7620495557785034,
+    "candidate_id": "l27462!27462-current-1",
+    "candidate_title": "Labour Act Regulations",
+    "query_text": "legislation | Labour\n\nAct Regulations | P.E.I. Reg. EC1971-521",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/54vv7",
+        "score": 0.7620495557785034,
+        "candidate_title": "Labour Act Regulations"
+      },
+      {
+        "uri": "https://canlii.ca/t/56tln",
+        "score": 0.5750000476837158,
+        "candidate_title": "Labour Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/7xr3",
+        "score": 0.5658232569694519,
+        "candidate_title": "Canada Industrial Relations Board Regulations, 2012"
+      }
+    ]
+  },
+  "Regulation 3(2)": {
+    "uri": "https://canlii.ca/t/54vv7",
+    "score": 0.634109377861023,
+    "candidate_id": "l27462!27462-current-1",
+    "candidate_title": "Labour Act Regulations",
+    "query_text": "legislation | Act | Regulations",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/54vv7",
+        "score": 0.634109377861023,
+        "candidate_title": "Labour Act Regulations"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6268450021743774,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.607877790927887,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      }
+    ]
+  },
+  "subsection 20(2)": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6294277906417847,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation | Act",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6294277906417847,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6115489602088928,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0118",
+        "score": 0.6109343767166138,
+        "candidate_title": "Canadian Citizenship Act"
+      }
+    ]
+  },
+  "Oxford": {
+    "uri": "https://canlii.ca/t/9l",
+    "score": 0.6483685970306396,
+    "candidate_id": "l88!88-current-1",
+    "candidate_title": "County of Oxford Act",
+    "query_text": "legislation | Oxford",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/9l",
+        "score": 0.6483685970306396,
+        "candidate_title": "County of Oxford Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0158",
+        "score": 0.560792863368988,
+        "candidate_title": "Constitution Act, 1960"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0116",
+        "score": 0.5300282835960388,
+        "candidate_title": "Canada Act 1982"
+      }
+    ]
+  },
+  "R.S.P.E.I. 1974, Cap. L-1,s.53": {
+    "uri": "https://canlii.ca/t/56tln",
+    "score": 0.6572884917259216,
+    "candidate_id": "l107636!107636-current-1",
+    "candidate_title": "Labour Act",
+    "query_text": "legislation | R.S.P.E.I. 1974, Cap. L-1",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56tln",
+        "score": 0.6572884917259216,
+        "candidate_title": "Labour Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56vvz",
+        "score": 0.5792563557624817,
+        "candidate_title": "Labour Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/8d2l",
+        "score": 0.5557670593261719,
+        "candidate_title": "Environmental Protection Act"
+      }
+    ]
+  },
+  "paragraph A.(2)(b)(iii)": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778138875961304,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778138875961304,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439381837844849,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395517587661743,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Canadian\n\nLabour Law,\n\n2nd Edition,George W. Adams,10.1340": {
+    "uri": "https://synthetic.leread.ca/gold/G0124",
+    "score": 0.6071308851242065,
+    "candidate_id": "gold-G0124",
+    "candidate_title": "Canadian Labour Law",
+    "query_text": "secondary sources | Canadian\n\nLabour Law",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0124",
+        "score": 0.6071308851242065,
+        "candidate_title": "Canadian Labour Law"
+      },
+      {
+        "uri": "https://www.canlii.org/en/commentary/doc/2013CanLIIDocs427#Acquired_Expertise_of_Administrative_Tritors_and_Human_Rights_Law____Finn_Makela",
+        "score": 0.5575085282325745,
+        "candidate_title": "Canadian Labour and Employment Law Journal"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0196",
+        "score": 0.5516989231109619,
+        "candidate_title": "Employment Law in Canada"
+      }
+    ]
+  },
+  "Ontario\n\nLabour Relations Board Law and Practice, 3rd\n\nEdition,Sack Mitchell Price": {
+    "uri": "https://synthetic.leread.ca/gold/G0362",
+    "score": 0.6822958588600159,
+    "candidate_id": "gold-G0362",
+    "candidate_title": "Ontario Labour Relations Board Law and Practice",
+    "query_text": "secondary sources | Ontario\n\nLabour Relations Board Law and Practice",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0362",
+        "score": 0.6822958588600159,
+        "candidate_title": "Ontario Labour Relations Board Law and Practice"
+      },
+      {
+        "uri": "https://canlii.ca/t/7xr3",
+        "score": 0.5848520994186401,
+        "candidate_title": "Canada Industrial Relations Board Regulations, 2012"
+      },
+      {
+        "uri": "https://canlii.ca/t/2gr",
+        "score": 0.5807805061340332,
+        "candidate_title": "Labour Relations Act"
+      }
+    ]
+  },
+  "Canadian\n\nConstruction Labour and Employment Law,McArthur,\n\nBloch, Salisbury and Brown, 2009": {
+    "uri": "https://synthetic.leread.ca/gold/G0121",
+    "score": 0.7711781859397888,
+    "candidate_id": "gold-G0121",
+    "candidate_title": "Canadian Construction Labour and Employment Law",
+    "query_text": "secondary sources | Canadian\n\nConstruction Labour and Employment Law | McArthur,\n\nBloch, Salisbury and Brown",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0121",
+        "score": 0.7711781859397888,
+        "candidate_title": "Canadian Construction Labour and Employment Law"
+      },
+      {
+        "uri": "https://canlii.ca/t/ftz0g",
+        "score": 0.5683794021606445,
+        "candidate_title": "Construction Labour Relations v. Driver Iron Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/1gv2m",
+        "score": 0.5663737654685974,
+        "candidate_title": "Voice Construction Ltd. v. Construction & General Workers' Union, Local 92"
+      }
+    ]
+  },
+  "Administrative\n\nLaw in Canada, 5th Ed., Sara Blake": {
+    "uri": "https://synthetic.leread.ca/gold/G0051",
+    "score": 0.6010562777519226,
+    "candidate_id": "gold-G0051",
+    "candidate_title": "Administrative Law in Canada",
+    "query_text": "secondary sources | Administrative\n\nLaw in Canada",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0051",
+        "score": 0.6010562777519226,
+        "candidate_title": "Administrative Law in Canada"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0117",
+        "score": 0.5897140502929688,
+        "candidate_title": "Canadian Administrative Law"
+      },
+      {
+        "uri": "https://canlii.ca/t/7n0vt",
+        "score": 0.5761246681213379,
+        "candidate_title": "Annual Survey of Canadian Law – Administrative Law"
+      }
+    ]
+  },
+  "Adams,Canadian Labour Law(2d ed.), atp. 4-8": {
+    "uri": "https://synthetic.leread.ca/gold/G0124",
+    "score": 0.7131238579750061,
+    "candidate_id": "gold-G0124",
+    "candidate_title": "Canadian Labour Law",
+    "query_text": "secondary sources | Canadian Labour Law | Adams",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0124",
+        "score": 0.7131238579750061,
+        "candidate_title": "Canadian Labour Law"
+      },
+      {
+        "uri": "https://www.canlii.org/en/commentary/doc/2013CanLIIDocs427#Acquired_Expertise_of_Administrative_Tritors_and_Human_Rights_Law____Finn_Makela",
+        "score": 0.5246175527572632,
+        "candidate_title": "Canadian Labour and Employment Law Journal"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0121",
+        "score": 0.5225480198860168,
+        "candidate_title": "Canadian Construction Labour and Employment Law"
+      }
+    ]
+  },
+  "new_cluster": {
+    "uri": "https://canlii.ca/t/1glp0",
+    "score": 0.46217846870422363,
+    "candidate_id": "2004csc-scc13",
+    "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada",
+    "query_text": "secondary sources",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1glp0",
+        "score": 0.46217846870422363,
+        "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqp9",
+        "score": 0.440424382686615,
+        "candidate_title": "Smith v. Jones"
+      },
+      {
+        "uri": "https://canlii.ca/t/g2s18",
+        "score": 0.43259310722351074,
+        "candidate_title": "Hryniak v. Mauldin"
+      }
+    ]
+  },
+  "Black": {
+    "uri": "https://synthetic.leread.ca/gold/G0094",
+    "score": 0.5976381301879883,
+    "candidate_id": "gold-G0094",
+    "candidate_title": "Black's Law Dictionary",
+    "query_text": "secondary sources | Black's Law Dictionary",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0094",
+        "score": 0.5976381301879883,
+        "candidate_title": "Black's Law Dictionary"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0152",
+        "score": 0.4527652859687805,
+        "candidate_title": "Commentaries on the Laws of England"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0533",
+        "score": 0.4440576434135437,
+        "candidate_title": "Words and Phrases. Permanent Edition"
+      }
+    ]
+  },
+  "Canadian Construction Labour and Employment Law,McArthur, Bloch,\n\nSalisbury and Brown,2009": {
+    "uri": "https://synthetic.leread.ca/gold/G0121",
+    "score": 0.7347472906112671,
+    "candidate_id": "gold-G0121",
+    "candidate_title": "Canadian Construction Labour and Employment Law",
+    "query_text": "secondary sources | Canadian Construction Labour and Employment Law | McArthur, Bloch,\n\nSalisbury and Brown,",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0121",
+        "score": 0.7347472906112671,
+        "candidate_title": "Canadian Construction Labour and Employment Law"
+      },
+      {
+        "uri": "https://canlii.ca/t/ftz0g",
+        "score": 0.5487576723098755,
+        "candidate_title": "Construction Labour Relations v. Driver Iron Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/1gv2m",
+        "score": 0.5412641167640686,
+        "candidate_title": "Voice Construction Ltd. v. Construction & General Workers' Union, Local 92"
+      }
+    ]
+  },
+  "Administrative Law in Canada, 5th Ed.": {
+    "uri": "https://synthetic.leread.ca/gold/G0117",
+    "score": 0.5864083766937256,
+    "candidate_id": "gold-G0117",
+    "candidate_title": "Canadian Administrative Law",
+    "query_text": "secondary sources | Administrative Law in Canada",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0117",
+        "score": 0.5864083766937256,
+        "candidate_title": "Canadian Administrative Law"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0051",
+        "score": 0.5855802297592163,
+        "candidate_title": "Administrative Law in Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/7n0vt",
+        "score": 0.5717079043388367,
+        "candidate_title": "Annual Survey of Canadian Law – Administrative Law"
+      }
+    ]
+  },
+  "atpages 139and140": {
+    "uri": "https://canlii.ca/t/1glp0",
+    "score": 0.46217843890190125,
+    "candidate_id": "2004csc-scc13",
+    "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada",
+    "query_text": "secondary sources",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1glp0",
+        "score": 0.46217843890190125,
+        "candidate_title": "CCH Canadian Ltd. v. Law Society of Upper Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqp9",
+        "score": 0.440424382686615,
+        "candidate_title": "Smith v. Jones"
+      },
+      {
+        "uri": "https://canlii.ca/t/g2s18",
+        "score": 0.43259313702583313,
+        "candidate_title": "Hryniak v. Mauldin"
+      }
+    ]
+  },
+  "Sara Blake": {
+    "uri": "https://synthetic.leread.ca/gold/G0051",
+    "score": 0.5371007919311523,
+    "candidate_id": "gold-G0051",
+    "candidate_title": "Administrative Law in Canada",
+    "query_text": "secondary sources | Sara Blake",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0051",
+        "score": 0.5371007919311523,
+        "candidate_title": "Administrative Law in Canada"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0096",
+        "score": 0.47097980976104736,
+        "candidate_title": "Blake v. Woolf"
+      },
+      {
+        "uri": "https://canlii.ca/t/1p7qn",
+        "score": 0.41647979617118835,
+        "candidate_title": "Blank v. Canada (Minister of Justice)"
+      }
+    ]
+  },
+  "OntarioLabour Relations Board Law and Practice, 3rd\n\nEd., Vol 2,Sack and Mitchellatpara. 10.6": {
+    "uri": "https://synthetic.leread.ca/gold/G0362",
+    "score": 0.732957124710083,
+    "candidate_id": "gold-G0362",
+    "candidate_title": "Ontario Labour Relations Board Law and Practice",
+    "query_text": "secondary sources | Labour Relations Board Law and Practice | Ontario | Sack and Mitchell",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0362",
+        "score": 0.732957124710083,
+        "candidate_title": "Ontario Labour Relations Board Law and Practice"
+      },
+      {
+        "uri": "https://canlii.ca/t/2766x",
+        "score": 0.5666152238845825,
+        "candidate_title": "Saskatchewan Institute of Applied Science and Technology v. Saskatchewan Government and General Employees’ Union"
+      },
+      {
+        "uri": "https://canlii.ca/t/hqpbs",
+        "score": 0.5422645807266235,
+        "candidate_title": "101254226 Saskatchewan Ltd. v Douglas Klymchuk and Government of Saskatchewan"
+      }
+    ]
+  },
+  "Canadian\n\nUnion of Public Employees, Local 5003 and Eastern School District": {
+    "uri": "https://canlii.ca/t/fqn5m",
+    "score": 0.7776235342025757,
+    "candidate_id": "2012pelrb1000000",
+    "candidate_title": "Canadian Union of Public Employees, Local 5003 v Eastern School District",
+    "query_text": "decision | Canadian\n\nUnion of Public Employees, Local 5003 and Eastern School District | Canadian Union of Public Employees, Local 5003\n\nand Eastern School District | Eastern School\n\nDistrict | Eastern\n\nSchool District | Eastern School District | Eastern\n\nSchool Board | 2012 CanLII13522 (P.E.L.R.B.) | 2012 CanLII13522 (P.E.L.R.B.",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fqn5m",
+        "score": 0.7776235342025757,
+        "candidate_title": "Canadian Union of Public Employees, Local 5003 v Eastern School District"
+      },
+      {
+        "uri": "https://canlii.ca/t/51pb",
+        "score": 0.5855457186698914,
+        "candidate_title": "Parry Sound (District) Social Services Administration Board v. O.P.S.E.U., Local 324"
+      },
+      {
+        "uri": "https://canlii.ca/t/jmwtf",
+        "score": 0.5800811052322388,
+        "candidate_title": "School District No. 5 (Southeast Kootenay) and B.C.T.F. (Yellowaga) (Re)"
+      }
+    ]
+  },
+  "APM\n\nConstruction Inc.v.Construction and Labourers Union,\n\nLocal 1077": {
+    "uri": "https://canlii.ca/t/1cvp1",
+    "score": 0.7501950263977051,
+    "candidate_id": "1998pesctd198710011",
+    "candidate_title": "APM Construction Inc. v. Construction and General Labourers Union",
+    "query_text": "decision | <i>APM\n\nConstruction Inc.</i> v. <i>Construction and Labourers Union,\n\nLocal 1077</i> | <i>APM Construction Inc.</i> v. <i>Construction and Labourers\n\nUnion, Local 1077</i> | APM\n\nConstruction Inc. | APM Construction | [1998] PEIJ45",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1cvp1",
+        "score": 0.7501950263977051,
+        "candidate_title": "APM Construction Inc. v. Construction and General Labourers Union"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0217",
+        "score": 0.6650094389915466,
+        "candidate_title": "Local 1079A Construction and General Labourers Union v. Fuller Construction Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/22pj2",
+        "score": 0.5911442637443542,
+        "candidate_title": "United Association of Journeymen and Apprentices of the Plumbing and Pipefitting Industry of the United States and Canada, Local 488 v. Bantrel Constructors Co."
+      }
+    ]
+  },
+  "IBEW\n\nLocal 353 v. P & M Electric (1982) Ltd.": {
+    "uri": "https://synthetic.leread.ca/gold/G0253",
+    "score": 0.8637677431106567,
+    "candidate_id": "gold-G0253",
+    "candidate_title": "IBEW Local 353 v. P & M Electric (1982) Ltd.",
+    "query_text": "decision | IBEW\n\nLocal 353 v. P &amp; M Electric (1982) Ltd. | IBEW Local 353\n\nv. P &amp; M Electric (1982) Ltd. | [1998] O.L.R.B. Rep. 843",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0253",
+        "score": 0.8637677431106567,
+        "candidate_title": "IBEW Local 353 v. P & M Electric (1982) Ltd."
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0164",
+        "score": 0.6020893454551697,
+        "candidate_title": "Ontario Allied Construction Trades Council v. Electrical Power Systems Construction Association"
+      },
+      {
+        "uri": "https://canlii.ca/t/k0qzz",
+        "score": 0.5644170641899109,
+        "candidate_title": "Saskatchewan Power Corporation v International Brotherhood of Electrical Workers Local 2067"
+      }
+    ]
+  },
+  "Bickerton\n\nv. Bickerton(1975)": {
+    "uri": "https://canlii.ca/t/g1k41",
+    "score": 0.8146743178367615,
+    "candidate_id": "1975onhcj1000014",
+    "candidate_title": "Bickerton v. Bickerton",
+    "query_text": "decision | <i><span lang=\"EN-CA\" style='font-size:12.0pt;font-family:\"Times New Roman\",\"serif\"'>Bickerton\n\nv. Bickerton </span></i><span lang=\"EN-CA\" style='font-size:12.0pt;font-family:\n\n\"Times New Roman\",\"serif\"'>(1975)</span> | <i>Bickerton\n\nv. Bickerton </i>(1975) | Bickerton | 9 O.R. (2d) 333 (Ont. S.C.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g1k41",
+        "score": 0.8146743178367615,
+        "candidate_title": "Bickerton v. Bickerton"
+      },
+      {
+        "uri": "https://canlii.ca/t/h6glq",
+        "score": 0.5846912264823914,
+        "candidate_title": "Sickinger v. Sickinger"
+      },
+      {
+        "uri": "https://canlii.ca/t/g1ct5",
+        "score": 0.554013729095459,
+        "candidate_title": "Papp v. Papp et al."
+      }
+    ]
+  },
+  "Greenvilla\n\nHomes Universal Workers Union, Laborers International Union of North America\n\nLocal 183 v. Greenvilla Homes et al.": {
+    "uri": "https://canlii.ca/t/1k175",
+    "score": 0.7659949064254761,
+    "candidate_id": "2005onlrb11556",
+    "candidate_title": "Universal Workers Union, Labourers' International Union of North America Local 183 v. Greenvilla Homes",
+    "query_text": "decision | <i>Greenvilla\n\nHomes Universal Workers Union, Laborers International Union of North America\n\nLocal 183 v. Greenvilla Homes et al</i>. | OLRB)\n\n2679-04-R) | OLRB) 2679-04-R",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1k175",
+        "score": 0.7659949064254761,
+        "candidate_title": "Universal Workers Union, Labourers' International Union of North America Local 183 v. Greenvilla Homes"
+      },
+      {
+        "uri": "https://canlii.ca/t/fsshr",
+        "score": 0.6035361289978027,
+        "candidate_title": "Labourers’ International Union of North America, Local 183 v Jarlian Construction Inc"
+      },
+      {
+        "uri": "https://canlii.ca/t/1gv2m",
+        "score": 0.5971954464912415,
+        "candidate_title": "Voice Construction Ltd. v. Construction & General Workers' Union, Local 92"
+      }
+    ]
+  },
+  "Public\n\nService Alliance of Canada v. Canadian Corps of Commissionaires": {
+    "uri": "https://synthetic.leread.ca/gold/G0403",
+    "score": 0.8674083352088928,
+    "candidate_id": "gold-G0403",
+    "candidate_title": "Public Service Alliance of Canada v. Canadian Corps of Commissionaires",
+    "query_text": "decision | Public\n\nService Alliance of Canada v. Canadian Corps of Commissionaires | <i>Public Service Alliance of Canada v. Canadian\n\nCorps of Commissionaires</i> PEI LRB 01- | ) | Public Service Alliance of Canada | LRB 01-012 (2002) | 012 (2002",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0403",
+        "score": 0.8674083352088928,
+        "candidate_title": "Public Service Alliance of Canada v. Canadian Corps of Commissionaires"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fslz",
+        "score": 0.6595922708511353,
+        "candidate_title": "Canada (Attorney General) v. Public Service Alliance of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/1z1cn",
+        "score": 0.6391164064407349,
+        "candidate_title": "Public Service Alliance of Canada v. Francis et al."
+      }
+    ]
+  },
+  "United\n\nFood and Commercial Workers Union, Local 864, et. al. v. Polar Foods\n\nInternational Inc., et. al": {
+    "uri": "https://synthetic.leread.ca/gold/G0384",
+    "score": 0.8482339978218079,
+    "candidate_id": "gold-G0384",
+    "candidate_title": "United Food and Commercial Workers Union, Local 864, et. al. v. Polar Foods International Inc., et. al.",
+    "query_text": "decision | United\n\nFood and Commercial Workers Union, Local 864, et. al. v. Polar Foods\n\nInternational Inc., et. al | United Food and Commercial Workers Union, Local 864, et. al. v.\n\nPolar Foods International Inc., et. al. | Polar Foods | 01-004 | 01-022 | April 4 | 2002) | April 4, 2002)",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0384",
+        "score": 0.8482339978218079,
+        "candidate_title": "United Food and Commercial Workers Union, Local 864, et. al. v. Polar Foods International Inc., et. al."
+      },
+      {
+        "uri": "https://canlii.ca/t/1tbn8",
+        "score": 0.655984103679657,
+        "candidate_title": "Westfair Foods Ltd. v. United Food and Commercial Workers' Union, Local 401"
+      },
+      {
+        "uri": "https://canlii.ca/t/fn1zj",
+        "score": 0.6155910491943359,
+        "candidate_title": "United Food and Commercial Workers, Local 1400 v North West Company LP (Tora Regina Tower Limited)"
+      }
+    ]
+  },
+  "Ontario\n\nAllied Construction Trades Council v. Electrical Power Systems Construction\n\nAssociation": {
+    "uri": "https://synthetic.leread.ca/gold/G0164",
+    "score": 0.8731009364128113,
+    "candidate_id": "gold-G0164",
+    "candidate_title": "Ontario Allied Construction Trades Council v. Electrical Power Systems Construction Association",
+    "query_text": "decision | Ontario\n\nAllied Construction Trades Council v. Electrical Power Systems Construction\n\nAssociation | Ontario Allied Construction\n\nTrades Council v. Electrical Power Systems Construction Association | [1992] OLRB Rep. 47 | [1992]\n\nOLRB Rep. 47",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0164",
+        "score": 0.8731009364128113,
+        "candidate_title": "Ontario Allied Construction Trades Council v. Electrical Power Systems Construction Association"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0253",
+        "score": 0.6325927376747131,
+        "candidate_title": "IBEW Local 353 v. P & M Electric (1982) Ltd."
+      },
+      {
+        "uri": "https://canlii.ca/t/fsshr",
+        "score": 0.5993015766143799,
+        "candidate_title": "Labourers’ International Union of North America, Local 183 v Jarlian Construction Inc"
+      }
+    ]
+  },
+  "B.B.F.\n\nv. Levert & Associates Contracting Inc.": {
+    "uri": "https://canlii.ca/t/28snw",
+    "score": 0.6685262322425842,
+    "candidate_id": "1989onlrb1000132",
+    "candidate_title": "International Brotherhood of Boilermakers, Iron Ship Builders, Blacksmiths, Forgers and Helpers v. Levert & Associates Contracting Inc",
+    "query_text": "decision | B.B.F.\n\nv. Levert &amp; Associates Contracting Inc. | B.B.F. v. Levert &amp;\n\nAssociates Contracting Inc. | Levert &amp; Associates | BBF v. Levert and Associates | [1989] O.L.R.B.\n\nRep. 630 | [1989] O.L.R.B. Rep. 630",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/28snw",
+        "score": 0.6685262322425842,
+        "candidate_title": "International Brotherhood of Boilermakers, Iron Ship Builders, Blacksmiths, Forgers and Helpers v. Levert & Associates Contracting Inc"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fsqw",
+        "score": 0.5614893436431885,
+        "candidate_title": "Lester (W.W.) (1978) Ltd. v. United Association of Journeymen and Apprentices of the Plumbing and Pipefitting Industry, Local 740"
+      },
+      {
+        "uri": "https://canlii.ca/t/fsshr",
+        "score": 0.5562567710876465,
+        "candidate_title": "Labourers’ International Union of North America, Local 183 v Jarlian Construction Inc"
+      }
+    ]
+  },
+  "International\n\nUnion of Operating Engineers, Local 721 v. Nova Scotia Power Corporation": {
+    "uri": "https://canlii.ca/t/j7dth",
+    "score": 0.8238192796707153,
+    "candidate_id": "1978nslrb1000086",
+    "candidate_title": "International Union of Operating Engineers, Local 721 v Nova Scotia Power Corporation",
+    "query_text": "decision | International\n\nUnion of Operating Engineers, Local 721 v. Nova Scotia Power Corporation | <i>International Union\n\nof Operating Engineers, Local 721 v. Nova Scotia Power Corporation</i> (1977) | (1977) N.S.L.R.B. Decision # 467C | N.S.L.R.B. | 467C",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j7dth",
+        "score": 0.8238192796707153,
+        "candidate_title": "International Union of Operating Engineers, Local 721 v Nova Scotia Power Corporation"
+      },
+      {
+        "uri": "https://canlii.ca/t/1tvw0",
+        "score": 0.6288022398948669,
+        "candidate_title": "Metropolitan Life Insurance Co. v. International Union of Operating Engineers"
+      },
+      {
+        "uri": "https://canlii.ca/t/28pd9",
+        "score": 0.60246741771698,
+        "candidate_title": "Communications, Energy and Paperworkers Union of Canada Local 141 v. Bowater Mersey Paper Co. Ltd."
+      }
+    ]
+  },
+  "Local\n\n1079A Construction and General Labourers Union v. Fuller Construction Limited(1979)": {
+    "uri": "https://synthetic.leread.ca/gold/G0217",
+    "score": 0.8760457634925842,
+    "candidate_id": "gold-G0217",
+    "candidate_title": "Local 1079A Construction and General Labourers Union v. Fuller Construction Limited",
+    "query_text": "decision | <i>Local\n\n1079A Construction and General Labourers Union v. Fuller Construction Limited</i>\n\n(1979) | <i>Local 1079A\n\nConstruction and General Labourers Union v. Fuller Construction Limited</i>\n\n(1979) P.E | L | R | B. | Fuller Construction | P.E.I.L.R.B. | .I. | .",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0217",
+        "score": 0.8760457634925842,
+        "candidate_title": "Local 1079A Construction and General Labourers Union v. Fuller Construction Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/1cvp1",
+        "score": 0.6724856495857239,
+        "candidate_title": "APM Construction Inc. v. Construction and General Labourers Union"
+      },
+      {
+        "uri": "https://canlii.ca/t/fsshr",
+        "score": 0.6132938861846924,
+        "candidate_title": "Labourers’ International Union of North America, Local 183 v Jarlian Construction Inc"
+      }
+    ]
+  },
+  "United\n\nBrotherhood of Carpenters & Joiners of America, Local 83 v. The Governors\n\nof Dalhousie College & University(1988": {
+    "uri": "https://canlii.ca/t/j69ts",
+    "score": 0.8952882885932922,
+    "candidate_id": "1988nslrb1000001",
+    "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v The Governors of Dalhousie College & University",
+    "query_text": "decision | <i>United\n\nBrotherhood of Carpenters &amp; Joiners of America, Local 83 v. The Governors\n\nof Dalhousie College &amp; University</i> (1988 | <i>United Brotherhood of\n\nCarpenters &amp; Joiners of America, Local 83 v. The Governors of Dalhousie\n\nCollege &amp; University</i> (1988) | )\n\nN.S.L.R.B. Decision #1117C | N.S.L.R.B. | #1117C",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j69ts",
+        "score": 0.8952882885932922,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v The Governors of Dalhousie College & University"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69w3",
+        "score": 0.7164681553840637,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Quinpool Properties Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69x5",
+        "score": 0.6961944699287415,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Page Realty Management"
+      }
+    ]
+  },
+  "United\n\nBrotherhood of Carpenters & Joiners of America, Local 83 v. Quinpool\n\nProperties Limited(1995": {
+    "uri": "https://canlii.ca/t/j69w3",
+    "score": 0.8668907284736633,
+    "candidate_id": "1995nslrb1000000",
+    "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Quinpool Properties Limited",
+    "query_text": "decision | <i>United\n\nBrotherhood of Carpenters &amp; Joiners of America, Local 83 v. Quinpool\n\nProperties Limited</i> (1995 | United Brotherhood of Carpenters and\n\nJoiners of America, Local 83 | Quinpool Properties Ltd. | <i>United\n\nBrotherhood of Carpenters &amp; Joiners of America, Local 83 v. Quinpool\n\nProperties Limited </i>(1995) | ) N.S.L.R.B. Decision #1622C | N.S.L.R.B. Decision #1622C",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j69w3",
+        "score": 0.8668907284736633,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Quinpool Properties Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69x5",
+        "score": 0.7375919818878174,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Page Realty Management"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69ts",
+        "score": 0.7130947709083557,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v The Governors of Dalhousie College & University"
+      }
+    ]
+  },
+  "United\n\nBrotherhood of Carpenters & Joiners of America, Local 83 v. Page Realty\n\nManagement(1999)": {
+    "uri": "https://canlii.ca/t/j69x5",
+    "score": 0.8398309350013733,
+    "candidate_id": "1999nslrb1000000",
+    "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Page Realty Management",
+    "query_text": "decision | <i>United\n\nBrotherhood of Carpenters &amp; Joiners of America, Local 83 v. Page Realty\n\nManagement</i>\n\n(1999) | Page Realty Management | <i>United\n\nBrotherhood of Carpenters &amp; Joiners of America, Local 83 v. Page Realty\n\nManagement </i>(1999) | N.S.L.R.B. Decision #1934C | N.S.L.R.B. Decision | 1934C",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j69x5",
+        "score": 0.8398309350013733,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Page Realty Management"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69w3",
+        "score": 0.7121673226356506,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Quinpool Properties Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69ts",
+        "score": 0.6810541749000549,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v The Governors of Dalhousie College & University"
+      }
+    ]
+  },
+  "Marina\n\nMotor Hotel": {
+    "uri": "https://synthetic.leread.ca/gold/G0324",
+    "score": 0.9021636843681335,
+    "candidate_id": "gold-G0324",
+    "candidate_title": "Marina Motor Hotel",
+    "query_text": "decision | Marina\n\nMotor Hotel | United Brotherhood of Carpenters &amp; Joiners of America, Local 1988\n\nv. Tops Marina Motor Hotel | Tops Marina Motor Hotel | . | [1964] OLRB Rep. Jan 583 | [1964] OLRB Rep | Jan 583",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0324",
+        "score": 0.9021636843681335,
+        "candidate_title": "Marina Motor Hotel"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69w3",
+        "score": 0.5822446346282959,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Quinpool Properties Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69x5",
+        "score": 0.5764857530593872,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v Page Realty Management"
+      }
+    ]
+  },
+  "United\n\nBrotherhood of Carpenters & Joiners of America v. Kapuskasing Board of\n\nEducation and Canadian Union of Public Employees(1972)": {
+    "uri": "https://synthetic.leread.ca/gold/G0280",
+    "score": 0.8536455035209656,
+    "candidate_id": "gold-G0280",
+    "candidate_title": "United Brotherhood of Carpenters & Joiners of America v. Kapuskasing Board of Education and Canadian Union of Public Employees (1972)",
+    "query_text": "decision | <i>United\n\nBrotherhood of Carpenters &amp; Joiners of America v. Kapuskasing Board of\n\nEducation and Canadian Union of Public Employees</i> (1972) | <i>United Brotherhood of Carpenters &amp; Joiners of America v. Kapuskasing\n\nBoard of Education and Canadian Union of Public Employees</i> (1972) | 72 CLLC\n\n16,057",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0280",
+        "score": 0.8536455035209656,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America v. Kapuskasing Board of Education and Canadian Union of Public Employees (1972)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69ts",
+        "score": 0.6761006712913513,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v The Governors of Dalhousie College & University"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fs2k",
+        "score": 0.668844997882843,
+        "candidate_title": "United Brotherhood of Carpenters and Joiners of America, Local 579 v. Bradco Construction Ltd."
+      }
+    ]
+  },
+  "Sheet\n\nMetal Workers’ International Association, Local 562 v. Ridsdale Steel\n\nFabricators Inc.": {
+    "uri": "https://canlii.ca/t/281xt",
+    "score": 0.7949884533882141,
+    "candidate_id": "1987onlrb1000202",
+    "candidate_title": "Sheet Metal Workers' International Association, Local 562 v. Ridsdale Steel Fabricators Inc.",
+    "query_text": "decision | Sheet\n\nMetal Workers’ International Association, Local 562 v. Ridsdale Steel\n\nFabricators Inc. | Sheet Metal Workers’ International\n\nAssociation, Local 562 v. Ridsdale Steel Fabricators Inc. | [1987] OLRB Rep. April 601 | 604 | [1987] OLRB Rep.\n\nApril 601",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/281xt",
+        "score": 0.7949884533882141,
+        "candidate_title": "Sheet Metal Workers' International Association, Local 562 v. Ridsdale Steel Fabricators Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/gcgw6",
+        "score": 0.5757867693901062,
+        "candidate_title": "Griffin Steel Foundries Ltd. v. Canadian Association of Industrial, Mechanical and Allied Workers"
+      },
+      {
+        "uri": "https://canlii.ca/t/jxvrx",
+        "score": 0.5685601234436035,
+        "candidate_title": "Shopmen’s Local Union No. 809 of the International Association of Bridge, Structural, Ornamental, and Reinforcing IronWorkers v Metaltech Ltd./Ltée"
+      }
+    ]
+  },
+  "Master\n\nInsulators’ Association of Ontario Inc. v. HFIA, Local 95": {
+    "uri": "https://canlii.ca/t/25bj1",
+    "score": 0.7999231815338135,
+    "candidate_id": "1980onlrb1000115",
+    "candidate_title": "Master Insulators' Association of Ontario Inc. v. International Association of Heat and Frost Insulators and Asbestos Workers, Local 95",
+    "query_text": "decision | Master\n\nInsulators’ Association of Ontario Inc. v. HFIA, Local 95 | Master Insulators’\n\nAssociation of Ontario Inc. v. HFIA, Local 95 | Master Insulators | 1980 CarswellOnt 1078 (Ont. L.R.B.) | 1980 CarswellOnt 1078 (Ont.\n\nL.R.B.)",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/25bj1",
+        "score": 0.7999231815338135,
+        "candidate_title": "Master Insulators' Association of Ontario Inc. v. International Association of Heat and Frost Insulators and Asbestos Workers, Local 95"
+      },
+      {
+        "uri": "https://canlii.ca/t/g6bhc",
+        "score": 0.6485580205917358,
+        "candidate_title": "Ottawa Insulators' Association v Thermal Systems Mechanical Insulation Services Ltd"
+      },
+      {
+        "uri": "https://canlii.ca/t/6hd0",
+        "score": 0.6201019287109375,
+        "candidate_title": "Labourers' International Union of North America, Local 183 v. Carpenters and Allied Workers Local 27"
+      }
+    ]
+  },
+  "Gaddess\n\nIndustrial Inc. and UBCJA, Local 2262": {
+    "uri": "https://canlii.ca/t/g02jt",
+    "score": 0.7639277577400208,
+    "candidate_id": "2013nbleb10000056",
+    "candidate_title": "United Brotherhood of Carpenters and Joiners of America, Millwrights Local 2262 v Gaddess Industrial Inc",
+    "query_text": "decision | Gaddess\n\nIndustrial Inc. and UBCJA, Local 2262 | Gaddess Industrial Inc. and\n\nUBCJA, Local 2262 | Gaddess | 2013CarswellNB\n\n049 | 049",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g02jt",
+        "score": 0.7639277577400208,
+        "candidate_title": "United Brotherhood of Carpenters and Joiners of America, Millwrights Local 2262 v Gaddess Industrial Inc"
+      },
+      {
+        "uri": "https://canlii.ca/t/1mvmk",
+        "score": 0.6200934648513794,
+        "candidate_title": "National Automobile, Aerospace Trans-portation and General Workers Union of Canada (C.A.W. - Canada) Local No. 27 v. London Machinery Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/4vfd",
+        "score": 0.6082921028137207,
+        "candidate_title": "United Brotherhood of Carpenters and Joiners of America v. Bransen Construction Ltd."
+      }
+    ]
+  },
+  "IUOE,\n\nLocal 793 v. Smiths Construction Co.": {
+    "uri": "https://canlii.ca/t/25qrn",
+    "score": 0.6538140177726746,
+    "candidate_id": "1984onlrb1000034",
+    "candidate_title": "International Union of Operating Engineers, Local 793 v. Construction Company Arnprior Limited",
+    "query_text": "decision | IUOE,\n\nLocal 793 v. Smiths Construction Co. | IUOE, Local 793 v. Smiths Construction\n\nCo. | 1984CarswellOnt\n\n997 | 1984CarswellOnt 997",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/25qrn",
+        "score": 0.6538140177726746,
+        "candidate_title": "International Union of Operating Engineers, Local 793 v. Construction Company Arnprior Limited"
+      },
+      {
+        "uri": "https://canlii.ca/t/1vddp",
+        "score": 0.6365531086921692,
+        "candidate_title": "International Union of Operating Engineers, Local 793 v. Carman Construction Inc."
+      },
+      {
+        "uri": "https://canlii.ca/t/1gv2m",
+        "score": 0.6342517733573914,
+        "candidate_title": "Voice Construction Ltd. v. Construction & General Workers' Union, Local 92"
+      }
+    ]
+  },
+  "United Brotherhood of\n\nAmerica, Local 1388 [sic] v. Canadian Paperworkers Union, Local 167 (1990)": {
+    "uri": "https://canlii.ca/t/1p8xp",
+    "score": 0.7335944771766663,
+    "candidate_id": "1990pesctd198710003",
+    "candidate_title": "United Brotherhood of Carpenters and Joiners of America, Local 1388 v. Prince Edward Island (Labour Relations Board)",
+    "query_text": "decision | United Brotherhood of\n\nAmerica, Local 1388 [sic] v. Canadian Paperworkers Union, Local 167 (1990) | 81\n\nNfld. and P.E.I.R.40 (P.E.I.S.C.T.D.",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1p8xp",
+        "score": 0.7335944771766663,
+        "candidate_title": "United Brotherhood of Carpenters and Joiners of America, Local 1388 v. Prince Edward Island (Labour Relations Board)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j69ts",
+        "score": 0.6503511667251587,
+        "candidate_title": "United Brotherhood of Carpenters & Joiners of America, Local 83 v The Governors of Dalhousie College & University"
+      },
+      {
+        "uri": "https://canlii.ca/t/6hd0",
+        "score": 0.6413285732269287,
+        "candidate_title": "Labourers' International Union of North America, Local 183 v. Carpenters and Allied Workers Local 27"
+      }
+    ]
+  },
+  "CAW Canada v. Garden Province Meats (1985)\n\nInc., and UFCW, Local 1252, Intervener": {
+    "uri": "https://synthetic.leread.ca/gold/G0131",
+    "score": 0.8245958685874939,
+    "candidate_id": "gold-G0131",
+    "candidate_title": "CAW Canada v. Garden Province Meats (1985) Inc., and UFCW, Local 1252",
+    "query_text": "decision | CAW Canada v. Garden Province Meats (1985)\n\nInc., and UFCW, Local 1252, Intervener",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0131",
+        "score": 0.8245958685874939,
+        "candidate_title": "CAW Canada v. Garden Province Meats (1985) Inc., and UFCW, Local 1252"
+      },
+      {
+        "uri": "https://canlii.ca/t/1fqsb",
+        "score": 0.5906023383140564,
+        "candidate_title": "Canada Safeway Ltd. v. RWDSU, Local 454"
+      },
+      {
+        "uri": "https://canlii.ca/t/g8x59",
+        "score": 0.5835121273994446,
+        "candidate_title": "United Food and Commercial Workers, Local 1252 v. Lewisporte Wholesalers Ltd."
+      }
+    ]
+  },
+  "Nova Scotia\n\nPower Corporation": {
+    "uri": "https://canlii.ca/t/k5vlj",
+    "score": 0.582253634929657,
+    "candidate_id": "2024csc-scc26",
+    "candidate_title": "Canada (Attorney General) v. Power",
+    "query_text": "decision | Nova Scotia\n\nPower Corporation",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/k5vlj",
+        "score": 0.582253634929657,
+        "candidate_title": "Canada (Attorney General) v. Power"
+      },
+      {
+        "uri": "https://canlii.ca/t/g8xr6",
+        "score": 0.5534536242485046,
+        "candidate_title": "Power Agencies Co. and Du Pont Canada Inc. v. Newfoundland Hospital and Nursing Home Assoc."
+      },
+      {
+        "uri": "https://canlii.ca/t/gpkj0",
+        "score": 0.5401278138160706,
+        "candidate_title": "Iroquois Falls Power Corporation v. Ontario Electricity Financial Corporation"
+      }
+    ]
+  },
+  "pages 787and788": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.5739340782165527,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.5739340782165527,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5713425874710083,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5620054006576538,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "Administrative": {
+    "uri": "https://canlii.ca/t/j5sqf",
+    "score": 0.5646556615829468,
+    "candidate_id": "2020fct150530",
+    "candidate_title": "Desgranges v. Canada (Administrative Tribunals Support Services)",
+    "query_text": "decision | Administrative",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/j5sqf",
+        "score": 0.5646556615829468,
+        "candidate_title": "Desgranges v. Canada (Administrative Tribunals Support Services)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1vxsm",
+        "score": 0.5542887449264526,
+        "candidate_title": "Dunsmuir v. New Brunswick"
+      },
+      {
+        "uri": "https://canlii.ca/t/1np0r",
+        "score": 0.5255003571510315,
+        "candidate_title": "Ontario (Ministry of Community, Family and Children Services) v. Crown Employees Grievance Settlement Board"
+      }
+    ]
+  }
+}

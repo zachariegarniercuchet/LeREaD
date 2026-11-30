@@ -1,0 +1,266 @@
+{
+  "N1G 4Y2": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778139472007751,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778139472007751,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439382433891296,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395516395568848,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "N1G4Y2": {
+    "uri": "https://canlii.ca/t/56vxx",
+    "score": 0.5192582011222839,
+    "candidate_id": "l36914!36914-current-1",
+    "candidate_title": "General Regulation",
+    "query_text": "legislation | N1G",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56vxx",
+        "score": 0.5192582011222839,
+        "candidate_title": "General Regulation"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.5187892317771912,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/5626h",
+        "score": 0.5143060088157654,
+        "candidate_title": "The Northern Affairs Act"
+      }
+    ]
+  },
+  "Ministry\n\n  of Agriculture, Food and Rural Affairs Act": {
+    "uri": "https://canlii.ca/t/55z3s",
+    "score": 0.8158383965492249,
+    "candidate_id": "l267!267-current-1",
+    "candidate_title": "Ministry of Agriculture, Food and Rural Affairs Act",
+    "query_text": "legislation | Ministry\n\n  of Agriculture, Food and Rural Affairs Act | MINISTRY OF\n\nAGRICULTURE, FOOD\n\nAND RURAL AFFAIRS ACT | Ministry of Agriculture,\n\nFood and Rural Affairs Act | Act | R.S.O. 1990, CHAPTER M.16",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/55z3s",
+        "score": 0.8158383965492249,
+        "candidate_title": "Ministry of Agriculture, Food and Rural Affairs Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/h7lx",
+        "score": 0.5363585352897644,
+        "candidate_title": "Rural Municipality Act, 1989"
+      },
+      {
+        "uri": "https://canlii.ca/t/98r3",
+        "score": 0.49336153268814087,
+        "candidate_title": "Municipal Government Act"
+      }
+    ]
+  },
+  "Statutory\n\nPowers and Procedure Act": {
+    "uri": "https://canlii.ca/t/56jsg",
+    "score": 0.7550818920135498,
+    "candidate_id": "l474!474-current-1",
+    "candidate_title": "Statutory Powers Procedure Act",
+    "query_text": "legislation | Statutory\n\nPowers and Procedure Act",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56jsg",
+        "score": 0.7550818920135498,
+        "candidate_title": "Statutory Powers Procedure Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/56vg3",
+        "score": 0.5567202568054199,
+        "candidate_title": "Judicial Review Procedure Act"
+      },
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0033",
+        "score": 0.5123553276062012,
+        "candidate_title": "An Act to amend the Code of Civil Procedure"
+      }
+    ]
+  },
+  "Rule 33.08of": {
+    "uri": "https://synthetic.leread.ca/gold/G0040",
+    "score": 0.6778139472007751,
+    "candidate_id": "gold-G0040",
+    "candidate_title": "An Act to amend various legislation",
+    "query_text": "legislation",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0040",
+        "score": 0.6778139472007751,
+        "candidate_title": "An Act to amend various legislation"
+      },
+      {
+        "uri": "https://canlii.ca/t/7vc6",
+        "score": 0.6439382433891296,
+        "candidate_title": "Revised Statutes of Canada, 1985 Act"
+      },
+      {
+        "uri": "https://canlii.ca/t/53m25",
+        "score": 0.6395516395568848,
+        "candidate_title": "Statutes Amendment Act, 2015"
+      }
+    ]
+  },
+  "Tribunal": {
+    "uri": "https://canlii.ca/t/56nkn",
+    "score": 0.6627596616744995,
+    "candidate_id": "l2759!2759-current-1",
+    "candidate_title": "Rules of Civil Procedure",
+    "query_text": "legislation | Tribunal | Rules of Procedure | Rules | Rules of Civil Procedure | Rule",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/56nkn",
+        "score": 0.6627596616744995,
+        "candidate_title": "Rules of Civil Procedure"
+      },
+      {
+        "uri": "https://canlii.ca/t/56nxx",
+        "score": 0.6451376080513,
+        "candidate_title": "Nova Scotia Civil Procedure Rules"
+      },
+      {
+        "uri": "https://canlii.ca/t/8035",
+        "score": 0.6305156350135803,
+        "candidate_title": "Canadian International Trade Tribunal Rules"
+      }
+    ]
+  },
+  "Association\n\n  of Ontario Chicken Processors v. Chicken Farmers of Ontario": {
+    "uri": "https://canlii.ca/t/g2ggd",
+    "score": 0.7432126998901367,
+    "candidate_id": "2013onafraat18",
+    "candidate_title": "Association of Ontario Chicken Processors v CFO [Motion Decision] (With Reasons)",
+    "query_text": "decision | Association\n\n  of Ontario Chicken Processors v. Chicken Farmers of Ontario | Association\n\n  of Ontario Chicken Processors v. CFO | Association of Ontario Chicken Processors v. Chicken\n\nFarmers of Ontario",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/g2ggd",
+        "score": 0.7432126998901367,
+        "candidate_title": "Association of Ontario Chicken Processors v CFO [Motion Decision] (With Reasons)"
+      },
+      {
+        "uri": "https://canlii.ca/t/g29t4",
+        "score": 0.725419819355011,
+        "candidate_title": "Association of Ontario Chicken Processors v CFO [Motion Decision] (Without Reasons)"
+      },
+      {
+        "uri": "https://canlii.ca/t/hnqrt",
+        "score": 0.5772833824157715,
+        "candidate_title": "Seelster Farms Inc. v. ONTARIO"
+      }
+    ]
+  },
+  "ONAFRAAT 18": {
+    "uri": "https://canlii.ca/t/fpph9",
+    "score": 0.573934018611908,
+    "candidate_id": "2012csc-scc2",
+    "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)",
+    "query_text": "decision",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/fpph9",
+        "score": 0.573934018611908,
+        "candidate_title": "Catalyst Paper Corp. v. North Cowichan (District)"
+      },
+      {
+        "uri": "https://canlii.ca/t/j32qw",
+        "score": 0.5713425874710083,
+        "candidate_title": "Fercan Developments Inc. v. Attorney General of Canada"
+      },
+      {
+        "uri": "https://canlii.ca/t/2dz21",
+        "score": 0.5620052814483643,
+        "candidate_title": "Century Services Inc. v. Canada (Attorney General)"
+      }
+    ]
+  },
+  "Children’s Aid Society of the County of Renfrewv.J.D.": {
+    "uri": "https://canlii.ca/t/2fk1b",
+    "score": 0.8683667182922363,
+    "candidate_id": "2011onsc744",
+    "candidate_title": "Children’s Aid Society of the County of Renfrew v. J.D.",
+    "query_text": "decision | <i>Children’s Aid Society of the County of Renfrew</i> v. <i>J.D.</i> | <span style=\"font-size:12.0pt\">2011 ONSC </span><span style='font-size:12.0pt;font-family:\"Times Roman\",\"serif\"'>744</span>",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/2fk1b",
+        "score": 0.8683667182922363,
+        "candidate_title": "Children’s Aid Society of the County of Renfrew v. J.D."
+      },
+      {
+        "uri": "https://canlii.ca/t/ftnb8",
+        "score": 0.6897100210189819,
+        "candidate_title": "Huron-Perth Children’s Aid Society v. J.F."
+      },
+      {
+        "uri": "https://canlii.ca/t/gf6fp",
+        "score": 0.6671514511108398,
+        "candidate_title": "Children’s Aid Society of Ottawa v. DL, AR, and SR"
+      }
+    ]
+  },
+  "Bloorview\n\nChildren’s Hospital Foundation v. Bloorview MacMillan Centre": {
+    "uri": "https://synthetic.leread.ca/gold/G0097",
+    "score": 0.8116594552993774,
+    "candidate_id": "gold-G0097",
+    "candidate_title": "Bloorview Children’s Hospital Foundation v. Bloorview MacMillan Centre",
+    "query_text": "decision | Bloorview\n\nChildren’s Hospital Foundation v. Bloorview MacMillan Centre | Bloorview | [2001] O.J.\n\nNo.1700",
+    "topk": [
+      {
+        "uri": "https://synthetic.leread.ca/gold/G0097",
+        "score": 0.8116594552993774,
+        "candidate_title": "Bloorview Children’s Hospital Foundation v. Bloorview MacMillan Centre"
+      },
+      {
+        "uri": "https://canlii.ca/t/1rrsv",
+        "score": 0.47833627462387085,
+        "candidate_title": "City Front Developments Inc. v. Toronto District School Board"
+      },
+      {
+        "uri": "https://canlii.ca/t/gx52d",
+        "score": 0.46707355976104736,
+        "candidate_title": "Kawartha-Haliburton Children’s Aid Society v. K.S.L. and S.J.L."
+      }
+    ]
+  },
+  "M. v. H.1994 CanLII": {
+    "uri": "https://canlii.ca/t/1vtm7",
+    "score": 0.7542678117752075,
+    "candidate_id": "1994onctgd10174",
+    "candidate_title": "M. v. H.",
+    "query_text": "decision | <i>M. v. H.</i><a name=\"reflex-caselaw-120296944\"><u><span style=\"color:#027ABB\">1994 CanLII</span></u></a> | 7324\n\n(ON SC) | (1994), 20 O.R. (3d) 70",
+    "topk": [
+      {
+        "uri": "https://canlii.ca/t/1vtm7",
+        "score": 0.7542678117752075,
+        "candidate_title": "M. v. H."
+      },
+      {
+        "uri": "https://canlii.ca/t/1fs89",
+        "score": 0.5867140293121338,
+        "candidate_title": "M.(K.) v. M.(H.)"
+      },
+      {
+        "uri": "https://canlii.ca/t/1frn8",
+        "score": 0.5862840414047241,
+        "candidate_title": "R. v. H. (L.M.)"
+      }
+    ]
+  }
+}
